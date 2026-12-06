@@ -1,0 +1,138 @@
+
+# YAPAY ZEKÂ KULLANIM GÜNLÜĞÜ
+
+## Üye A - Mübeccel Ebrar Mutioğlu
+
+- Ders: MBG403 Biyoinformatik
+- Grup: 9
+- Görev: İzolat seçimi ve AST
+- Kullanılan yapay zekâ: ChatGPT
+
+Not: İstemler görüşmelerin özetidir,
+birebir sohbet alıntısı değildir.
+
+## Oturum 1 - İzolat Seçimi
+
+Amaç: Ödev kriterlerine uygun izolat seçimi.
+
+İstem: Complete Genome seviyesinde dirençli
+ve duyarlı izolatların seçim yöntemini açıkla.
+
+Sonuç: 10 klinik izolat seçildi.
+
+Doğrulama: NCBI kayıtları incelendi ve
+izolat listesi ders sorumlusuna onaylatıldı.
+
+## Oturum 2 - Metadata Hazırlama
+
+Amaç: İzolat bilgilerinin birleştirilmesi.
+
+İstem: BioSample ve Assembly bilgilerini
+Python ile CSV tablosunda birleştir.
+
+Sonuç: metadata.csv dosyası oluşturuldu.
+
+Doğrulama: NCBI kayıtları ve Python
+terminal çıktıları incelendi.
+
+## Oturum 3 - Metadata Kontrolü
+
+Amaç: Eksik ve tekrarlanan verilerin tespiti.
+
+İstem: Metadata kontrolü için Python kodu yaz.
+
+Sonuç: 10 izolat ve 10 sütun kontrol edildi.
+
+Doğrulama: Tekrarlanan izolat bulunmadı.
+İki izolatta yıl bilgisinin eksik olduğu
+belirlendi.
+
+## Oturum 4 - AST Analizi
+
+Tarih: 06.12.2026
+
+Amaç: Antibiyotik duyarlılık verilerini
+tamamlamak.
+
+İstem: Ham TSV verisini Python ile filtrele
+ve BioSample numaralarına göre eşleştir.
+
+Sonuç:
+- ast_kontrol.py
+- ast_kontrol.csv
+- metadata_final.csv
+- fenotip.csv
+- filtre_akis.csv
+
+Doğrulama:
+- 300 ham AST kaydı.
+- 30 seçili AST kaydı.
+- 10 farklı BioSample.
+- Eksik seçili AST sonucu yok.
+- Tekrarlanan seçili AST kaydı yok.
+
+## Oturum 5 - Grafik Oluşturma
+
+Tarih: 06.12.2026
+
+Amaç: Veri dağılımlarını görselleştirmek.
+
+İstem: Python ve Matplotlib kullanarak
+AST, ülke ve örnek kaynağı grafikleri oluştur.
+
+Sonuç: grafikler.py ve üç PNG grafik.
+
+Doğrulama: Grafikler terminal sonuçlarıyla
+karşılaştırıldı ve görsel olarak incelendi.
+
+## Oturum 6 - Dokümantasyon
+
+Tarih: 06.12.2026
+
+Amaç: Veri kaynaklarını, sütunları ve
+kullanılan yöntemleri belgelemek.
+
+İstem: Ödev yönergesine uygun veri sözlüğü
+ve veri kaynakları belgesi hazırla.
+
+Sonuç:
+- VERI_SOZLUGU.md
+- VERI_KAYNAKLARI.md
+
+Doğrulama: Belgeler mevcut analiz sonuçları
+ve ödev yönergesiyle karşılaştırıldı.
+
+## Oturum 7 - GitHub ve Kod Düzenleme
+
+Tarih: 06.12.2026
+
+Amaç: Ortak proje deposunu oluşturmak ve
+analizlerin tekrar üretilebilirliğini sağlamak.
+
+İstem: GitHub klasör yapısını düzenle ve
+Python dosya yollarını uyumlu hale getir.
+
+Sonuç:
+- Ortak GitHub deposu oluşturuldu.
+- Ham veriler ve sonuçlar yüklendi.
+- Python kodlarının dosya yolları düzenlendi.
+- Grafikler ve belgeler yüklendi.
+
+Doğrulama: Düzenlenen Python kodları yerel
+bilgisayarda yeniden çalıştırıldı.
+Analiz sonuçları değişmedi.
+GitHub klasör yapısında çalışma testi
+henüz yapılmadı.
+
+## Genel Değerlendirme
+
+Yapay zekâ kod hazırlama, yöntem açıklama,
+hata giderme, görselleştirme ve
+dokümantasyon amacıyla kullanılmıştır.
+
+Biyolojik veriler NCBI'den alınmıştır.
+Analiz kodları öğrenci tarafından
+yerel bilgisayarda çalıştırılmıştır.
+
+Ham veriler korunmuş, eksik bilgiler
+tahmin edilerek doldurulmamıştır.
