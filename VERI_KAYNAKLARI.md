@@ -1,0 +1,97 @@
+
+# VERİ KAYNAKLARI VE YAZILIM SÜRÜMLERİ
+
+## Proje Bilgileri
+
+- Ders: MBG403 Biyoinformatik
+- Grup: 9
+- Sorumlu üye: Mübeccel Ebrar Mutioğlu
+- Görev: Üye A - İzolat seçimi ve AST
+
+## 1. Veri Kaynakları
+
+### NCBI BioSample
+
+Adres:
+https://www.ncbi.nlm.nih.gov/biosample/
+
+Kullanım amacı:
+İzolatların ülke, toplanma yılı, örnek
+kaynağı ve BioSample bilgilerinin alınması.
+
+Erişim tarihi: Doğrulanacak.
+
+### NCBI Assembly / Datasets
+
+Adres:
+https://www.ncbi.nlm.nih.gov/datasets/genome/
+
+Kullanım amacı:
+Genom erişim numaralarının ve Complete
+Genome durumunun belirlenmesi.
+
+Genom erişim numaraları ve sürümleri
+metadata_final.csv dosyasında bulunmaktadır.
+
+Erişim ve indirme tarihleri: Doğrulanacak.
+
+### NCBI Pathogen Detection AST Browser
+
+Adres:
+https://www.ncbi.nlm.nih.gov/pathogens/ast/
+
+İndirme tarihi: 06.12.2026
+
+Ham veri dosyası:
+raw_data/ncbi_ast_raw.tsv
+
+- Ham AST kayıt sayısı: 300
+- Farklı BioSample sayısı: 10
+- Seçilen AST kayıt sayısı: 30
+- İncelenen antibiyotik sayısı: 3
+
+Antibiyotikler:
+- Meropenem
+- İmipenem
+- Ertapenem
+
+## 2. Kullanılan Yazılımlar
+
+| Yazılım | Sürüm | Kullanım amacı |
+|---|---|---|
+| Python | 3.14.10 | Veri işleme ve analiz |
+| Matplotlib | 3.11.2 | Grafik oluşturma |
+| Visual Studio Code | Doğrulanacak | Kod düzenleme |
+
+Python standart kütüphaneleri:
+
+- csv
+- pathlib
+- collections
+- urllib
+- xml.etree.ElementTree
+
+## 3. Analiz Kodları
+
+- assembly_bul.py
+- metadata_kontrol.py
+- ast_kontrol.py
+- grafikler.py
+
+## 4. Üretilen Sonuç Dosyaları
+
+- results/metadata_final.csv
+- results/ast_kontrol.csv
+- results/fenotip.csv
+- results/filtre_akis.csv
+- results/grafikler/01_ast_dagilimi.png
+- results/grafikler/02_ulke_dagilimi.png
+- results/grafikler/03_ornek_kaynagi.png
+
+## 5. Veri Güvenilirliği
+
+Ham AST verileri değiştirilmemiştir.
+Analiz sonuçları Python kodlarıyla üretilmiştir.
+Eksik bilgiler tahmin edilerek doldurulmamıştır.
+İzolat listesi ders sorumlusu tarafından
+onaylanmıştır.
