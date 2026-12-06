@@ -1,0 +1,301 @@
+#BioSample	Organism group	Scientific name	Isolation type	Location	Isolation source	Isolate	Antibiotic	Resistance phenotype	Measurement sign	MIC (mg/L)	Disk diffusion (mm)	Laboratory typing platform	Vendor	Laboratory typing method version or reagent	Testing standard	Create date
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	amikacin	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	amikacin	intermediate	==	32.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	amikacin	susceptible	<=	2.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	amikacin	susceptible	==	8.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	amikacin	susceptible	<=	2.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	amikacin	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	amikacin	susceptible	<=	2.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	amikacin	susceptible	<=	2.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	amikacin	susceptible	<=	2.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	amikacin	susceptible	==	16.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ampicillin	resistant	>=	32.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ampicillin	resistant	>=	32.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ampicillin-sulbactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	aztreonam	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	aztreonam	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	aztreonam	resistant	>=	64.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	aztreonam	intermediate	==	16.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	aztreonam	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	aztreonam	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	aztreonam	resistant	==	4.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	aztreonam	resistant	==	32.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	aztreonam	resistant	==	4.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	aztreonam	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cefazolin	resistant	>=	64.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cefazolin	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cefepime	resistant	>=	32.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cefepime	resistant	>=	32.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cefepime	intermediate	==	4.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cefepime	resistant	>=	32.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cefepime	resistant	>=	32.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cefepime	resistant	>=	32.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cefepime	susceptible	==	1.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cefepime	resistant	>=	32.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cefepime	intermediate	==	8.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cefepime	resistant	>=	32.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cefotaxime	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cefotaxime	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cefotaxime	resistant	>=	64.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cefotaxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cefotaxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cefotaxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cefotaxime	resistant	==	16.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cefotaxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cefotaxime	resistant	==	32.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cefotaxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cefotetan	intermediate	==	32.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cefotetan	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cefotetan	susceptible	<=	4.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cefotetan	susceptible	<=	4.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cefotetan	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cefotetan	susceptible	<=	4.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cefotetan	resistant	>=	64.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cefotetan	susceptible	<=	4.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cefotetan	susceptible	<=	4.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cefotetan	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cefoxitin	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cefoxitin	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cefoxitin	susceptible	<=	4.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cefoxitin	susceptible	<=	4.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cefoxitin	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cefoxitin	intermediate	==	16.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cefoxitin	resistant	>=	64.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cefoxitin	susceptible	<=	4.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cefoxitin	intermediate	==	16.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cefoxitin	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cefpodoxime	resistant	>=	8.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ceftazidime	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ceftazidime	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ceftazidime	resistant	>=	64.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ceftazidime	intermediate	==	16.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ceftazidime	intermediate	==	16.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ceftazidime	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ceftazidime	resistant	>=	64.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ceftazidime	resistant	==	16.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ceftazidime	resistant	<=	1.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ceftazidime	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ceftazidime-avibactam	susceptible	==	5.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ceftazidime-avibactam	resistant	>=	16.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ceftazidime-avibactam	susceptible	==	5.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ceftazidime-avibactam	susceptible	==	25.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ceftazidime-avibactam	susceptible	==	1.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ceftazidime-avibactam	susceptible	<=	12.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ceftazidime-avibactam	susceptible	==	1.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ceftazidime-avibactam	susceptible	==	5.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ceftazidime-avibactam	susceptible	==	5.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ceftazidime-avibactam	susceptible	==	1.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ceftolozane-tazobactam	resistant	>=	32.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ceftolozane-tazobactam	resistant	>=	32.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ceftolozane-tazobactam	resistant	==	8.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ceftolozane-tazobactam	resistant	==	8.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ceftolozane-tazobactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ceftolozane-tazobactam	resistant	==	16.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ceftolozane-tazobactam	resistant	==	16.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ceftolozane-tazobactam	resistant	==	16.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ceftolozane-tazobactam	susceptible	==	1.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ceftolozane-tazobactam	resistant	>=	32.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ceftriaxone	resistant	==	32.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ceftriaxone	resistant	==	32.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ceftriaxone	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cefuroxime	resistant	>=	64.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cefuroxime	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	cephalothin	resistant	>=	64.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	cephalothin	resistant	>=	64.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ciprofloxacin	intermediate	==	2.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ciprofloxacin	resistant	>=	4.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	ertapenem	resistant	>=	8.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	ertapenem	resistant	>=	8.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	ertapenem	susceptible	<=	12.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	ertapenem	resistant	>=	8.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	ertapenem	resistant	>=	8.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	ertapenem	susceptible	<=	12.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	ertapenem	susceptible	<=	12.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	ertapenem	susceptible	<=	12.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	ertapenem	susceptible	<=	12.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	ertapenem	resistant	>=	8.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	gentamicin	resistant	>=	16.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	gentamicin	resistant	>=	16.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	gentamicin	resistant	>=	16.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	gentamicin	resistant	>=	16.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	gentamicin	resistant	>=	16.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	gentamicin	resistant	>=	16.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	gentamicin	intermediate	==	8.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	gentamicin	resistant	>=	16.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	gentamicin	resistant	>=	16.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	gentamicin	susceptible	<=	1.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	imipenem	susceptible	==	2.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	imipenem	resistant	>=	16.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	imipenem	susceptible	<=	25.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	imipenem	susceptible	==	2.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	imipenem	resistant	>=	16.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	imipenem	susceptible	==	5.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	imipenem	susceptible	<=	25.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	imipenem	susceptible	<=	25.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	imipenem	susceptible	<=	25.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	imipenem	resistant	>=	16.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	levofloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	levofloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	levofloxacin	resistant	>=	8.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	levofloxacin	intermediate	==	1.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	levofloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	levofloxacin	intermediate	==	4.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	levofloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	levofloxacin	intermediate	==	1.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	levofloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	levofloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	meropenem	resistant	>=	16.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	meropenem	resistant	>=	16.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	meropenem	susceptible	<=	25.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	meropenem	resistant	==	4.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	meropenem	resistant	>=	16.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	meropenem	susceptible	<=	25.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	meropenem	susceptible	<=	25.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	meropenem	susceptible	<=	25.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	meropenem	susceptible	<=	25.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	meropenem	resistant	>=	16.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	moxifloxacin	susceptible	==	2.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	moxifloxacin	intermediate	==	4.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	moxifloxacin	resistant	>=	8.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	nalidixic acid	susceptible	==	16.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	nalidixic acid	susceptible	==	16.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	nalidixic acid	resistant	>=	32.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	nitrofurantoin	resistant	>=	512.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	nitrofurantoin	resistant	==	256.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	nitrofurantoin	resistant	>=	512.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	nitrofurantoin	resistant	==	128.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	nitrofurantoin	resistant	==	256.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	nitrofurantoin	intermediate	==	64.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	nitrofurantoin	resistant	==	256.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	nitrofurantoin	resistant	==	128.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	nitrofurantoin	resistant	==	256.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	nitrofurantoin	resistant	==	256.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	piperacillin-tazobactam	resistant	>=	128.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	piperacillin-tazobactam	resistant	>=	128.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	piperacillin-tazobactam	intermediate	==	32.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	piperacillin-tazobactam	resistant	>=	128.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	piperacillin-tazobactam	resistant	>=	128.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	piperacillin-tazobactam	resistant	>=	128.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	piperacillin-tazobactam	resistant	>=	128.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	piperacillin-tazobactam	intermediate	==	32.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	piperacillin-tazobactam	susceptible	==	16.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	piperacillin-tazobactam	resistant	>=	128.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	tetracycline	susceptible	==	2.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	tetracycline	susceptible	==	4.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	tetracycline	resistant	>=	16.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	tigecycline	resistant	>=	8.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	tigecycline	susceptible	==	2.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	tigecycline	susceptible	<=	5.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	tigecycline	susceptible	==	2.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	tigecycline	resistant	>=	8.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	tigecycline	susceptible	==	1.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	tigecycline	susceptible	==	1.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	tigecycline	susceptible	==	1.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	tigecycline	resistant	>=	8.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	tigecycline	susceptible	==	1.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	tobramycin	resistant	>=	16.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	tobramycin	resistant	>=	16.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	tobramycin	resistant	>=	16.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	tobramycin	resistant	>=	16.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	tobramycin	intermediate	==	8.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	tobramycin	resistant	>=	16.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	tobramycin	intermediate	==	8.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	tobramycin	resistant	>=	16.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	tobramycin	susceptible	==	4.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	tobramycin	resistant	>=	16.0		Vitek				2026-11-05T01:10:18Z
+SAMN18874723	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Kenya: Nairobi	urine	PDT001128447.3	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-05T01:06:58Z
+SAMN18874722	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Thailand	urine	PDT001128448.3	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-05T01:07:03Z
+SAMN18874709	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Peru: Iquitos	respiratory	PDT001128459.4	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-09T12:46:18Z
+SAMN18874694	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	Abscess	PDT001128534.3	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-05T01:10:25Z
+SAMN18874693	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	Turkey: Ankara	blood	PDT001128535.3	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-05T01:10:27Z
+SAMN18874688	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	wound	PDT001128540.3	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-05T01:10:37Z
+SAMN18874687	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: District of Columbia	respiratory	PDT001128541.3	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-05T01:10:41Z
+SAMN18874686	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001128542.3	trimethoprim-sulfamethoxazole	resistant	>=	16.0		Vitek				2026-11-05T01:10:39Z
+SAMN18874685	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Texas	wound	PDT001128544.3	trimethoprim-sulfamethoxazole	resistant	==	8.0		Vitek				2026-11-05T01:10:40Z
+SAMN18874697	Klebsiella pneumoniae	Klebsiella pneumoniae	clinical	USA: Washington	urine	PDT001149150.2	trimethoprim-sulfamethoxazole	susceptible	<=	1.0		Vitek				2026-11-05T01:10:18Z
