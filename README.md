@@ -1,7 +1,7 @@
 
 # Antibiyotik Direnç Genlerinin BLAST ile Taranması
 
-## Klinik Klebsiella pneumoniae Genomlarında Rezistom
+## Klinik *Klebsiella pneumoniae* Genomlarında Rezistom
 
 ### Proje Bilgileri
 
@@ -12,20 +12,14 @@
 - Dönem: 2026-2027 Güz
 - Grup: 9
 
-## Grup Üyeleri
-
-- Mübeccel Ebrar Mutioğlu
-- Sena Karakurt
-- Gamze Keskinoğlu
-- İrem Önal
-- Mehtap Gülcan Ay
-
 ## Projenin Amacı
 
 Klinik Klebsiella pneumoniae izolatlarında
 antibiyotik direnç genlerinin BLAST tabanlı
-yöntemlerle araştırılması ve sonuçların
-laboratuvar AST verileriyle karşılaştırılmasıdır.
+yöntemlerle araştırılması, farklı eşik
+değerlerinin sonuçlara etkisinin incelenmesi
+ve genotip sonuçlarının laboratuvar AST
+verileriyle karşılaştırılmasıdır.
 
 ## Veri Seti
 
@@ -38,32 +32,44 @@ Ders sorumlusu tarafından onaylanan
 - Ham AST kaydı: 300
 - İncelenen AST kaydı: 30
 
-## Görev Dağılımı
+## Grup Üyeleri ve Görev Dağılımı
 
-| Üye | Sorumluluk | Öğrenci |
+| Üye | Öğrenci | Sorumluluk |
 |---|---|---|
-| A | İzolat seçimi ve AST | Mübeccel Ebrar Mutioğlu |
-| B | Tarama boru hattı | Eklenecek |
-| C | Eşik deneyleri | Eklenecek |
-| D | Rezistom ve uyum | Eklenecek |
-| E | Yöntem karşılaştırması ve konum | Eklenecek |
+| A | Mübeccel Ebrar Mutioğlu | İzolat seçimi ve AST |
+| B | Sena Karakurt | Tarama boru hattı |
+| C | Gamze Keskinoğlu | Eşik deneyleri |
+| D | Mehtap Gülcan Ay | Rezistom ve genotip-fenotip uyumu |
+| E | İrem Önal | Yöntem karşılaştırması ve konum |
 
 ## Bireysel İzolat Dağılımı
 
-| Öğrenci | İzolat 1 | İzolat 2 |
-|---|---|---|
-| Mübeccel Ebrar Mutioğlu | MRSN22265 | MRSN13748 |
+| Üye | Öğrenci | Duyarlı izolat | Dirençli izolat |
+|---|---|---|---|
+| A | Mübeccel Ebrar Mutioğlu | MRSN22265 | MRSN13748 |
+| B | Sena Karakurt | MRSN5881 | MRSN366562 |
+| C | Gamze Keskinoğlu | MRSN5741 | MRSN15219 |
+| D | Mehtap Gülcan Ay | MRSN5613 | MRSN365679 |
+| E | İrem Önal | MRSN4815 | MRSN13761 |
 
-Diğer üyelerin izolatları, görev dağılımı
-kesinleştikten sonra eklenecektir.
+Direnç ve duyarlılık sınıflandırması
+meropenem AST sonuçlarına dayanmaktadır.
+
+Her grup üyesi kendisine atanan iki genom
+üzerinde ortak tarama betiğini çalıştıracak
+ve sonuçlarını ortak analiz tablosuna ekleyecektir.
 
 ## Üye A - AST Analiz Sonuçları
 
-| Antibiyotik | Dirençli | Duyarlı |
+| Antibiyotik | Dirençli (R) | Duyarlı (S) |
 |---|---:|---:|
 | Meropenem | 5 | 5 |
 | İmipenem | 3 | 7 |
 | Ertapenem | 5 | 5 |
+
+Toplam 30 AST sonucu elde edilmiştir.
+Seçili antibiyotiklerde eksik veya
+çelişkili sonuç bulunmamaktadır.
 
 Bu sonuçlar yalnızca seçilen 10 izolata
 aittir ve genel popülasyona genellenemez.
@@ -71,11 +77,11 @@ aittir ve genel popülasyona genellenemez.
 ## Depo Yapısı
 
 - data/: Ham veri dosyaları
-- scripts/: Python analiz kodları
+- scripts/: Analiz kodları
 - results/: Analiz sonuçları
 - results/grafikler/: Grafikler
-- VERI_SOZLUGU.md: Veri açıklamaları
-- VERI_KAYNAKLARI.md: Kaynaklar ve sürümler
+- VERI_SOZLUGU.md: Veri sütunlarının açıklamaları
+- VERI_KAYNAKLARI.md: Veri kaynakları ve yazılım sürümleri
 - YZ_GUNLUGU.md: Yapay zekâ kullanım günlüğü
 
 ## Veri Kaynakları
@@ -95,16 +101,32 @@ aittir ve genel popülasyona genellenemez.
 
 ## Üye A - Kodların Çalıştırılması
 
-Proje ana klasöründe:
+Proje ana klasöründen:
 
     python -m pip install matplotlib==3.11.2
     python scripts/ast_kontrol.py
     python scripts/grafikler.py
 
+Kodlar yerel bilgisayarda test edilmiştir.
+GitHub klasör yapısındaki çalışma testi
+henüz tamamlanmamıştır.
+
+## İşbirliği Kuralları
+
+- Her üye kendi GitHub hesabından katkı yapar.
+- Ham veri dosyaları değiştirilmez.
+- Analiz sonuçları kod ile üretilir.
+- Veri kaynakları ve sürümleri belgelenir.
+- Yapay zekâ kullanımı günlüğe kaydedilir.
+- Her üye başka bir üyenin kodunu inceler.
+- Her üye biyolojik yoruma katkı sağlar.
+
 ## Projenin Durumu
 
 - [x] İzolat seçimi
 - [x] Ders sorumlusu onayı
+- [x] Görev dağılımı
+- [x] Bireysel izolat dağılımı
 - [x] Metadata hazırlanması
 - [x] AST analizi
 - [x] Fenotip tablosu
@@ -115,5 +137,6 @@ Proje ana klasöründe:
 - [ ] Rezistom matrisi
 - [ ] Genotip-fenotip karşılaştırması
 - [ ] Yöntem karşılaştırması
+- [ ] Plazmit-kromozom dağılımı
 - [ ] Final raporu
 - [ ] Sunum
