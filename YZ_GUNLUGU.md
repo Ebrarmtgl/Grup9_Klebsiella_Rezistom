@@ -136,3 +136,37 @@ yerel bilgisayarda çalıştırılmıştır.
 
 Ham veriler korunmuş, eksik bilgiler
 tahmin edilerek doldurulmamıştır.
+
+## Oturum 8 - Tekrar Üretilebilirlik Testi
+
+Tarih: 06.12.2026
+
+Amaç:
+GitHub deposundaki analiz kodlarının
+yeniden çalıştırılabilirliğini doğrulamak.
+
+İstem:
+GitHub deposundan indirilen proje üzerinde
+Python kodlarının çalışma testini gerçekleştir.
+
+Yöntem:
+GitHub deposu ZIP formatında indirildi.
+Orijinal projeden ayrı bir klasöre çıkarıldı.
+VS Code üzerinden aşağıdaki komutlar çalıştırıldı:
+
+    python scripts/ast_kontrol.py
+    python scripts/grafikler.py
+
+Sonuç:
+- 300 ham AST kaydı.
+- 30 seçili AST kaydı.
+- 10 klinik izolat.
+- Meropenem: 5 R, 5 S.
+- İmipenem: 3 R, 7 S.
+- Ertapenem: 5 R, 5 S.
+- Üç grafik başarıyla oluşturuldu.
+
+Doğrulama:
+Terminal çıktıları önceki analiz sonuçlarıyla
+karşılaştırıldı. Sayısal sonuçlar eşleşti.
+Her iki Python kodu başarıyla çalıştı.
