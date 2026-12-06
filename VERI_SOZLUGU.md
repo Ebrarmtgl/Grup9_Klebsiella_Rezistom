@@ -78,7 +78,7 @@ değiştirilmemiştir.
 
 ## 6. Ham AST Dosyasının Sütunları
 
-Dosya: raw_data/ncbi_ast_raw.tsv
+Dosya: data/ncbi_ast_raw.tsv
 
 | Sütun | Açıklama |
 |---|---|
