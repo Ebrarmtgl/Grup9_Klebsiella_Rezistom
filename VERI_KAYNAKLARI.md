@@ -43,7 +43,7 @@ https://www.ncbi.nlm.nih.gov/pathogens/ast/
 İndirme tarihi: 06.12.2026
 
 Ham veri dosyası:
-raw_data/ncbi_ast_raw.tsv
+data/ncbi_ast_raw.tsv
 
 - Ham AST kayıt sayısı: 300
 - Farklı BioSample sayısı: 10
@@ -75,8 +75,8 @@ Python standart kütüphaneleri:
 
 - assembly_bul.py
 - metadata_kontrol.py
-- ast_kontrol.py
-- grafikler.py
+- scripts/ast_kontrol.py
+- scripts/grafikler.py
 
 ## 4. Üretilen Sonuç Dosyaları
 
