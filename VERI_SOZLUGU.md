@@ -48,7 +48,7 @@ sonucu elde edilmiştir.
 
 ## 4. Ham AST Verisi
 
-Dosya: raw_data/ncbi_ast_raw.tsv
+Dosya: data/ncbi_ast_raw.tsv 
 
 Kaynak:
 https://www.ncbi.nlm.nih.gov/pathogens/ast/
@@ -67,7 +67,7 @@ AST kayıtları BioSample numaraları
 Meropenem, imipenem ve ertapenem
 kayıtları Python ile filtrelenmiştir.
 
-Kullanılan kod: ast_kontrol.py
+Kullanılan kod: scripts/ast_kontrol.py
 
 Ara çıktı: results/ast_kontrol.csv
 
