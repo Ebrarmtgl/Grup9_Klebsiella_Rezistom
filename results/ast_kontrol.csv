@@ -1,0 +1,31 @@
+﻿#BioSample,Organism group,Scientific name,Isolation type,Location,Isolation source,Isolate,Antibiotic,Resistance phenotype,Measurement sign,MIC (mg/L),Disk diffusion (mm),Laboratory typing platform,Vendor,Laboratory typing method version or reagent,Testing standard,Create date
+SAMN18874723,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Kenya: Nairobi,urine,PDT001128447.3,ertapenem,resistant,>=,8.0,,Vitek,,,,2026-11-05T01:06:58Z
+SAMN18874722,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Thailand,urine,PDT001128448.3,ertapenem,resistant,>=,8.0,,Vitek,,,,2026-11-05T01:07:03Z
+SAMN18874709,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Peru: Iquitos,respiratory,PDT001128459.4,ertapenem,susceptible,<=,12.0,,Vitek,,,,2026-11-09T12:46:18Z
+SAMN18874694,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Turkey: Ankara,Abscess,PDT001128534.3,ertapenem,resistant,>=,8.0,,Vitek,,,,2026-11-05T01:10:25Z
+SAMN18874693,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Turkey: Ankara,blood,PDT001128535.3,ertapenem,resistant,>=,8.0,,Vitek,,,,2026-11-05T01:10:27Z
+SAMN18874688,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: District of Columbia,wound,PDT001128540.3,ertapenem,susceptible,<=,12.0,,Vitek,,,,2026-11-05T01:10:37Z
+SAMN18874687,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: District of Columbia,respiratory,PDT001128541.3,ertapenem,susceptible,<=,12.0,,Vitek,,,,2026-11-05T01:10:41Z
+SAMN18874686,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Washington,urine,PDT001128542.3,ertapenem,susceptible,<=,12.0,,Vitek,,,,2026-11-05T01:10:39Z
+SAMN18874685,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Texas,wound,PDT001128544.3,ertapenem,susceptible,<=,12.0,,Vitek,,,,2026-11-05T01:10:40Z
+SAMN18874697,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Washington,urine,PDT001149150.2,ertapenem,resistant,>=,8.0,,Vitek,,,,2026-11-05T01:10:18Z
+SAMN18874723,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Kenya: Nairobi,urine,PDT001128447.3,imipenem,susceptible,==,2.0,,Vitek,,,,2026-11-05T01:06:58Z
+SAMN18874722,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Thailand,urine,PDT001128448.3,imipenem,resistant,>=,16.0,,Vitek,,,,2026-11-05T01:07:03Z
+SAMN18874709,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Peru: Iquitos,respiratory,PDT001128459.4,imipenem,susceptible,<=,25.0,,Vitek,,,,2026-11-09T12:46:18Z
+SAMN18874694,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Turkey: Ankara,Abscess,PDT001128534.3,imipenem,susceptible,==,2.0,,Vitek,,,,2026-11-05T01:10:25Z
+SAMN18874693,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Turkey: Ankara,blood,PDT001128535.3,imipenem,resistant,>=,16.0,,Vitek,,,,2026-11-05T01:10:27Z
+SAMN18874688,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: District of Columbia,wound,PDT001128540.3,imipenem,susceptible,==,5.0,,Vitek,,,,2026-11-05T01:10:37Z
+SAMN18874687,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: District of Columbia,respiratory,PDT001128541.3,imipenem,susceptible,<=,25.0,,Vitek,,,,2026-11-05T01:10:41Z
+SAMN18874686,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Washington,urine,PDT001128542.3,imipenem,susceptible,<=,25.0,,Vitek,,,,2026-11-05T01:10:39Z
+SAMN18874685,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Texas,wound,PDT001128544.3,imipenem,susceptible,<=,25.0,,Vitek,,,,2026-11-05T01:10:40Z
+SAMN18874697,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Washington,urine,PDT001149150.2,imipenem,resistant,>=,16.0,,Vitek,,,,2026-11-05T01:10:18Z
+SAMN18874723,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Kenya: Nairobi,urine,PDT001128447.3,meropenem,resistant,>=,16.0,,Vitek,,,,2026-11-05T01:06:58Z
+SAMN18874722,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Thailand,urine,PDT001128448.3,meropenem,resistant,>=,16.0,,Vitek,,,,2026-11-05T01:07:03Z
+SAMN18874709,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Peru: Iquitos,respiratory,PDT001128459.4,meropenem,susceptible,<=,25.0,,Vitek,,,,2026-11-09T12:46:18Z
+SAMN18874694,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Turkey: Ankara,Abscess,PDT001128534.3,meropenem,resistant,==,4.0,,Vitek,,,,2026-11-05T01:10:25Z
+SAMN18874693,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,Turkey: Ankara,blood,PDT001128535.3,meropenem,resistant,>=,16.0,,Vitek,,,,2026-11-05T01:10:27Z
+SAMN18874688,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: District of Columbia,wound,PDT001128540.3,meropenem,susceptible,<=,25.0,,Vitek,,,,2026-11-05T01:10:37Z
+SAMN18874687,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: District of Columbia,respiratory,PDT001128541.3,meropenem,susceptible,<=,25.0,,Vitek,,,,2026-11-05T01:10:41Z
+SAMN18874686,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Washington,urine,PDT001128542.3,meropenem,susceptible,<=,25.0,,Vitek,,,,2026-11-05T01:10:39Z
+SAMN18874685,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Texas,wound,PDT001128544.3,meropenem,susceptible,<=,25.0,,Vitek,,,,2026-11-05T01:10:40Z
+SAMN18874697,Klebsiella pneumoniae,Klebsiella pneumoniae,clinical,USA: Washington,urine,PDT001149150.2,meropenem,resistant,>=,16.0,,Vitek,,,,2026-11-05T01:10:18Z

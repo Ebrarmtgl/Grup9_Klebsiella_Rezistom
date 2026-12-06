@@ -1,0 +1,11 @@
+﻿strain,biosample,assembly,assembly_level,country,year,isolation_source,meropenem,imipenem,ertapenem
+MRSN22265,SAMN18874709,GCA_019928625.3,Complete Genome,Peru,2012,respiratory,S,S,S
+MRSN5741,SAMN18874687,GCA_019930405.2,Complete Genome,USA,,respiratory,S,S,S
+MRSN13748,SAMN18874693,GCF_019930285.2,Complete Genome,Turkey,2011,blood,R,R,R
+MRSN366562,SAMN18874723,GCF_019928405.2,Complete Genome,Kenya,2015,urine,R,S,R
+MRSN13761,SAMN18874694,GCF_019930265.2,Complete Genome,Turkey,2011,Abscess,R,S,R
+MRSN15219,SAMN18874697,GCF_020407035.2,Complete Genome,USA,2013,urine,R,R,R
+MRSN365679,SAMN18874722,GCF_019928395.2,Complete Genome,Thailand,2016,urine,R,R,R
+MRSN4815,SAMN18874685,GCF_019930465.2,Complete Genome,USA,2011,wound,S,S,S
+MRSN5613,SAMN18874686,GCF_019930425.2,Complete Genome,USA,2011,urine,S,S,S
+MRSN5881,SAMN18874688,GCF_019930385.2,Complete Genome,USA,,wound,S,S,S
