@@ -209,6 +209,46 @@ Doğrulama:
 
 Yapay zekâ, kod inceleme ve dokümantasyon desteği amacıyla kullanılmıştır. Önerilen değişiklikler öğrenci tarafından uygulanmıştır. Canlı NCBI sorguları bu oturumlarda yeniden doğrulanmamıştır.
 
+## Oturum 11 — Excel ile Bağımsız Veri Doğrulaması
+
+Tarih: 07.12.2026
+
+Kullanılan araçlar: ChatGPT ve Microsoft Excel
+
+### Yapay zekâ kullanım amacı
+
+- Bağımsız veri kontrol yönteminin belirlenmesi.
+- Excel kontrol formüllerinin hazırlanması.
+- Kontrol sonuçlarının değerlendirilmesi.
+- Sonuçların belgelenmesi.
+
+### Öğrenci tarafından gerçekleştirilen işlemler
+
+- Fenotip CSV dosyasının Excel ortamında açılması.
+- Orijinal CSV korunarak Excel kopyasının oluşturulması.
+- Excel formüllerinin ilgili hücrelere uygulanması.
+- Sonuçların ekran görüntüleriyle kontrol edilmesi.
+- Excel dosyasının GitHub deposuna yüklenmesi.
+- README ve bireysel katkı tablosunun güncellenmesi.
+
+### Elde edilen sonuçlar
+
+- Toplam izolat: 10
+- Toplam veri alanı: 50
+- Boş hücre: 0
+- Benzersiz izolat: 10
+- Tekrarlanan izolat: 0
+- Dolu veri alanı: 50
+- Veri doluluk oranı: %100
+
+Kontrol sonuçları öğrencinin Excel ortamında
+çalıştırdığı formüllerden elde edilmiştir.
+
+Yapay zekâ tarafından yeni veri üretilmemiştir.
+
+Bu doğrulama tablo yapısı ve veri kalitesiyle
+sınırlıdır.
+
 Doğrulama:
 Terminal çıktıları önceki analiz sonuçlarıyla
 karşılaştırıldı. Sayısal sonuçlar eşleşti.
