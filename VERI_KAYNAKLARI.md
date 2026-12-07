@@ -95,3 +95,13 @@ Analiz sonuçları Python kodlarıyla üretilmiştir.
 Eksik bilgiler tahmin edilerek doldurulmamıştır.
 İzolat listesi ders sorumlusu tarafından
 onaylanmıştır.
+
+## İzolat Seçimi ve Öğretim Elemanı Onayı
+
+İzolat seçim tarihi: 20.11.2026
+Öğretim elemanı onay tarihi: 20.11.2026
+
+Proje kapsamında belirlenen 10 klinik
+Klebsiella pneumoniae izolatının seçimi
+ve öğretim elemanı onayı 20.11.2026
+tarihinde tamamlanmıştır.
