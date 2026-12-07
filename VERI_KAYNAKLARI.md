@@ -61,7 +61,8 @@ Antibiyotikler:
 |---|---|---|
 | Python | 3.14.10 | Veri işleme ve analiz |
 | Matplotlib | 3.11.2 | Grafik oluşturma |
-| Visual Studio Code | Doğrulanacak | Kod düzenleme |
+
+| Visual Studio Code | 1.149.0 | Kod düzenleme |
 
 Python standart kütüphaneleri:
 
@@ -71,12 +72,19 @@ Python standart kütüphaneleri:
 - urllib
 - xml.etree.ElementTree
 
+
 ## 3. Analiz Kodları
 
-- assembly_bul.py
-- metadata_kontrol.py
+GitHub deposunda bulunan güncel kontrol ve analiz kodları:
+
+- scripts/metadata_kontrol.py
 - scripts/ast_kontrol.py
 - scripts/grafikler.py
+
+Veri hazırlama aşamasında kullanılan eski Python kodları incelenmiş ve yerel arşivde korunmuştur.
+
+Güncel üç kodun GitHub klasör yapısındaki çalışma testleri gerçekleştirilmiştir.
+
 
 ## 4. Üretilen Sonuç Dosyaları
 
@@ -95,6 +103,12 @@ Analiz sonuçları Python kodlarıyla üretilmiştir.
 Eksik bilgiler tahmin edilerek doldurulmamıştır.
 İzolat listesi ders sorumlusu tarafından
 onaylanmıştır.
+
+MRSN5741 ve MRSN5881 izolatlarının örnek toplama yılı bilgileri, incelenen NCBI BioSample kayıtlarında bulunmamaktadır.
+
+Bu nedenle ilgili alanlar boş bırakılmıştır. Eksik bilgiler tahmin edilerek doldurulmamıştır.
+
+Nihai metadata tablosunda 100 veri alanının 98'i doludur. Veri doluluk oranı %98'dir.
 
 ## İzolat Seçimi ve Öğretim Elemanı Onayı
 
