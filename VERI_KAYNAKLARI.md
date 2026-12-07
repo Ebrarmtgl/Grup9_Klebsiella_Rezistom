@@ -19,7 +19,13 @@ Kullanım amacı:
 İzolatların ülke, toplanma yılı, örnek
 kaynağı ve BioSample bilgilerinin alınması.
 
-Erişim tarihi: Doğrulanacak.
+
+İlk erişim tarihi kesin olarak kaydedilmemiştir.
+
+BioSample veri hazırlama çalışmalarına ait
+yerel Python dosyalarının son değiştirilme
+tarihleri 14.11.2026 ve 18.11.2026'dır.
+
 
 ### NCBI Assembly / Datasets
 
@@ -33,7 +39,16 @@ Genome durumunun belirlenmesi.
 Genom erişim numaraları ve sürümleri
 metadata_final.csv dosyasında bulunmaktadır.
 
-Erişim ve indirme tarihleri: Doğrulanacak.
+
+İlk erişim ve indirme tarihleri kesin olarak
+kaydedilmemiştir.
+
+Yerel arşivdeki ilk NCBI ZIP dosyasının
+son değiştirilme tarihi 14.11.2026'dır.
+
+İzolat seçimi ve öğretim elemanı onayı
+20.11.2026 tarihinde tamamlanmıştır.
+
 
 ### NCBI Pathogen Detection AST Browser
 
