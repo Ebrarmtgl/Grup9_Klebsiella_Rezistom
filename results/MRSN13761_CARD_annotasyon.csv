@@ -1,0 +1,962 @@
+ARO Accession,Model Name,ARO Name,Drug Class,Resistance Mechanism,pident,qcovhsp,evalue
+ARO:3000491,acrD,acrD,aminoglycoside antibiotic,antibiotic efflux,91.032,100,0.0
+ARO:3000216,acrB,acrB,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,91.516,100,0.0
+ARO:3003923,oqxB,oqxB,diaminopyrimidine antibiotic;fluoroquinolone antibiotic;glycylcycline;nitrofuran antibiotic;tetracycline antibiotic,antibiotic efflux,99.81,100,0.0
+ARO:3000793,mdtB,mdtB,aminocoumarin antibiotic,antibiotic efflux,90.0,100,0.0
+ARO:3000502,AcrF,AcrF,cephalosporin;fluoroquinolone antibiotic;penicillin beta-lactam,antibiotic efflux,86.444,98,0.0
+ARO:3000794,mdtC,mdtC,aminocoumarin antibiotic,antibiotic efflux,91.549,97,0.0
+ARO:3005059,LptD,LptD,aminocoumarin antibiotic;carbapenem;nonribosomal peptide antibiotics;peptide antibiotic;rifamycin antibiotic,antibiotic efflux,100.0,100,0.0
+ARO:3005047,eptB,eptB,nonribosomal peptide antibiotics;peptide antibiotic,antibiotic target alteration,99.303,100,0.0
+ARO:3003950,msbA,msbA,nitroimidazole antibiotic,antibiotic efflux,92.784,100,0.0
+ARO:3005053,ArnT,ArnT,nonribosomal peptide antibiotics;peptide antibiotic,antibiotic target alteration,99.093,100,0.0
+ARO:3007682,MdtQ,MdtQ,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,99.791,100,0.0
+ARO:3004597,Klebsiella pneumoniae KpnH,Klebsiella pneumoniae KpnH,aminoglycoside antibiotic;carbapenem;cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;nonribosomal peptide antibiotics;penicillin beta-lactam;peptide antibiotic,antibiotic efflux,94.024,98,0.0
+ARO:3000074,emrB,emrB,fluoroquinolone antibiotic,antibiotic efflux,94.024,98,0.0
+ARO:3003952,YojI,YojI,lasso peptide antibiotics;peptide antibiotic;ribosomally synthesized and post-translationally modified peptide antibiotics,antibiotic efflux,84.095,100,0.0
+ARO:3000830,cpxA,cpxA,aminocoumarin antibiotic;aminoglycoside antibiotic,antibiotic efflux,94.748,100,0.0
+ARO:3004588,Klebsiella pneumoniae KpnG,Klebsiella pneumoniae KpnG,aminoglycoside antibiotic;carbapenem;cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;nonribosomal peptide antibiotics;penicillin beta-lactam;peptide antibiotic,antibiotic efflux,99.744,100,0.0
+ARO:3000237,TolC,TolC,aminocoumarin antibiotic;aminoglycoside antibiotic;carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;macrolide antibiotic;nonribosomal peptide antibiotics;penicillin beta-lactam;peptide antibiotic;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,83.401,99,0.0
+ARO:3000165,tet(A),tet(A),tetracycline antibiotic,antibiotic efflux,98.81,99,0.0
+ARO:3004122,Klebsiella pneumoniae OmpK37,Klebsiella pneumoniae OmpK37,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,99.465,100,0.0
+ARO:3003922,oqxA,oqxA,diaminopyrimidine antibiotic;fluoroquinolone antibiotic;glycylcycline;nitrofuran antibiotic;tetracycline antibiotic,antibiotic efflux,100.0,100,0.0
+ARO:3004041,Klebsiella pneumoniae acrA,Klebsiella pneumoniae acrA,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,95.238,100,0.0
+ARO:3003577,ugd,ugd,nonribosomal peptide antibiotics;peptide antibiotic,antibiotic target alteration,82.99,100,0.0
+ARO:3005044,OmpA,OmpA,nonribosomal peptide antibiotics;peptide antibiotic,reduced permeability to antibiotic,99.465,100,0.0
+ARO:3004042,Enterobacter cloacae acrA,Enterobacter cloacae acrA,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,87.657,100,0.0
+ARO:3000027,emrA,emrA,fluoroquinolone antibiotic,antibiotic efflux,81.538,100,0.0
+ARO:3001328,Escherichia coli mdfA,Escherichia coli mdfA,disinfecting agents and antiseptics;phenicol antibiotic;tetracycline antibiotic,antibiotic efflux,85.366,100,0.0
+ARO:3001327,MdtK,MdtK,fluoroquinolone antibiotic,antibiotic efflux,83.051,99,0.0
+ARO:3007509,Shigella flexneri acrA,Shigella flexneri acrA,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,84.635,100,0.0
+ARO:3001216,mdtH,mdtH,fluoroquinolone antibiotic,antibiotic efflux,85.464,99,0.0
+ARO:3004043,Escherichia coli acrA,Escherichia coli acrA,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,84.887,100,0.0
+ARO:3001329,mdtG,mdtG,phosphonic acid antibiotic,antibiotic efflux,86.802,97,0.0
+ARO:3009074,TEM-255,TEM-255,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005609,CTX-M-186,CTX-M-186,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008152,CTX-M-263,CTX-M-263,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3001070,SHV-11,SHV-11,cephalosporin;penicillin beta-lactam,antibiotic inactivation,100.0,100,0.0
+ARO:3008154,CTX-M-265,CTX-M-265,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.282,100,0.0
+ARO:3005241,SHV-225,SHV-225,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3003590,SHV-190,SHV-190,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001089,SHV-31,SHV-31,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001124,SHV-70,SHV-70,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001139,SHV-85,SHV-85,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3008153,CTX-M-264,CTX-M-264,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3001094,SHV-36,SHV-36,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001364,SHV-182,SHV-182,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009048,SHV-229,SHV-229,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009051,SHV-232,SHV-232,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001072,SHV-13,SHV-13,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001123,SHV-69,SHV-69,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001135,SHV-81,SHV-81,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001197,SHV-158,SHV-158,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001128,SHV-74,SHV-74,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001131,SHV-77,SHV-77,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001061,SHV-2A,SHV-2A,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001141,SHV-89,SHV-89,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001115,SHV-60,SHV-60,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001134,SHV-80,SHV-80,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001361,SHV-178,SHV-178,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001112,SHV-56,SHV-56,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001194,SHV-155,SHV-155,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001345,SHV-144,SHV-144,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001156,SHV-107,SHV-107,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001117,SHV-62,SHV-62,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001184,SHV-142,SHV-142,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005240,SHV-224,SHV-224,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005243,SHV-215,SHV-215,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009055,SHV-236,SHV-236,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009059,SHV-240,SHV-240,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001356,SHV-172,SHV-172,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001196,SHV-157,SHV-157,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001133,SHV-79,SHV-79,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001136,SHV-82,SHV-82,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001116,SHV-61,SHV-61,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001146,SHV-94,SHV-94,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001179,SHV-135,SHV-135,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001198,SHV-159,SHV-159,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001159,SHV-110,SHV-110,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005239,SHV-193,SHV-193,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001098,SHV-40,SHV-40,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001071,SHV-12,SHV-12,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001059,SHV-1,SHV-1,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001357,SHV-173,SHV-173,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005242,SHV-209,SHV-209,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001148,SHV-96,SHV-96,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005247,SHV-228,SHV-228,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001157,SHV-108,SHV-108,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005251,SHV-213,SHV-213,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001086,SHV-28,SHV-28,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001093,SHV-35,SHV-35,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001144,SHV-92,SHV-92,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001167,SHV-120,SHV-120,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3003154,SHV-187,SHV-187,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.958,100,0.0
+ARO:3001105,SHV-48,SHV-48,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001138,SHV-84,SHV-84,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001087,SHV-29,SHV-29,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001077,SHV-19,SHV-19,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005249,SHV-203,SHV-203,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3003152,SHV-185,SHV-185,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001096,SHV-38,SHV-38,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001152,SHV-103,SHV-103,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005235,SHV-214,SHV-214,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005233,SHV-227,SHV-227,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001145,SHV-93,SHV-93,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001189,SHV-150,SHV-150,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001083,SHV-25,SHV-25,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001130,SHV-76,SHV-76,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005212,SHV-212,SHV-212,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001067,SHV-8,SHV-8,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005228,SHV-226,SHV-226,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001122,SHV-67,SHV-67,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001151,SHV-102,SHV-102,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001200,SHV-161,SHV-161,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3009063,SHV-244,SHV-244,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001099,SHV-41,SHV-41,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3009057,SHV-238,SHV-238,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001137,SHV-83,SHV-83,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.649,99,0.0
+ARO:3001340,SHV-119,SHV-119,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001165,SHV-116,SHV-116,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001106,SHV-49,SHV-49,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001341,SHV-132,SHV-132,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001178,SHV-134,SHV-134,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001060,SHV-2,SHV-2,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005214,SHV-197,SHV-197,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005223,SHV-194,SHV-194,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001121,SHV-66,SHV-66,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005237,SHV-1b-b,SHV-1b-b,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005234,SHV-223,SHV-223,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3009054,SHV-235,SHV-235,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001158,SHV-109,SHV-109,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001120,SHV-65,SHV-65,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001132,SHV-78,SHV-78,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001084,SHV-26,SHV-26,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001119,SHV-64,SHV-64,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001168,SHV-121,SHV-121,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001187,SHV-148,SHV-148,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001347,SHV-164,SHV-164,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001362,SHV-179,SHV-179,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001085,SHV-27,SHV-27,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001140,SHV-86,SHV-86,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001064,SHV-5,SHV-5,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001150,SHV-101,SHV-101,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001344,SHV-143,SHV-143,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001160,SHV-111,SHV-111,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3009049,SHV-230,SHV-230,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001095,SHV-37,SHV-37,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001109,SHV-52,SHV-52,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001100,SHV-42,SHV-42,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001101,SHV-43,SHV-43,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001091,SHV-33,SHV-33,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001149,SHV-97,SHV-97,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005253,SHV-202,SHV-202,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.611,100,0.0
+ARO:3001155,SHV-106,SHV-106,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005250,SHV-217,SHV-217,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3009056,SHV-237,SHV-237,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001337,SHV-99,SHV-99,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001118,SHV-63,SHV-63,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001336,SHV-98,SHV-98,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001074,SHV-15,SHV-15,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001065,SHV-6,SHV-6,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001185,SHV-145,SHV-145,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001199,SHV-160,SHV-160,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001346,SHV-146,SHV-146,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001177,SHV-133,SHV-133,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001082,SHV-24,SHV-24,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005236,SHV-207,SHV-207,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005248,SHV-200,SHV-200,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005232,SHV-199,SHV-199,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001129,SHV-75,SHV-75,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005231,SHV-219,SHV-219,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005226,SHV-208,SHV-208,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001113,SHV-57,SHV-57,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001195,SHV-156,SHV-156,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005225,SHV-210,SHV-210,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005229,SHV-196,SHV-196,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001352,SHV-168,SHV-168,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001181,SHV-137,SHV-137,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009052,SHV-233,SHV-233,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001073,SHV-14,SHV-14,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001192,SHV-153,SHV-153,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001183,SHV-141,SHV-141,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009060,SHV-241,SHV-241,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005208,SHV-222,SHV-222,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001107,SHV-50,SHV-50,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001350,SHV-180,SHV-180,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001182,SHV-140,SHV-140,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.298,99,0.0
+ARO:3001355,SHV-171,SHV-171,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001125,SHV-71,SHV-71,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005211,SHV-201,SHV-201,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005230,SHV-211,SHV-211,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005227,SHV-206,SHV-206,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001351,SHV-183,SHV-183,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.955,100,0.0
+ARO:3001190,SHV-151,SHV-151,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001186,SHV-147,SHV-147,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3003156,SHV-189,SHV-189,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001201,SHV-162,SHV-162,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001090,SHV-32,SHV-32,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001164,SHV-115,SHV-115,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005207,SHV-205,SHV-205,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3003591,SHV-191,SHV-191,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001111,SHV-55,SHV-55,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005210,SHV-195,SHV-195,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005238,SHV-218,SHV-218,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001126,SHV-72,SHV-72,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3003153,SHV-186,SHV-186,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009062,SHV-243,SHV-243,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001104,SHV-46,SHV-46,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3009053,SHV-234,SHV-234,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009058,SHV-239,SHV-239,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001103,SHV-45,SHV-45,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001193,SHV-154,SHV-154,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001176,SHV-129,SHV-129,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005252,SHV-221,SHV-221,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3003155,SHV-188,SHV-188,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.276,100,0.0
+ARO:3001203,SHV-165,SHV-165,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001202,SHV-163,SHV-163,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005209,SHV-198,SHV-198,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005213,SHV-204,SHV-204,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001088,SHV-30,SHV-30,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005215,SHV-216,SHV-216,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009061,SHV-242,SHV-242,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001114,SHV-59,SHV-59,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001191,SHV-152,SHV-152,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009050,SHV-231,SHV-231,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3009064,SHV-245,SHV-245,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3001338,SHV-100,SHV-100,cephalosporin;penicillin beta-lactam,antibiotic inactivation,94.983,100,0.0
+ARO:3001188,SHV-149,SHV-149,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001076,SHV-18,SHV-18,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3005224,SHV-220,SHV-220,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001066,SHV-7,SHV-7,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3001092,SHV-34,SHV-34,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3001878,CTX-M-15,CTX-M-15,azole antibiotic;cephalosporin;imidazole antibiotic;penicillin beta-lactam,antibiotic inactivation,100.0,100,0.0
+ARO:3001154,SHV-105,SHV-105,cephalosporin;penicillin beta-lactam,antibiotic inactivation,97.902,100,0.0
+ARO:3002660,APH(6)-Id,APH(6)-Id,aminoglycoside antibiotic,antibiotic inactivation,99.64,100,0.0
+ARO:3001175,SHV-128,SHV-128,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3005661,CTX-M-238,CTX-M-238,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005655,CTX-M-232,CTX-M-232,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005641,CTX-M-218,CTX-M-218,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001127,SHV-73,SHV-73,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.94,99,0.0
+ARO:3005605,CTX-M-182,CTX-M-182,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008163,CTX-M-274,CTX-M-274,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001997,CTX-M-139,CTX-M-139,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3002000,CTX-M-142,CTX-M-142,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005593,CTX-M-170,CTX-M-170,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3003647,CTX-M-163,CTX-M-163,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005631,CTX-M-208,CTX-M-208,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001890,CTX-M-28,CTX-M-28,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005660,CTX-M-237,CTX-M-237,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005651,CTX-M-228,CTX-M-228,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005617,CTX-M-194,CTX-M-194,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005616,CTX-M-193,CTX-M-193,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005612,CTX-M-189,CTX-M-189,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005607,CTX-M-184,CTX-M-184,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005592,CTX-M-169,CTX-M-169,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001948,CTX-M-88,CTX-M-88,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008147,CTX-M-258,CTX-M-258,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005606,CTX-M-183,CTX-M-183,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008164,CTX-M-275,CTX-M-275,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008148,CTX-M-259,CTX-M-259,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001962,CTX-M-103,CTX-M-103,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3002001,CTX-M-143,CTX-M-143,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3002011,CTX-M-154,CTX-M-154,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001986,CTX-M-127,CTX-M-127,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001917,CTX-M-55,CTX-M-55,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008165,CTX-M-276,CTX-M-276,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008160,CTX-M-271,CTX-M-271,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008155,CTX-M-266,CTX-M-266,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3003164,CTX-M-156,CTX-M-156,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005648,CTX-M-225,CTX-M-225,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005633,CTX-M-210,CTX-M-210,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005639,CTX-M-216,CTX-M-216,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005611,CTX-M-188,CTX-M-188,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001895,CTX-M-33,CTX-M-33,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005654,CTX-M-231,CTX-M-231,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005603,CTX-M-180,CTX-M-180,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005596,CTX-M-173,CTX-M-173,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005620,CTX-M-197,CTX-M-197,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005601,CTX-M-178,CTX-M-178,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005599,CTX-M-176,CTX-M-176,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005604,CTX-M-181,CTX-M-181,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001974,CTX-M-114,CTX-M-114,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001977,CTX-M-117,CTX-M-117,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005632,CTX-M-209,CTX-M-209,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005666,CTX-M-244,CTX-M-244,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008162,CTX-M-273,CTX-M-273,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008157,CTX-M-268,CTX-M-268,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008150,CTX-M-261,CTX-M-261,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001169,SHV-122,SHV-122,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.606,100,0.0
+ARO:3001960,CTX-M-101,CTX-M-101,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008145,CTX-M-256,CTX-M-256,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001075,SHV-16,SHV-16,cephalosporin;penicillin beta-lactam,antibiotic inactivation,97.251,100,0.0
+ARO:3001932,CTX-M-71,CTX-M-71,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3001866,CTX-M-3,CTX-M-3,azole antibiotic;cephalosporin;imidazole antibiotic;penicillin beta-lactam,antibiotic inactivation,99.656,100,0.0
+ARO:3001943,CTX-M-82,CTX-M-82,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3003165,CTX-M-157,CTX-M-157,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005625,CTX-M-202,CTX-M-202,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005613,CTX-M-190,CTX-M-190,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001956,CTX-M-96,CTX-M-96,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3001891,CTX-M-29,CTX-M-29,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3005595,CTX-M-172,CTX-M-172,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005630,CTX-M-207,CTX-M-207,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005626,CTX-M-203,CTX-M-203,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001940,CTX-M-79,CTX-M-79,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001927,CTX-M-66,CTX-M-66,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3002007,CTX-M-150,CTX-M-150,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3008151,CTX-M-262,CTX-M-262,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005653,CTX-M-230,CTX-M-230,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3003648,CTX-M-164,CTX-M-164,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3008143,CTX-M-254,CTX-M-254,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3008140,CTX-M-251,CTX-M-251,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001941,CTX-M-80,CTX-M-80,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005602,CTX-M-179,CTX-M-179,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005627,CTX-M-204,CTX-M-204,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001875,CTX-M-12,CTX-M-12,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3001995,CTX-M-136,CTX-M-136,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001892,CTX-M-30,CTX-M-30,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3003163,CTX-M-155,CTX-M-155,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005649,CTX-M-226,CTX-M-226,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001884,CTX-M-22,CTX-M-22,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005629,CTX-M-206,CTX-M-206,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005643,CTX-M-220,CTX-M-220,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3003646,CTX-M-162,CTX-M-162,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3002002,CTX-M-144,CTX-M-144,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001894,CTX-M-32,CTX-M-32,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3005590,CTX-M-167,CTX-M-167,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001923,CTX-M-62,CTX-M-62,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3008135,CTX-M-245,CTX-M-245,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005600,CTX-M-177,CTX-M-177,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001930,CTX-M-69,CTX-M-69,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3001916,CTX-M-54,CTX-M-54,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001068,SHV-9,SHV-9,cephalosporin;penicillin beta-lactam,antibiotic inactivation,97.552,100,0.0
+ARO:3001904,CTX-M-42,CTX-M-42,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3005647,CTX-M-224,CTX-M-224,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.656,100,0.0
+ARO:3005634,CTX-M-211,CTX-M-211,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.654,98,0.0
+ARO:3005650,CTX-M-227,CTX-M-227,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3001921,CTX-M-60,CTX-M-60,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.282,100,0.0
+ARO:3005610,CTX-M-187,CTX-M-187,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.31,99,0.0
+ARO:3001922,CTX-M-61,CTX-M-61,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3008146,CTX-M-257,CTX-M-257,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3000873,TEM-1,TEM-1,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,100.0,100,0.0
+ARO:3001015,TEM-148,TEM-148,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001204,SHV-167,SHV-167,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.582,100,0.0
+ARO:3001873,CTX-M-10,CTX-M-10,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3001976,CTX-M-116,CTX-M-116,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3001933,CTX-M-72,CTX-M-72,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001915,CTX-M-53,CTX-M-53,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3001914,CTX-M-52,CTX-M-52,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3001037,TEM-171,TEM-171,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001899,CTX-M-37,CTX-M-37,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3001898,CTX-M-36,CTX-M-36,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3001929,CTX-M-68,CTX-M-68,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3005635,CTX-M-212,CTX-M-212,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3005659,CTX-M-236,CTX-M-236,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.313,100,0.0
+ARO:3001394,TEM-217,TEM-217,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000888,TEM-17,TEM-17,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005262,TEM-231,TEM-231,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001004,TEM-141,TEM-141,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000967,TEM-104,TEM-104,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000903,TEM-33,TEM-33,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001864,CTX-M-1,CTX-M-1,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.282,100,0.0
+ARO:3000968,TEM-105,TEM-105,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000984,TEM-122,TEM-122,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001390,TEM-213,TEM-213,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000936,TEM-70,TEM-70,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005265,TEM-234,TEM-234,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3008149,CTX-M-260,CTX-M-260,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.969,100,0.0
+ARO:3000874,TEM-2,TEM-2,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001041,TEM-176,TEM-176,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000910,TEM-40,TEM-40,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009075,TEM-256,TEM-256,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000990,TEM-128,TEM-128,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009067,TEM-248,TEM-248,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005259,TEM-228,TEM-228,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001383,TEM-206,TEM-206,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001044,TEM-181,TEM-181,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001051,TEM-191,TEM-191,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001046,TEM-186,TEM-186,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001022,TEM-156,TEM-156,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001017,TEM-150,TEM-150,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000999,TEM-135,TEM-135,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000899,TEM-29,TEM-29,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001057,TEM-198,TEM-198,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000904,TEM-34,TEM-34,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001045,TEM-183,TEM-183,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000979,TEM-116,TEM-116,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001386,TEM-209,TEM-209,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009076,TEM-257,TEM-257,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3007453,TEM-244,TEM-244,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000942,TEM-76,TEM-76,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005268,TEM-237,TEM-237,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3007454,TEM-245,TEM-245,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001392,TEM-215,TEM-215,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001049,TEM-189,TEM-189,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001967,CTX-M-107,CTX-M-107,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.652,100,0.0
+ARO:3000900,TEM-30,TEM-30,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000989,TEM-127,TEM-127,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000890,TEM-19,TEM-19,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001885,CTX-M-23,CTX-M-23,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3001034,TEM-168,TEM-168,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000948,TEM-81,TEM-81,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000924,TEM-55,TEM-55,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000884,TEM-12,TEM-12,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001968,CTX-M-108,CTX-M-108,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.652,100,0.0
+ARO:3001385,TEM-208,TEM-208,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001387,TEM-210,TEM-210,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000966,TEM-103,TEM-103,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001896,CTX-M-34,CTX-M-34,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.625,100,0.0
+ARO:3005260,TEM-229,TEM-229,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3003157,TEM-219,TEM-219,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000951,TEM-84,TEM-84,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001969,CTX-M-109,CTX-M-109,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,99.652,99,0.0
+ARO:3007451,TEM-247,TEM-247,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3001376,TEM-196,TEM-196,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000926,TEM-57,TEM-57,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005266,TEM-235,TEM-235,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005645,CTX-M-222,CTX-M-222,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3000923,TEM-54,TEM-54,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000962,TEM-95,TEM-95,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000878,TEM-6,TEM-6,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001030,TEM-164,TEM-164,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3002004,CTX-M-146,CTX-M-146,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3001012,TEM-145,TEM-145,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000963,TEM-96,TEM-96,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3005598,CTX-M-175,CTX-M-175,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3001378,TEM-201,TEM-201,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000937,TEM-71,TEM-71,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000914,TEM-45,TEM-45,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000949,TEM-82,TEM-82,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001026,TEM-160,TEM-160,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001389,TEM-212,TEM-212,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000907,TEM-37,TEM-37,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000905,TEM-35,TEM-35,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000886,TEM-15,TEM-15,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001032,TEM-166,TEM-166,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000969,TEM-106,TEM-106,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000957,TEM-90,TEM-90,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000946,TEM-79,TEM-79,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3009068,TEM-249,TEM-249,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000898,TEM-28,TEM-28,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005261,TEM-230,TEM-230,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3009077,TEM-258,TEM-258,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3003650,CTX-M-166,CTX-M-166,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3000891,TEM-20,TEM-20,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000988,TEM-126,TEM-126,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005263,TEM-232,TEM-232,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001006,TEM-143,TEM-143,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000947,TEM-80,TEM-80,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000996,TEM-132,TEM-132,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001014,TEM-147,TEM-147,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3003166,CTX-M-158,CTX-M-158,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3000975,TEM-112,TEM-112,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000939,TEM-73,TEM-73,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000882,TEM-10,TEM-10,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000896,TEM-26,TEM-26,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3008136,CTX-M-246,CTX-M-246,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3001023,TEM-157,TEM-157,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000883,TEM-11,TEM-11,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001996,CTX-M-138,CTX-M-138,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3000902,TEM-32,TEM-32,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001393,TEM-216,TEM-216,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000906,TEM-36,TEM-36,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001020,TEM-154,TEM-154,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000901,TEM-31,TEM-31,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,0.0
+ARO:3000993,TEM-129,TEM-129,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009071,TEM-252,TEM-252,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000972,TEM-109,TEM-109,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001056,TEM-197,TEM-197,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001024,TEM-158,TEM-158,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005257,TEM-226,TEM-226,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001919,CTX-M-58,CTX-M-58,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,97.938,100,0.0
+ARO:3001003,TEM-139,TEM-139,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3000930,TEM-61,TEM-61,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000974,TEM-111,TEM-111,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001013,TEM-146,TEM-146,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000916,TEM-47,TEM-47,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009072,TEM-253,TEM-253,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000887,TEM-16,TEM-16,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001007,TEM-144,TEM-144,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001035,TEM-169,TEM-169,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3001021,TEM-155,TEM-155,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000960,TEM-93,TEM-93,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000955,TEM-88,TEM-88,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005272,TEM-242,TEM-242,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3004621,AAC(3)-IIe,AAC(3)-IIe,aminoglycoside antibiotic,antibiotic inactivation,98.951,100,0.0
+ARO:3000921,TEM-52,TEM-52,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001374,TEM-185,TEM-185,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3005270,TEM-240,TEM-240,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000875,TEM-3,TEM-3,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001005,TEM-142,TEM-142,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000877,TEM-5,TEM-5,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001029,TEM-163,TEM-163,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000934,TEM-67,TEM-67,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005267,TEM-236,TEM-236,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000912,TEM-43,TEM-43,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3009066,TEM-239,TEM-239,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.303,100,0.0
+ARO:3000938,TEM-72,TEM-72,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3009070,TEM-251,TEM-251,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000977,TEM-114,TEM-114,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3000965,TEM-102,TEM-102,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3000964,TEM-101,TEM-101,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001000,TEM-136,TEM-136,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3007448,TEM-246,TEM-246,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,0.0
+ARO:3000998,TEM-134,TEM-134,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001369,TEM-153,TEM-153,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000959,TEM-92,TEM-92,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3000880,TEM-8,TEM-8,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001019,TEM-152,TEM-152,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3000958,TEM-91,TEM-91,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005271,TEM-241,TEM-241,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001002,TEM-138,TEM-138,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000950,TEM-83,TEM-83,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000976,TEM-113,TEM-113,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3005256,TEM-225,TEM-225,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001375,TEM-184,TEM-184,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3001018,TEM-151,TEM-151,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3000935,TEM-68,TEM-68,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001382,TEM-205,TEM-205,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3001050,TEM-190,TEM-190,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000909,TEM-39,TEM-39,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3005269,TEM-238,TEM-238,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000970,TEM-107,TEM-107,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3000892,TEM-21,TEM-21,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3001373,TEM-182,TEM-182,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000944,TEM-78,TEM-78,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3000894,TEM-24,TEM-24,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3005258,TEM-227,TEM-227,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3001991,CTX-M-132,CTX-M-132,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,96.907,100,0.0
+ARO:3001016,TEM-149,TEM-149,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3009073,TEM-254,TEM-254,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3006139,TEM-98,TEM-98,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,0.0
+ARO:3001028,TEM-162,TEM-162,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,97.552,100,0.0
+ARO:3005264,TEM-233,TEM-233,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,1.0299999999999998e-180
+ARO:3000994,TEM-130,TEM-130,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3000971,TEM-108,TEM-108,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,0.0
+ARO:3000983,TEM-121,TEM-121,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,97.902,100,0.0
+ARO:3001055,TEM-195,TEM-195,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,0.0
+ARO:3003578,PmrF,PmrF,nonribosomal peptide antibiotics;peptide antibiotic,antibiotic target alteration,83.901,100,1.04e-179
+ARO:3008652,OXA-1242,OXA-1242,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,1.06e-180
+ARO:3001782,OXA-48,OXA-48,carbapenem;penicillin beta-lactam,antibiotic inactivation,100.0,100,0.0
+ARO:3006152,OKP-C-1,OKP-C-1,cephalosporin;penicillin beta-lactam,antibiotic inactivation,93.706,100,1.54e-180
+ARO:3006140,TEM-99,TEM-99,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,2.56e-180
+ARO:3001501,OXA-252,OXA-252,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,1.59e-180
+ARO:3005735,OXA-505,OXA-505,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,2.04e-180
+ARO:3008716,OXA-1306,OXA-1306,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,2.04e-180
+ARO:3000954,TEM-87,TEM-87,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,3.14e-180
+ARO:3007562,OXA-1039,OXA-1039,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,1.33e-180
+ARO:3001042,TEM-177,TEM-177,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,97.552,100,3.14e-180
+ARO:3000987,TEM-125,TEM-125,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,5.14e-180
+ARO:3008723,OXA-933,OXA-933,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,2.38e-180
+ARO:3005749,OXA-519,OXA-519,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,1.93e-180
+ARO:3008585,OXA-1167,OXA-1167,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,3.06e-180
+ARO:3008622,OXA-1212,OXA-1212,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,3.22e-180
+ARO:3001776,OXA-162,OXA-162,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,3.06e-180
+ARO:3008724,OXA-934,OXA-934,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,3.41e-180
+ARO:3005744,OXA-514,OXA-514,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,4.1e-180
+ARO:3001058,TEM-199,TEM-199,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.587,100,6.26e-180
+ARO:3001774,OXA-370,OXA-370,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,3.44e-180
+ARO:3005790,OXA-566,OXA-566,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,5.42e-180
+ARO:3005745,OXA-515,OXA-515,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,9.68e-180
+ARO:3001786,OXA-244,OXA-244,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,7.389999999999999e-180
+ARO:3006106,OXA-920,OXA-920,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,5.91e-180
+ARO:3006086,OXA-894,OXA-894,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,5.47e-180
+ARO:3006104,OXA-918,OXA-918,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,5.47e-180
+ARO:3001787,OXA-245,OXA-245,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.623,100,6.27e-180
+ARO:3007561,OXA-1038,OXA-1038,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,1.1500000000000001e-179
+ARO:3000986,TEM-124,TEM-124,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,2.21e-179
+ARO:3000985,TEM-123,TEM-123,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,1.61e-179
+ARO:3001173,SHV-126,SHV-126,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.893,100,4.180000000000001e-179
+ARO:3001788,OXA-204,OXA-204,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,2.6200000000000004e-179
+ARO:3005770,OXA-546,OXA-546,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,1.54e-179
+ARO:3005771,OXA-547,OXA-547,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.868,100,2.8300000000000003e-179
+ARO:3001607,OXA-416,OXA-416,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.868,100,1.4000000000000002e-179
+ARO:3000929,TEM-60,TEM-60,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,97.552,100,4.32e-179
+ARO:3001172,SHV-125,SHV-125,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.262,100,6.85e-179
+ARO:3001814,OXA-199,OXA-199,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.868,100,7.1e-179
+ARO:3005767,OXA-538,OXA-538,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.868,100,1.09e-178
+ARO:3001174,SHV-127,SHV-127,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.524,100,1.82e-178
+ARO:3008714,OXA-1304,OXA-1304,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,6.83e-179
+ARO:3001784,OXA-181,OXA-181,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.491,100,6.57e-179
+ARO:3008623,OXA-1213,OXA-1213,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,8.29e-179
+ARO:3004845,LEN-42,LEN-42,penicillin beta-lactam,antibiotic inactivation,91.958,100,5.24e-178
+ARO:3001171,SHV-124,SHV-124,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.524,100,2.21e-178
+ARO:3001054,TEM-194,TEM-194,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,96.154,100,5.82e-178
+ARO:3003158,TEM-220,TEM-220,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,5.18e-178
+ARO:3008621,OXA-1211,OXA-1211,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,6.69e-178
+ARO:3008564,OXA-1146,OXA-1146,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,5.76e-178
+ARO:3008537,OXA-1119,OXA-1119,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,5.16e-178
+ARO:3004842,LEN-39,LEN-39,penicillin beta-lactam,antibiotic inactivation,91.958,100,1.2e-177
+ARO:3003843,leuO,leuO,disinfecting agents and antiseptics;nucleoside antibiotic,antibiotic efflux,83.444,96,4.54e-177
+ARO:3008718,OXA-1308,OXA-1308,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,3.71e-178
+ARO:3005993,OXA-793,OXA-793,carbapenem;penicillin beta-lactam,antibiotic inactivation,99.245,100,5.929999999999998e-178
+ARO:3006110,OXA-924,OXA-924,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,3.93e-178
+ARO:3006109,OXA-923,OXA-923,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,3.82e-178
+ARO:3001147,SHV-95,SHV-95,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,1.56e-177
+ARO:3001153,SHV-104,SHV-104,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,1.56e-177
+ARO:3004623,AAC(3)-IId,AAC(3)-IId,aminoglycoside antibiotic,antibiotic inactivation,96.503,100,8.99e-178
+ARO:3001053,TEM-193,TEM-193,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,96.503,100,7.34e-178
+ARO:3008636,OXA-1226,OXA-1226,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,5.16e-178
+ARO:3008715,OXA-1305,OXA-1305,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,3.89e-178
+ARO:3001778,OXA-232,OXA-232,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,3.82e-178
+ARO:3001102,SHV-44,SHV-44,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.301,100,1.56e-177
+ARO:3004846,LEN-43,LEN-43,penicillin beta-lactam,antibiotic inactivation,91.608,100,4.07e-177
+ARO:3008613,OXA-1201,OXA-1201,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,9.669999999999999e-178
+ARO:3001170,SHV-123,SHV-123,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.524,100,1.63e-177
+ARO:3000911,TEM-42,TEM-42,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.221,100,1.59e-177
+ARO:3003641,OXA-484,OXA-484,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,9.95e-178
+ARO:3008717,OXA-1307,OXA-1307,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,9.669999999999999e-178
+ARO:3004844,LEN-41,LEN-41,penicillin beta-lactam,antibiotic inactivation,91.958,100,2.71e-177
+ARO:3008719,OXA-1309,OXA-1309,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,1.02e-177
+ARO:3005747,OXA-517,OXA-517,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.868,100,1.44e-177
+ARO:3002462,LEN-12,LEN-12,penicillin beta-lactam,antibiotic inactivation,91.608,100,4.36e-177
+ARO:3008597,OXA-1181,OXA-1181,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,2e-177
+ARO:3001062,SHV-3,SHV-3,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,7.34e-177
+ARO:3001874,CTX-M-11,CTX-M-11,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,98.582,100,6.53e-177
+ARO:3002639,APH(3'')-Ib,APH(3'')-Ib,aminoglycoside antibiotic,antibiotic inactivation,99.251,100,2.86e-177
+ARO:3001982,CTX-M-123,CTX-M-123,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,94.502,100,9.699999999999999e-177
+ARO:3006030,OXA-833,OXA-833,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,1.92e-177
+ARO:3000928,TEM-59,TEM-59,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.278,100,1.12e-176
+ARO:3001108,SHV-51,SHV-51,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.951,100,1.44e-176
+ARO:3002461,LEN-11,LEN-11,penicillin beta-lactam,antibiotic inactivation,91.608,100,1.23e-176
+ARO:3006108,OXA-922,OXA-922,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,6.31e-177
+ARO:3004841,LEN-38,LEN-38,penicillin beta-lactam,antibiotic inactivation,91.259,100,1.04e-176
+ARO:3004843,LEN-40,LEN-40,penicillin beta-lactam,antibiotic inactivation,91.259,100,1.0599999999999999e-176
+ARO:3002466,LEN-19,LEN-19,penicillin beta-lactam,antibiotic inactivation,91.608,100,1.55e-176
+ARO:3002456,LEN-5,LEN-5,penicillin beta-lactam,antibiotic inactivation,91.608,100,1.9099999999999998e-176
+ARO:3008473,OXA-1055,OXA-1055,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.868,100,4.93e-177
+ARO:3008617,OXA-1205,OXA-1205,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,1.05e-176
+ARO:3004840,LEN-34,LEN-34,penicillin beta-lactam,antibiotic inactivation,91.259,100,2.93e-176
+ARO:3002468,LEN-21,LEN-21,penicillin beta-lactam,antibiotic inactivation,91.608,100,2.9799999999999998e-176
+ARO:3002464,LEN-16,LEN-16,penicillin beta-lactam,antibiotic inactivation,91.259,100,2.6599999999999998e-176
+ARO:3001063,SHV-4,SHV-4,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.601,100,2.3399999999999998e-176
+ARO:3002535,AAC(3)-IIc,AAC(3)-IIc,aminoglycoside antibiotic,antibiotic inactivation,95.804,100,8.62e-176
+ARO:3005657,CTX-M-234,CTX-M-234,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,93.814,100,1.04e-175
+ARO:3004848,LEN-55,LEN-55,penicillin beta-lactam,antibiotic inactivation,91.259,100,7.33e-176
+ARO:3002474,LEN-26,LEN-26,penicillin beta-lactam,antibiotic inactivation,90.559,100,5.1799999999999996e-176
+ARO:3001596,OXA-405,OXA-405,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.491,100,2.74e-176
+ARO:3002455,LEN-2,LEN-2,penicillin beta-lactam,antibiotic inactivation,91.259,100,7.05e-176
+ARO:3002470,LEN-23,LEN-23,penicillin beta-lactam,antibiotic inactivation,90.909,100,6.4e-176
+ARO:3002010,CTX-M-153,CTX-M-153,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,94.158,100,5.42e-176
+ARO:3000956,TEM-89,TEM-89,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.561,100,3.69e-176
+ARO:3002473,LEN-17,LEN-17,penicillin beta-lactam,antibiotic inactivation,91.608,100,4.98e-176
+ARO:3002457,LEN-7,LEN-7,penicillin beta-lactam,antibiotic inactivation,91.259,100,7.4e-176
+ARO:3002469,LEN-22,LEN-22,penicillin beta-lactam,antibiotic inactivation,91.259,100,7.33e-176
+ARO:3008619,OXA-1207,OXA-1207,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,3.33e-176
+ARO:3006932,LEN-27,LEN-27,penicillin beta-lactam,antibiotic inactivation,91.259,100,8.9e-176
+ARO:3004829,LEN-37,LEN-37,penicillin beta-lactam,antibiotic inactivation,90.909,100,1.25e-175
+ARO:3008612,OXA-1200,OXA-1200,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.491,100,3.9299999999999996e-176
+ARO:3002465,LEN-18,LEN-18,penicillin beta-lactam,antibiotic inactivation,91.259,100,1.43e-175
+ARO:3004849,LEN-58,LEN-58,penicillin beta-lactam,antibiotic inactivation,91.259,100,1.12e-175
+ARO:3006934,LEN-31,LEN-31,penicillin beta-lactam,antibiotic inactivation,91.259,100,2.41e-175
+ARO:3008433,OXA-1012,OXA-1012,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.491,100,4.05e-176
+ARO:3004828,LEN-36,LEN-36,penicillin beta-lactam,antibiotic inactivation,91.259,100,2.41e-175
+ARO:3002459,LEN-9,LEN-9,penicillin beta-lactam,antibiotic inactivation,90.909,100,1.09e-175
+ARO:3005791,OXA-567,OXA-567,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.491,100,4.15e-176
+ARO:3002467,LEN-20,LEN-20,penicillin beta-lactam,antibiotic inactivation,91.259,100,1.73e-175
+ARO:3002533,AAC(3)-IIa,AAC(3)-IIa,aminoglycoside antibiotic,antibiotic inactivation,95.105,100,1.34e-175
+ARO:3002463,LEN-13,LEN-13,penicillin beta-lactam,antibiotic inactivation,90.909,100,2.34e-175
+ARO:3004847,LEN-51,LEN-51,penicillin beta-lactam,antibiotic inactivation,90.559,100,2.23e-175
+ARO:3002460,LEN-10,LEN-10,penicillin beta-lactam,antibiotic inactivation,90.909,100,1.84e-175
+ARO:3004838,LEN-30,LEN-30,penicillin beta-lactam,antibiotic inactivation,91.259,100,2.34e-175
+ARO:3002471,LEN-24,LEN-24,penicillin beta-lactam,antibiotic inactivation,90.909,100,3.48e-175
+ARO:3006933,LEN-28,LEN-28,penicillin beta-lactam,antibiotic inactivation,90.909,100,3.48e-175
+ARO:3004827,LEN-35,LEN-35,penicillin beta-lactam,antibiotic inactivation,91.579,99,3.1e-175
+ARO:3002479,LEN-25,LEN-25,penicillin beta-lactam,antibiotic inactivation,90.559,100,8.46e-175
+ARO:3008650,OXA-1240,OXA-1240,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,2.88e-175
+ARO:3000893,TEM-22,TEM-22,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,4.87e-175
+ARO:3001783,OXA-163,OXA-163,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,2.91e-175
+ARO:3006114,OXA-929,OXA-929,carbapenem;penicillin beta-lactam,antibiotic inactivation,98.113,100,2.93e-175
+ARO:3003595,OXA-439,OXA-439,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,1.64e-174
+ARO:3004839,LEN-32,LEN-32,penicillin beta-lactam,antibiotic inactivation,90.21,100,5.21e-174
+ARO:3003594,OXA-438,OXA-438,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,1.27e-174
+ARO:3005991,OXA-788,OXA-788,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,8.84e-175
+ARO:3002458,LEN-8,LEN-8,penicillin beta-lactam,antibiotic inactivation,90.21,100,2.81e-174
+ARO:3001791,OXA-247,OXA-247,carbapenem;penicillin beta-lactam,antibiotic inactivation,97.736,100,2.39e-174
+ARO:3005255,TEM-224,TEM-224,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,1.23e-173
+ARO:3005273,TEM-243,TEM-243,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,5.9e-174
+ARO:3001384,TEM-207,TEM-207,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,4.45e-173
+ARO:3001388,TEM-211,TEM-211,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,97.902,100,9.46e-173
+ARO:3002419,OKP-A-2,OKP-A-2,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,2.9699999999999995e-172
+ARO:3001001,TEM-137,TEM-137,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,1.5e-172
+ARO:3002430,OKP-A-13,OKP-A-13,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,1.64e-171
+ARO:3002418,OKP-A-1,OKP-A-1,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,2.93e-171
+ARO:3002420,OKP-A-3,OKP-A-3,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,4.08e-171
+ARO:3002421,OKP-A-4,OKP-A-4,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,4.04e-171
+ARO:3002422,OKP-A-5,OKP-A-5,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,5.55e-171
+ARO:3001427,OXA-33,OXA-33,penicillin beta-lactam,antibiotic inactivation,99.219,100,2.02e-171
+ARO:3001925,CTX-M-64,CTX-M-64,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,91.753,100,8.99e-171
+ARO:3002426,OKP-A-9,OKP-A-9,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,1.4499999999999998e-170
+ARO:3001078,SHV-20,SHV-20,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.462,100,1e-170
+ARO:3002431,OKP-A-14,OKP-A-14,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,3.05e-170
+ARO:3000922,TEM-53,TEM-53,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,3.62e-170
+ARO:3000982,TEM-120,TEM-120,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,3.1000000000000002e-170
+ARO:3001391,TEM-214,TEM-214,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.65,100,2.9e-170
+ARO:3000973,TEM-110,TEM-110,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,3.8000000000000005e-170
+ARO:3000978,TEM-115,TEM-115,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.301,100,5.07e-170
+ARO:3000997,TEM-133,TEM-133,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,9.79e-170
+ARO:3001048,TEM-188,TEM-188,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,8.719999999999999e-170
+ARO:3001079,SHV-21,SHV-21,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.077,100,3.3e-170
+ARO:3006863,AAK-1,AAK-1,carbapenem,antibiotic inactivation,92.657,100,1.34e-169
+ARO:3001080,SHV-22,SHV-22,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.077,100,6.74e-170
+ARO:3001025,TEM-159,TEM-159,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.951,100,1.47e-169
+ARO:3005622,CTX-M-199,CTX-M-199,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,91.065,100,9.98e-170
+ARO:3002478,LEN-15,LEN-15,penicillin beta-lactam,antibiotic inactivation,90.614,99,2.1e-169
+ARO:3001043,TEM-178,TEM-178,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,97.203,100,2.36e-169
+ARO:3009069,TEM-250,TEM-250,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,9.14e-169
+ARO:3003128,OXA-436,OXA-436,carbapenem;penicillin beta-lactam,antibiotic inactivation,91.321,100,3.75e-169
+ARO:3001081,SHV-23,SHV-23,cephalosporin;penicillin beta-lactam,antibiotic inactivation,97.692,100,1.55e-169
+ARO:3000876,TEM-4,TEM-4,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,5.530000000000001e-169
+ARO:3002454,LEN-1,LEN-1,penicillin beta-lactam,antibiotic inactivation,90.253,99,6.190000000000001e-169
+ARO:3000931,TEM-63,TEM-63,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,4.97e-169
+ARO:3000881,TEM-9,TEM-9,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,6.15e-169
+ARO:3000952,TEM-85,TEM-85,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,6.15e-169
+ARO:3000917,TEM-48,TEM-48,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.601,100,5.530000000000001e-169
+ARO:3001033,TEM-167,TEM-167,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,1.83e-168
+ARO:3001396,OXA-1,OXA-1,cephalosporin;penicillin beta-lactam,antibiotic inactivation,100.0,91,1.8000000000000002e-168
+ARO:3000918,TEM-49,TEM-49,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,2.97e-168
+ARO:3000953,TEM-86,TEM-86,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,2.47e-168
+ARO:3000961,TEM-94,TEM-94,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,3.61e-168
+ARO:3001994,CTX-M-137,CTX-M-137,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,85.911,100,2.86e-168
+ARO:3002424,OKP-A-7,OKP-A-7,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.112,100,1.7299999999999998e-168
+ARO:3000995,TEM-131,TEM-131,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.252,100,2.2000000000000003e-168
+ARO:3005996,OXA-796,OXA-796,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.6,91,5.42e-168
+ARO:3001047,TEM-187,TEM-187,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.596,100,6.25e-168
+ARO:3004362,OXA-535,OXA-535,carbapenem;penicillin beta-lactam,antibiotic inactivation,91.321,100,2.72e-168
+ARO:3005883,OXA-675,OXA-675,cephalosporin;penicillin beta-lactam,antibiotic inactivation,96.739,100,1.03e-167
+ARO:3005764,OXA-534,OXA-534,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.6,91,1.29e-167
+ARO:3001399,OXA-4,OXA-4,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.2,91,1.6900000000000004e-167
+ARO:3008461,OXA-1042,OXA-1042,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.6,91,1.6500000000000004e-167
+ARO:3002433,OKP-A-16,OKP-A-16,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,3.18e-167
+ARO:3002472,LEN-4,LEN-4,penicillin beta-lactam,antibiotic inactivation,91.606,100,3.6300000000000004e-167
+ARO:3002475,LEN-3,LEN-3,penicillin beta-lactam,antibiotic inactivation,91.241,100,5.190000000000001e-167
+ARO:3006141,OKP-A-17,OKP-A-17,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,8.210000000000001e-167
+ARO:3001425,OXA-31,OXA-31,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.8,91,1.48e-166
+ARO:3001806,OXA-224,OXA-224,cephalosporin;penicillin beta-lactam,antibiotic inactivation,98.8,91,7.66e-167
+ARO:3006956,OHIO-1,OHIO-1,cephalosporin,antibiotic inactivation,94.056,100,1.27e-166
+ARO:3002432,OKP-A-15,OKP-A-15,cephalosporin;penicillin beta-lactam,antibiotic inactivation,87.063,100,4.33e-166
+ARO:3005644,CTX-M-221,CTX-M-221,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,85.223,100,3.88e-166
+ARO:3001939,CTX-M-78,CTX-M-78,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,83.448,99,7.94e-166
+ARO:3002437,OKP-B-4,OKP-B-4,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.51,100,6.820000000000002e-166
+ARO:3002439,OKP-B-6,OKP-B-6,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.51,100,2.28e-165
+ARO:3002450,OKP-B-17,OKP-B-17,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,3.14e-165
+ARO:3006142,OKP-B-16,OKP-B-16,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.51,100,3.02e-165
+ARO:3002440,OKP-B-7,OKP-B-7,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.51,100,4.72e-165
+ARO:3006153,OKP-D-1,OKP-D-1,cephalosporin;penicillin beta-lactam,antibiotic inactivation,86.014,100,3.08e-165
+ARO:3002438,OKP-B-5,OKP-B-5,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,3.17e-165
+ARO:3005608,CTX-M-185,CTX-M-185,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,83.103,99,8.65e-165
+ARO:3000879,TEM-7,TEM-7,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.234,100,2.87e-165
+ARO:3002444,OKP-B-11,OKP-B-11,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,1.16e-164
+ARO:3002441,OKP-B-8,OKP-B-8,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,1.23e-164
+ARO:3006144,OKP-B-22,OKP-B-22,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,5.72e-165
+ARO:3000981,TEM-118,TEM-118,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.234,100,4.22e-165
+ARO:3002435,OKP-B-2,OKP-B-2,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,8.59e-165
+ARO:3002436,OKP-B-3,OKP-B-3,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,1.5300000000000002e-164
+ARO:3006151,OKP-B-45,OKP-B-45,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,1.67e-164
+ARO:3001578,OXA-392,OXA-392,cephalosporin;penicillin beta-lactam,antibiotic inactivation,97.6,91,1.3400000000000002e-164
+ARO:3006150,OKP-B-41,OKP-B-41,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,2.4900000000000003e-164
+ARO:3006148,OKP-B-36,OKP-B-36,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,1.4100000000000002e-164
+ARO:3000941,TEM-75,TEM-75,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,98.851,100,1.06e-164
+ARO:3002453,OKP-B-20,OKP-B-20,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,3.96e-164
+ARO:3006146,OKP-B-24,OKP-B-24,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,6.0600000000000005e-164
+ARO:3002452,OKP-B-19,OKP-B-19,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,8.5e-164
+ARO:3002446,OKP-B-13,OKP-B-13,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,1.35e-163
+ARO:3002451,OKP-B-18,OKP-B-18,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,9.92e-164
+ARO:3006143,OKP-B-21,OKP-B-21,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,9.82e-164
+ARO:3006145,OKP-B-23,OKP-B-23,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,8.92e-164
+ARO:3002434,OKP-B-1,OKP-B-1,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,7.280000000000001e-164
+ARO:3005628,CTX-M-205,CTX-M-205,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,83.103,99,1.1800000000000002e-163
+ARO:3006147,OKP-B-34,OKP-B-34,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,2.2300000000000003e-163
+ARO:3006107,OXA-921,OXA-921,cephalosporin;penicillin beta-lactam,antibiotic inactivation,96.8,91,3.7600000000000004e-163
+ARO:3002443,OKP-B-10,OKP-B-10,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,6.170000000000001e-163
+ARO:3001812,OXA-54,OXA-54,carbapenem;penicillin beta-lactam,antibiotic inactivation,92.453,100,3.87e-163
+ARO:3001954,CTX-M-94,CTX-M-94,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.759,99,9.87e-163
+ARO:3001959,CTX-M-100,CTX-M-100,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.414,99,3.3e-162
+ARO:3002009,CTX-M-152,CTX-M-152,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.353,99,4.41e-162
+ARO:3006929,KLUC-3,KLUC-3,cephalosporin,antibiotic inactivation,85.911,100,8.86e-162
+ARO:3002427,OKP-A-10,OKP-A-10,cephalosporin;penicillin beta-lactam,antibiotic inactivation,87.762,100,5.43e-162
+ARO:3006927,KLUC-1,KLUC-1,cephalosporin,antibiotic inactivation,85.911,100,1.17e-161
+ARO:3001903,CTX-M-41,CTX-M-41,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.414,99,1.9600000000000003e-161
+ARO:3003168,CTX-M-160,CTX-M-160,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.414,99,1.18e-161
+ARO:3005640,CTX-M-217,CTX-M-217,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.069,99,1.79e-161
+ARO:3008229,KLUC-6,KLUC-6,cephalosporin,antibiotic inactivation,85.567,100,1.17e-161
+ARO:3001902,CTX-M-40,CTX-M-40,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.661,99,1.45e-161
+ARO:3001887,CTX-M-25,CTX-M-25,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.069,99,1.54e-161
+ARO:3001871,CTX-M-8,CTX-M-8,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.379,99,2.97e-161
+ARO:3001924,CTX-M-63,CTX-M-63,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.315,99,4.58e-161
+ARO:3001901,CTX-M-39,CTX-M-39,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,82.069,99,3.96e-161
+ARO:3001951,CTX-M-91,CTX-M-91,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.724,99,8.93e-161
+ARO:3006931,KLUC-5,KLUC-5,cephalosporin,antibiotic inactivation,85.567,100,8.35e-161
+ARO:3000412,sul2,sul2,sulfonamide antibiotic,antibiotic target replacement,100.0,100,2.45e-161
+ARO:3002447,OKP-B-14,OKP-B-14,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.091,100,8.790000000000001e-161
+ARO:3001888,CTX-M-26,CTX-M-26,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.724,99,1.88e-160
+ARO:3006928,KLUC-2,KLUC-2,cephalosporin,antibiotic inactivation,85.567,100,1.76e-160
+ARO:3000980,TEM-117,TEM-117,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.606,100,4.1000000000000005e-161
+ARO:3008230,KLUG-1,KLUG-1,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.034,99,1.4300000000000002e-160
+ARO:3001949,CTX-M-89,CTX-M-89,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.724,99,1.9e-160
+ARO:3006930,KLUC-4,KLUC-4,cephalosporin,antibiotic inactivation,85.223,100,1.08e-159
+ARO:3002425,OKP-A-8,OKP-A-8,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,5.5200000000000006e-160
+ARO:3001990,CTX-M-131,CTX-M-131,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.756,100,1.88e-159
+ARO:3005936,OXA-731,OXA-731,carbapenem;penicillin beta-lactam,antibiotic inactivation,91.321,100,6.64e-160
+ARO:3001955,CTX-M-95,CTX-M-95,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.1,100,1.84e-159
+ARO:3001938,CTX-M-77,CTX-M-77,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,81.1,100,1.64e-159
+ARO:3003649,CTX-M-165,CTX-M-165,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,6.53e-159
+ARO:3001110,SHV-53,SHV-53,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.587,100,6.35e-160
+ARO:3001905,CTX-M-43,CTX-M-43,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,1.02e-158
+ARO:3008159,CTX-M-270,CTX-M-270,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.756,100,1.24e-158
+ARO:3001865,CTX-M-2,CTX-M-2,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,1.9299999999999998e-158
+ARO:3008161,CTX-M-272,CTX-M-272,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,1.86e-158
+ARO:3001983,CTX-M-124,CTX-M-124,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,1.9299999999999998e-158
+ARO:3002423,OKP-A-6,OKP-A-6,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.112,100,2.64e-158
+ARO:3001882,CTX-M-20,CTX-M-20,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,5.700000000000001e-158
+ARO:3001889,CTX-M-27,CTX-M-27,azole antibiotic;carbapenem;cephalosporin;imidazole antibiotic;penicillin beta-lactam,antibiotic inactivation,80.069,100,4.43e-158
+ARO:3001893,CTX-M-31,CTX-M-31,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,5.12e-158
+ARO:3001937,CTX-M-76,CTX-M-76,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.756,100,4.1e-158
+ARO:3005597,CTX-M-174,CTX-M-174,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,1.48e-157
+ARO:3005594,CTX-M-171,CTX-M-171,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,1.18e-157
+ARO:3001952,CTX-M-92,CTX-M-92,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,7.54e-158
+ARO:3001920,CTX-M-59,CTX-M-59,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,1.11e-157
+ARO:3001868,CTX-M-5,CTX-M-5,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.756,100,7.61e-158
+ARO:3001975,CTX-M-115,CTX-M-115,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,7.61e-158
+ARO:3001918,CTX-M-56,CTX-M-56,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,6.91e-158
+ARO:3001999,CTX-M-141,CTX-M-141,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,8.63e-158
+ARO:3001906,CTX-M-44,CTX-M-44,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,1.02e-157
+ARO:3001052,TEM-192,TEM-192,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,99.203,100,2.23e-158
+ARO:3008142,CTX-M-253,CTX-M-253,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,7.39e-158
+ARO:3001793,OXA-320,OXA-320,cephalosporin;penicillin beta-lactam,antibiotic inactivation,99.6,91,1.48e-157
+ARO:3001935,CTX-M-74,CTX-M-74,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,2.45e-157
+ARO:3001897,CTX-M-35,CTX-M-35,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,1.77e-157
+ARO:3005667,CTX-M-97,CTX-M-97,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,2.29e-157
+ARO:3005623,CTX-M-200,CTX-M-200,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.069,100,1.9800000000000003e-157
+ARO:3002442,OKP-B-9,OKP-B-9,cephalosporin;penicillin beta-lactam,antibiotic inactivation,89.161,100,8.49e-157
+ARO:3006149,OKP-B-40,OKP-B-40,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,2.2299999999999997e-156
+ARO:3002429,OKP-A-12,OKP-A-12,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.811,100,1.1e-155
+ARO:3002428,OKP-A-11,OKP-A-11,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.462,100,1.1e-155
+ARO:3001781,OXA-47,OXA-47,cephalosporin;penicillin beta-lactam,antibiotic inactivation,97.2,91,4.35e-154
+ARO:3001936,CTX-M-75,CTX-M-75,azole antibiotic;cephalosporin;imidazole antibiotic,antibiotic inactivation,80.412,100,1.42e-153
+ARO:3006088,OXA-900,OXA-900,penicillin beta-lactam,antibiotic inactivation,81.111,100,1.47e-152
+ARO:3001452,OXA-140,OXA-140,penicillin beta-lactam,antibiotic inactivation,100.0,100,2.9999999999999997e-149
+ARO:3002445,OKP-B-12,OKP-B-12,cephalosporin;penicillin beta-lactam,antibiotic inactivation,88.506,99,5.06e-147
+ARO:3002986,bacA,bacA,nonribosomal peptide antibiotics;peptide antibiotic,antibiotic target alteration,88.672,94,4.66e-146
+ARO:3002732,QnrB17,QnrB17,fluoroquinolone antibiotic,antibiotic target protection,99.543,97,3.88e-146
+ARO:3002756,QnrB41,QnrB41,fluoroquinolone antibiotic,antibiotic target protection,99.087,96,1.16e-145
+ARO:3002720,QnrB6,QnrB6,fluoroquinolone antibiotic,antibiotic target protection,99.087,97,9.539999999999999e-146
+ARO:3003188,QnrB76,QnrB76,fluoroquinolone antibiotic,antibiotic target protection,98.63,97,1.62e-145
+ARO:3002716,QnrB3,QnrB3,fluoroquinolone antibiotic,antibiotic target protection,99.087,97,1.62e-145
+ARO:3002733,QnrB18,QnrB18,fluoroquinolone antibiotic,antibiotic target protection,98.63,97,3.35e-145
+ARO:3002744,QnrB29,QnrB29,fluoroquinolone antibiotic,antibiotic target protection,98.63,97,3.39e-145
+ARO:3002731,QnrB16,QnrB16,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,6.600000000000001e-145
+ARO:3002770,QnrB57,QnrB57,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,6.17e-145
+ARO:3002739,QnrB24,QnrB24,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,5.6e-145
+ARO:3002771,QnrB58,QnrB58,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,5.71e-145
+ARO:3002727,QnrB13,QnrB13,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,1.99e-144
+ARO:3002738,QnrB23,QnrB23,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,1.42e-144
+ARO:3002745,QnrB30,QnrB30,fluoroquinolone antibiotic,antibiotic target protection,98.63,97,1.09e-144
+ARO:3002741,QnrB26,QnrB26,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,4.660000000000001e-144
+ARO:3002735,QnrB20,QnrB20,fluoroquinolone antibiotic,antibiotic target protection,98.174,97,4.23e-144
+ARO:3002728,QnrB14,QnrB14,fluoroquinolone antibiotic,antibiotic target protection,97.717,97,4.31e-144
+ARO:3002730,QnrB15,QnrB15,fluoroquinolone antibiotic,antibiotic target protection,97.717,97,2.39e-144
+ARO:3002761,QnrB46,QnrB46,fluoroquinolone antibiotic,antibiotic target protection,97.717,97,7.490000000000001e-144
+ARO:3002764,QnrB49,QnrB49,fluoroquinolone antibiotic,antibiotic target protection,97.717,97,7.000000000000002e-144
+ARO:3002714,QnrB1,QnrB1,fluoroquinolone antibiotic,antibiotic target protection,100.0,100,1.14e-142
+ARO:3005773,OXA-549,OXA-549,penicillin beta-lactam,antibiotic inactivation,80.077,90,2.95e-141
+ARO:3002746,QnrB31,QnrB31,fluoroquinolone antibiotic,antibiotic target protection,97.26,97,1.99e-142
+ARO:3002724,QnrB10,QnrB10,fluoroquinolone antibiotic,antibiotic target protection,96.789,96,6.23e-142
+ARO:3002775,QnrB62,QnrB62,fluoroquinolone antibiotic,antibiotic target protection,96.33,96,7.929999999999999e-142
+ARO:3002778,QnrB66,QnrB66,fluoroquinolone antibiotic,antibiotic target protection,99.065,100,1.16e-141
+ARO:3002758,QnrB43,QnrB43,fluoroquinolone antibiotic,antibiotic target protection,98.598,100,1.4e-141
+ARO:3003189,QnrB77,QnrB77,fluoroquinolone antibiotic,antibiotic target protection,99.065,100,1.03e-141
+ARO:3002759,QnrB44,QnrB44,fluoroquinolone antibiotic,antibiotic target protection,98.598,100,1.4e-141
+ARO:3002723,QnrB9,QnrB9,fluoroquinolone antibiotic,antibiotic target protection,98.598,100,1.13e-141
+ARO:3002721,QnrB7,QnrB7,fluoroquinolone antibiotic,antibiotic target protection,98.131,100,2.3e-141
+ARO:3002760,QnrB45,QnrB45,fluoroquinolone antibiotic,antibiotic target protection,98.598,100,2.36e-141
+ARO:3002772,QnrB59,QnrB59,fluoroquinolone antibiotic,antibiotic target protection,95.872,96,5.38e-141
+ARO:3002747,QnrB32,QnrB32,fluoroquinolone antibiotic,antibiotic target protection,98.131,100,3.48e-141
+ARO:3002719,QnrB5,QnrB5,fluoroquinolone antibiotic,antibiotic target protection,95.872,96,3.87e-141
+ARO:3000518,CRP,CRP,fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam,antibiotic efflux,99.048,100,3.35e-141
+ARO:3003190,QnrB78,QnrB78,fluoroquinolone antibiotic,antibiotic target protection,98.131,100,5.76e-141
+ARO:3002757,QnrB42,QnrB42,fluoroquinolone antibiotic,antibiotic target protection,98.598,100,1.53e-140
+ARO:3002769,QnrB56,QnrB56,fluoroquinolone antibiotic,antibiotic target protection,95.413,96,1.75e-140
+ARO:3002767,QnrB54,QnrB54,fluoroquinolone antibiotic,antibiotic target protection,97.664,100,1.64e-140
+ARO:3003187,QnrB75,QnrB75,fluoroquinolone antibiotic,antibiotic target protection,98.598,100,2.43e-140
+ARO:3002763,QnrB48,QnrB48,fluoroquinolone antibiotic,antibiotic target protection,98.131,100,1.19e-140
+ARO:3003192,QnrB80,QnrB80,fluoroquinolone antibiotic,antibiotic target protection,97.664,100,3.19e-140
+ARO:3002780,QnrB68,QnrB68,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,3.19e-140
+ARO:3002776,QnrB64,QnrB64,fluoroquinolone antibiotic,antibiotic target protection,97.664,100,4.14e-140
+ARO:3002762,QnrB47,QnrB47,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,4.979999999999999e-140
+ARO:3002774,QnrB61,QnrB61,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,9.7e-140
+ARO:3002782,QnrB70,QnrB70,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,5.759999999999999e-140
+ARO:3002751,QnrB36,QnrB36,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,7.26e-140
+ARO:3002734,QnrB19,QnrB19,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,8.639999999999999e-140
+ARO:3002783,QnrB71,QnrB71,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,1.91e-139
+ARO:3002755,QnrB40,QnrB40,fluoroquinolone antibiotic,antibiotic target protection,96.729,100,1.86e-139
+ARO:3002765,QnrB50,QnrB50,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,1.2e-139
+ARO:3002779,QnrB67,QnrB67,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,3.1e-139
+ARO:3002715,QnrB2,QnrB2,fluoroquinolone antibiotic,antibiotic target protection,97.196,100,3.38e-139
+ARO:3002784,QnrB72,QnrB72,fluoroquinolone antibiotic,antibiotic target protection,96.729,100,1.75e-138
+ARO:3002781,QnrB69,QnrB69,fluoroquinolone antibiotic,antibiotic target protection,94.393,100,2.02e-137
+ARO:3002742,QnrB27,QnrB27,fluoroquinolone antibiotic,antibiotic target protection,94.86,100,2.41e-137
+ARO:3002753,QnrB38,QnrB38,fluoroquinolone antibiotic,antibiotic target protection,94.393,100,6.3999999999999985e-137
+ARO:3002722,QnrB8,QnrB8,fluoroquinolone antibiotic,antibiotic target protection,94.86,100,3.13e-137
+ARO:3002743,QnrB28,QnrB28,fluoroquinolone antibiotic,antibiotic target protection,94.86,100,4.39e-137
+ARO:3002785,QnrB73,QnrB73,fluoroquinolone antibiotic,antibiotic target protection,94.393,100,6.16e-137
+ARO:3002726,QnrB12,QnrB12,fluoroquinolone antibiotic,antibiotic target protection,93.925,99,1.49e-136
+ARO:3002748,QnrB33,QnrB33,fluoroquinolone antibiotic,antibiotic target protection,94.393,100,1.18e-136
+ARO:3002752,QnrB37,QnrB37,fluoroquinolone antibiotic,antibiotic target protection,93.925,100,1.1299999999999999e-136
+ARO:3002736,QnrB21,QnrB21,fluoroquinolone antibiotic,antibiotic target protection,94.393,100,1.26e-136
+ARO:3002740,QnrB25,QnrB25,fluoroquinolone antibiotic,antibiotic target protection,93.925,100,2.08e-136
+ARO:3002725,QnrB11,QnrB11,fluoroquinolone antibiotic,antibiotic target protection,93.458,99,3.11e-136
+ARO:3002754,QnrB39,QnrB39,fluoroquinolone antibiotic,antibiotic target protection,93.458,100,3.35e-136
+ARO:3002773,QnrB60,QnrB60,fluoroquinolone antibiotic,antibiotic target protection,94.393,100,1.7e-136
+ARO:3002777,QnrB65,QnrB65,fluoroquinolone antibiotic,antibiotic target protection,94.393,100,8.64e-136
+ARO:3002750,QnrB35,QnrB35,fluoroquinolone antibiotic,antibiotic target protection,93.458,100,1.49e-135
+ARO:3002749,QnrB34,QnrB34,fluoroquinolone antibiotic,antibiotic target protection,93.458,99,1.2999999999999999e-135
+ARO:3002718,QnrB4,QnrB4,fluoroquinolone antibiotic,antibiotic target protection,93.925,100,1.91e-135
+ARO:3002768,QnrB55,QnrB55,fluoroquinolone antibiotic,antibiotic target protection,93.458,100,5.59e-135
+ARO:3002737,QnrB22,QnrB22,fluoroquinolone antibiotic,antibiotic target protection,92.991,99,1.06e-133
+ARO:3002786,QnrB74,QnrB74,fluoroquinolone antibiotic,antibiotic target protection,98.598,100,3.3100000000000005e-129
+ARO:3002578,AAC(6')-Ib7,AAC(6')-Ib7,aminoglycoside antibiotic,antibiotic inactivation,97.98,76,1.08e-127
+ARO:3002581,AAC(6')-Ib10,AAC(6')-Ib10,aminoglycoside antibiotic,antibiotic inactivation,97.98,98,1.23e-128
+ARO:3002580,AAC(6')-Ib9,AAC(6')-Ib9,aminoglycoside antibiotic,antibiotic inactivation,97.475,98,1.11e-127
+ARO:3002579,AAC(6')-Ib8,AAC(6')-Ib8,aminoglycoside antibiotic,antibiotic inactivation,97.927,86,6.88e-125
+ARO:3004636,qnrE1,qnrE1,fluoroquinolone antibiotic,antibiotic target protection,85.981,100,2.48e-123
+ARO:3005115,AAC(6')-Ib-cr5,AAC(6')-Ib-cr5,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,99.457,100,3.69e-123
+ARO:3007770,aac(6')-Ib-cr10,aac(6')-Ib-cr10,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.913,100,7.93e-123
+ARO:3004637,qnrE2,qnrE2,fluoroquinolone antibiotic,antibiotic target protection,85.047,100,4.51e-122
+ARO:3005114,AAC(6')-Ib-cr4,AAC(6')-Ib-cr4,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.913,100,2.28e-122
+ARO:3002547,AAC(6')-Ib-cr1,AAC(6')-Ib-cr1,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.913,100,3.74e-122
+ARO:3007771,aac(6')-Ib-cr11,aac(6')-Ib-cr11,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.913,100,3.2900000000000003e-122
+ARO:3005117,AAC(6')-Ib-cr7,AAC(6')-Ib-cr7,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.913,100,5.18e-122
+ARO:3005116,AAC(6')-Ib-cr6,AAC(6')-Ib-cr6,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.37,100,1.39e-121
+ARO:3005118,AAC(6')-Ib-cr8,AAC(6')-Ib-cr8,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.37,100,1.81e-121
+ARO:3005112,AAC(6')-Ib-cr3,AAC(6')-Ib-cr3,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,98.37,100,4.07e-121
+ARO:3005119,AAC(6')-Ib-cr9,AAC(6')-Ib-cr9,aminoglycoside antibiotic;fluoroquinolone antibiotic,antibiotic inactivation,100.0,98,3.49e-121
+ARO:3002576,AAC(6')-Ib3,AAC(6')-Ib3,aminoglycoside antibiotic,antibiotic inactivation,98.37,100,2.0499999999999998e-120
+ARO:3002577,AAC(6')-Ib4,AAC(6')-Ib4,aminoglycoside antibiotic,antibiotic inactivation,97.826,100,1.42e-119
+ARO:3002546,AAC(6')-Ib,AAC(6')-Ib,aminoglycoside antibiotic,antibiotic inactivation,97.283,100,3.36e-119
+ARO:3002582,AAC(6')-Ib11,AAC(6')-Ib11,aminoglycoside antibiotic,antibiotic inactivation,95.745,99,1.43e-118
+ARO:3003676,AAC(6')-Ib',AAC(6')-Ib',aminoglycoside antibiotic,antibiotic inactivation,97.283,100,2.31e-118
+ARO:3003841,kdpE,kdpE,aminoglycoside antibiotic,antibiotic efflux,84.375,99,9.06e-113
+ARO:3002591,AAC(6')-Ib-Suzhou,AAC(6')-Ib-Suzhou,aminoglycoside antibiotic,antibiotic inactivation,98.256,100,3.93e-112
+ARO:3002592,AAC(6')-Ib-Hangzhou,AAC(6')-Ib-Hangzhou,aminoglycoside antibiotic,antibiotic inactivation,97.674,100,1.83e-111
+ARO:3002600,AAC(3)-Ib/AAC(6')-Ib3 bifunctional protein,AAC(3)-Ib/AAC(6')-Ib3 bifunctional protein,aminoglycoside antibiotic,antibiotic inactivation,91.5,60,1.1e-106
+ARO:3000516,emrR,emrR,fluoroquinolone antibiotic,antibiotic efflux,92.571,99,5.76e-109
+ARO:3002859,dfrA14,dfrA14,diaminopyrimidine antibiotic,antibiotic target replacement,99.363,100,9.049999999999999e-106
+ARO:3002861,dfrA5,dfrA5,diaminopyrimidine antibiotic,antibiotic target replacement,89.809,100,1.4499999999999998e-95
+ARO:3004552,dfrA30,dfrA30,diaminopyrimidine antibiotic,antibiotic target replacement,89.172,100,5.46e-95
+ARO:3002476,LEN-6,LEN-6,penicillin beta-lactam,antibiotic inactivation,91.083,100,1.15e-94
+ARO:3002585,AAC(6')-31,AAC(6')-31,aminoglycoside antibiotic,antibiotic inactivation,82.941,99,2.55e-93
+ARO:3002477,LEN-14,LEN-14,penicillin beta-lactam,antibiotic inactivation,90.789,100,1.53e-91
+ARO:3004111,FosA6,FosA6,phosphonic acid antibiotic,antibiotic inactivation,98.561,100,1.59e-90
+ARO:3003209,fosA5,fosA5,aminoglycoside antibiotic;fluoroquinolone antibiotic;phosphonic acid antibiotic,antibiotic inactivation,97.842,100,1.7e-89
+ARO:3002676,catB3,catB3,phenicol antibiotic,antibiotic inactivation,100.0,70,1.34e-86
+ARO:3003020,dfrA25,dfrA25,diaminopyrimidine antibiotic,antibiotic target replacement,84.211,100,2.42e-87
+ARO:3004554,dfrA29,dfrA29,diaminopyrimidine antibiotic,antibiotic target replacement,83.553,100,9.97e-87
+ARO:3002675,catB2,catB2,phenicol antibiotic,antibiotic inactivation,81.707,78,4.57e-79
+ARO:3003110,catB10,catB10,phenicol antibiotic,antibiotic inactivation,87.075,70,1.8e-77
+ARO:3004660,catB11,catB11,phenicol antibiotic,antibiotic inactivation,87.075,70,5.65e-77
+ARO:3000263,marA,marA,carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;monobactam;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux;reduced permeability to antibiotic,92.742,98,1.89e-76
+ARO:3002872,FosA3,FosA3,phosphonic acid antibiotic,antibiotic inactivation,80.435,100,3.72e-68
+ARO:3004580,Klebsiella pneumoniae KpnE,Klebsiella pneumoniae KpnE,aminoglycoside antibiotic;cephalosporin;disinfecting agents and antiseptics;macrolide antibiotic;nonribosomal peptide antibiotics;peptide antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,99.167,100,6.62e-64
+ARO:3000823,ramA,ramA,carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;monobactam;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux;reduced permeability to antibiotic,92.035,91,3.48e-63
+ARO:3004583,Klebsiella pneumoniae KpnF,Klebsiella pneumoniae KpnF,aminoglycoside antibiotic;cephalosporin;disinfecting agents and antiseptics;macrolide antibiotic;nonribosomal peptide antibiotics;peptide antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,100.0,100,5.3899999999999994e-55
+ARO:3000676,H-NS,H-NS,cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam;tetracycline antibiotic,antibiotic efflux,94.074,99,3.28e-54
+ARO:3005069,rsmA,rsmA,diaminopyrimidine antibiotic;fluoroquinolone antibiotic;phenicol antibiotic,antibiotic efflux,85.246,100,2.32e-20
