@@ -72,3 +72,36 @@ tahmin veya veri atama işlemi yapılmamıştır.
 
 Bu eksiklik kaynak verinin bir sınırlılığıdır.
 Nihai metadata tablosunun doluluk oranı %98'dir.
+
+## Excel ile Bağımsız Veri Kalite Kontrolü
+
+Kontrol tarihi: 07.12.2026
+
+Kullanılan araç: Microsoft Excel
+
+Girdi: fenotip.csv
+
+Kontrol dosyası: fenotip_excel_kontrol.xlsx
+
+Orijinal CSV dosyası değiştirilmeden Excel
+formatında bir kontrol kopyası oluşturulmuştur.
+
+| Kontrol | Sonuç |
+|---|---:|
+| Toplam izolat sayısı | 10 |
+| Toplam veri alanı | 50 |
+| Boş hücre sayısı | 0 |
+| Benzersiz izolat sayısı | 10 |
+| Tekrarlanan izolat sayısı | 0 |
+| Dolu veri alanı | 50 |
+| Veri doluluk oranı | %100 |
+
+Excel formülleriyle elde edilen tablo kalite
+kontrol sonuçları önceki kontrollerle uyumludur.
+
+Orijinal CSV dosyası korunmuştur.
+
+Bu doğrulama tablo yapısı, kayıt sayısı,
+tekrar ve veri doluluğu ile sınırlıdır.
+Kaynak verilerin biyolojik doğruluğunu
+bağımsız olarak doğrulamamaktadır.
