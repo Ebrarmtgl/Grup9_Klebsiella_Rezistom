@@ -1,7 +1,9 @@
 
 # MBG403 BİYOİNFORMATİK - ARA KONTROL İLERLEME NOTU
 
-Tarih: 06.12.2026
+İlk hazırlanma tarihi: 06.12.2026
+
+Son güncelleme tarihi: 07.12.2026
 
 Grup: 9
 
@@ -66,9 +68,10 @@ iki izolat atanmıştır.
 
 ## 5. Kısıtlar ve Sonraki Çalışmalar
 
-İki izolatın izolasyon yılı eksiktir.
-Bazı önceki veri erişim tarihleri
-doğrulanacaktır.
+
+İki izolatın örnek toplama yılı bilgisi NCBI kayıtlarında bulunmadığından boş bırakılmıştır.
+
+Bazı ilk veri erişim tarihleri kesin olarak kaydedilmemiştir. Mevcut yerel dosya tarihleri VERI_KAYNAKLARI.md dosyasında belgelenmiştir.
 
 Örneklem rastgele seçilmediği için
 sonuçlar genel popülasyona genellenemez.
@@ -80,7 +83,23 @@ karşılaştırması gerçekleştirilecektir.
 
 Üye A'nın bireysel izolatları:
 MRSN22265 ve MRSN13748.
+## 6. Ek Kontroller ve Dokümantasyon Güncellemesi
 
+Güncelleme tarihi: 07.12.2026
+
+- Veri hazırlama aşamasında kullanılan 8 eski Python kodu incelenmiştir.
+- Metadata kalite kontrol kodu GitHub deposuna eklenmiş ve çalışma testi gerçekleştirilmiştir.
+- Tekrarlanan izolat veya hatalı veri satırı bulunmamıştır.
+- Başlangıç metadata tablosunun doluluk oranı %82, nihai metadata tablosunun doluluk oranı %98 olarak kaydedilmiştir.
+- Toplam 16 eksik AST alanı tamamlanmıştır.
+- NCBI kayıtlarında bulunmayan iki örnek toplama yılı bilgisi boş bırakılmıştır.
+- Visual Studio Code sürümü 1.149.0 olarak belgelenmiştir.
+- Veri kaynakları ve yerel dosya tarihleri kayıt altına alınmıştır.
+- Kesin olarak bilinmeyen ilk erişim tarihleri tahmin edilmemiştir.
+- Yapay zekâ kullanım günlüğü güncellenmiştir.
+- 20.11.2026 tarihinde tüm grup üyelerinin katılımıyla gerçekleştirilen toplantı belgelenmiştir.
+
+Bu rapor Üye A'nın gerçekleştirdiği çalışmaları kapsamaktadır. Diğer grup üyelerinin bireysel çalışma sonuçları henüz değerlendirilmemiştir.
 ## GitHub
 
 https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom
