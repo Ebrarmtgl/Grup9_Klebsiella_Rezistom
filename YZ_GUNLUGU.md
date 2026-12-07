@@ -166,6 +166,49 @@ Sonuç:
 - Ertapenem: 5 R, 5 S.
 - Üç grafik başarıyla oluşturuldu.
 
+## Oturum 9 — Python Kodlarının İncelenmesi
+
+Tarih: 06.12.2026
+
+Kullanılan araç: ChatGPT
+
+Kullanım amacı:
+- Önceki 8 Python kodunun incelenmesi.
+- Dosya yollarının kontrol edilmesi.
+- Veri üzerine yazma risklerinin belirlenmesi.
+- Gerekli ve eski deneme kodlarının ayrılması.
+- Metadata kalite kontrol kodunun düzenlenmesi.
+
+Öğrenci tarafından gerçekleştirilen işlemler:
+- Python dosyalarının incelenmek üzere paylaşılması.
+- Gerekli dosya yolu düzenlemelerinin yapılması.
+- Metadata kontrol kodunun GitHub'a yüklenmesi.
+- Kodun VS Code ortamında çalıştırılması.
+- Terminal sonuçlarının kontrol edilmesi.
+
+## Oturum 10 — Veri Kalitesi ve Dokümantasyon
+
+Tarih: 07.12.2026
+
+Kullanılan araç: ChatGPT
+
+Kullanım amacı:
+- Başlangıç ve nihai metadata tablolarının karşılaştırılması.
+- Eksik veri alanlarının değerlendirilmesi.
+- README dosyalarının güncellenmesi.
+- Yazılım sürümlerinin belgelenmesi.
+- Veri kaynaklarının tarih bilgilerinin düzenlenmesi.
+
+Doğrulama:
+- Öğrenci tarafından terminal çıktıları ve ekran görüntüleri paylaşılmıştır.
+- Visual Studio Code sürümü kontrol edilmiştir.
+- Yerel dosyaların değiştirilme tarihleri incelenmiştir.
+- İzolat seçim ve öğretim elemanı onay tarihi öğrenci tarafından bildirilmiştir.
+- Kesin olarak bilinmeyen erişim tarihleri tahmin edilmemiştir.
+- NCBI kayıtlarında bulunmayan yıl bilgileri boş bırakılmıştır.
+
+Yapay zekâ, kod inceleme ve dokümantasyon desteği amacıyla kullanılmıştır. Önerilen değişiklikler öğrenci tarafından uygulanmıştır. Canlı NCBI sorguları bu oturumlarda yeniden doğrulanmamıştır.
+
 Doğrulama:
 Terminal çıktıları önceki analiz sonuçlarıyla
 karşılaştırıldı. Sayısal sonuçlar eşleşti.
