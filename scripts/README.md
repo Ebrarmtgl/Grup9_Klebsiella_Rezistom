@@ -59,8 +59,30 @@ Kontrol sonuçlarını terminalde gösterir.
 Dosya yolu GitHub klasör yapısına uygun
 hale getirilmiştir.
 
-Güncellenen sürümün çalışma testi henüz
-gerçekleştirilmemiştir.
+
+### Çalışma Testi Sonuçları
+
+Kod GitHub deposundan indirilen proje
+klasöründe çalıştırılmıştır.
+
+- Toplam izolat: 10
+- Toplam sütun: 10
+- Hatalı satır: 0
+- Tekrarlanan izolat: 0
+- Meropenem Resistant: 5
+- Meropenem Susceptible: 5
+
+Başlangıç metadata tablosunda 2 eksik yıl,
+8 eksik imipenem ve 8 eksik ertapenem
+alanı tespit edilmiştir.
+
+Bu kontrol başlangıç metadata tablosuna
+aittir. Nihai metadata tablosundan
+ayrı değerlendirilmelidir.
+
+GitHub klasör yapısında çalışma testi
+beklenen temel sonuçları vermiştir.
+
 
 ## Önceki Kodların İncelenmesi
 
