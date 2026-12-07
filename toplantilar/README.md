@@ -26,4 +26,16 @@ Her grup üyesi toplantılara ve ortak
 
 İzolat seçimi ve öğretim elemanı onayı 20.11.2026 tarihinde tamamlanmıştır.
 
-Kesin toplantı tarihleri ve katılımcı bilgileri grup üyeleri tarafından teyit edildikten sonra güncellenecektir.
+
+## Gerçekleştirilen Grup Toplantısı
+
+- Toplantı tarihi: 20.11.2026
+- Katılımcı sayısı: 5/5
+- Katılım durumu: Tüm grup üyeleri katılmıştır.
+- Çalışma kayıtlarının derlenme tarihi: 07.12.2026
+
+Toplantı tarihi ve katılımcı bilgileri teyit edilmiştir.
+
+Ayrıntılı çalışma kayıtları ve görev dağılımı
+GRUP_CALISMA_TUTANAGI.md dosyasında bulunmaktadır.
+
