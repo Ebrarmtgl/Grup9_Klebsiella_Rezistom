@@ -1,0 +1,106 @@
+# MBG403 Biyoinformatik – Grup 9 Bireysel Katkı Tablosu
+
+Son güncelleme tarihi: 07.12.2026
+
+## 1. Grup Üyeleri ve Sorumlulukları
+
+| Üye | Ad Soyad | Ana sorumluluk |
+|---|---|---|
+| A | Mübeccel Ebrar Mutioğlu | İzolat seçimi ve AST |
+| B | Sena Karakurt | Tarama boru hattı |
+| C | Gamze Keskinoğlu | Eşik deneyleri |
+| D | Mehtap Gülcan Ay | Rezistom ve uyum |
+| E | İrem Önal | Yöntem karşılaştırması ve konum |
+
+## 2. Üye A – Mübeccel Ebrar Mutioğlu
+
+### Gerçekleştirilen Bireysel Katkılar
+
+| Tarih | Gerçekleştirilen çalışma | İlgili dosya veya kayıt | Durum |
+|---|---|---|---|
+| 20.11.2026 | İzolat seçimi ve öğretim elemanı onayı | VERI_KAYNAKLARI.md | Tamamlandı |
+| 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
+| 06.12.2026 | Ham AST verisinin indirilmesi | data/ncbi_ast_raw.tsv | Tamamlandı |
+| 06.12.2026 | Metadata tablosunun hazırlanması | results/metadata.csv | Tamamlandı |
+| 06.12.2026 | Nihai metadata tablosunun hazırlanması | results/metadata_final.csv | Tamamlandı |
+| 06.12.2026 | Fenotip tablosunun oluşturulması | results/fenotip.csv | Tamamlandı |
+| 06.12.2026 | AST veri kontrolü | scripts/ast_kontrol.py | Tamamlandı |
+| 06.12.2026 | Filtre akış tablosunun hazırlanması | results/filtre_akis.csv | Tamamlandı |
+| 06.12.2026 | Grafiklerin hazırlanması | results/grafikler/ | Tamamlandı |
+| 06.12.2026 | Grafik oluşturma kodunun hazırlanması | scripts/grafikler.py | Tamamlandı |
+| 06.12.2026 | Ortak GitHub deposunun oluşturulması | GitHub commit kayıtları | Tamamlandı |
+| 06.12.2026 | Veri sözlüğünün hazırlanması | VERI_SOZLUGU.md | Tamamlandı |
+| 06.12.2026 | AST ve grafik kodlarının çalışma testi | YZ_GUNLUGU.md | Tamamlandı |
+| 06.12.2026 | Metadata kalite kontrol kodunun çalışma testi | scripts/metadata_kontrol.py | Tamamlandı |
+| 06–07.12.2026 | Sekiz eski Python kodunun incelenmesi | YZ_GUNLUGU.md | Tamamlandı |
+| 07.12.2026 | Nihai metadata kalite kontrolünün belgelenmesi | results/README.md | Tamamlandı |
+| 07.12.2026 | Veri kaynakları ve yazılım sürümlerinin güncellenmesi | VERI_KAYNAKLARI.md | Tamamlandı |
+| 07.12.2026 | Yapay zekâ kullanım günlüğünün güncellenmesi | YZ_GUNLUGU.md | Tamamlandı |
+| 07.12.2026 | Grup çalışma tutanağının belgelenmesi | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
+| 06–07.12.2026 | Bireysel ara kontrol raporunun hazırlanması ve güncellenmesi | ARA_KONTROL_RAPORU.md | Tamamlandı |
+| 07.12.2026 | Bireysel katkı tablosunun hazırlanması | KATKI_TABLOSU.md | Tamamlandı |
+
+### Kalan Bireysel Sorumluluklar
+
+- Bireysel analiz görevlerinin tamamlanması.
+- En az bir başka grup üyesinin kodunun incelenmesi.
+- Sonuçların biyolojik yorumuna katkı sağlanması.
+- Taslak ve final raporuna katkı sağlanması.
+- Grup sunumuna katılım ve soru-cevap hazırlığı.
+- Akran değerlendirmesinin tamamlanması.
+
+## 3. Üye B – Sena Karakurt
+
+| Tarih | Gerçekleştirilen çalışma | İlgili dosya veya commit | Durum |
+|---|---|---|---|
+| 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
+
+Diğer bireysel katkılar Üye B tarafından eklenecektir.
+
+## 4. Üye C – Gamze Keskinoğlu
+
+| Tarih | Gerçekleştirilen çalışma | İlgili dosya veya commit | Durum |
+|---|---|---|---|
+| 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
+
+Diğer bireysel katkılar Üye C tarafından eklenecektir.
+
+
+## 5. Üye D – Mehtap Gülcan Ay
+
+| Tarih | Gerçekleştirilen çalışma | İlgili dosya veya commit | Durum |
+|---|---|---|---|
+| 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
+
+Diğer bireysel katkılar Üye D tarafından eklenecektir.
+
+## 6. Üye E – İrem Önal
+
+| Tarih | Gerçekleştirilen çalışma | İlgili dosya veya commit | Durum |
+|---|---|---|---|
+| 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
+
+Diğer bireysel katkılar Üye E tarafından eklenecektir.
+
+## 7. Karşılıklı Kod İnceleme Kayıtları
+
+| İnceleyen üye | Kodu hazırlayan üye | İncelenen dosya | Tarih | Bulgular ve öneriler |
+|---|---|---|---|---|
+| A | Belirlenecek | - | - | - |
+| B | Belirlenecek | - | - | - |
+| C | Belirlenecek | - | - | - |
+| D | Belirlenecek | - | - | - |
+| E | Belirlenecek | - | - | - |
+
+## 8. Katkıların Belgelenmesine İlişkin İlkeler
+
+- Her grup üyesi kendi gerçekleştirdiği çalışmaları tabloya eklemelidir.
+- Her üye GitHub deposuna kendi hesabından katkı sağlamalıdır.
+- Gerçekleştirilen çalışmalar ilgili dosya veya commit kaydıyla ilişkilendirilmelidir.
+- Her üye en az bir veri setini kendisi indirip temizlemelidir.
+- Her üye en az bir başka grup üyesinin kodunu incelemelidir.
+- Her üye sonuçların biyolojik yorumuna katkıda bulunmalıdır.
+- Gerçekleştirilmemiş çalışmalar tamamlanmış olarak gösterilmemelidir.
+- Yapay zekâ kullanımı YZ_GUNLUGU.md dosyasında açıklanmalıdır.
+
+Bu tablo proje süresince güncellenecektir. Üye A'nın katkıları mevcut çalışma kayıtları esas alınarak hazırlanmıştır. Diğer üyelerin toplantı dışındaki bireysel katkıları henüz doğrulanmamıştır.
