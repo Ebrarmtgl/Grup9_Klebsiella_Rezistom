@@ -60,6 +60,7 @@ doldurulmamış ve boş bırakılmıştır.
 Bu kontrol tablo yapısı ve veri doluluğu
 ile sınırlıdır.
 
+
 Nihai tabloda eksik AST alanı bulunmamaktadır.
 
 MRSN5741 ve MRSN5881 izolatlarının örnek
