@@ -59,3 +59,15 @@ doldurulmamış ve boş bırakılmıştır.
 
 Bu kontrol tablo yapısı ve veri doluluğu
 ile sınırlıdır.
+
+Nihai tabloda eksik AST alanı bulunmamaktadır.
+
+MRSN5741 ve MRSN5881 izolatlarının örnek
+toplama yılı bilgisi, incelenen NCBI BioSample
+kayıtlarında bulunmamaktadır.
+
+Bu nedenle ilgili yıl alanları boş bırakılmış,
+tahmin veya veri atama işlemi yapılmamıştır.
+
+Bu eksiklik kaynak verinin bir sınırlılığıdır.
+Nihai metadata tablosunun doluluk oranı %98'dir.
