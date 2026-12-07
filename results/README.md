@@ -28,3 +28,34 @@ dosyaları kullanılmalıdır.
 
 Analiz sonuçları gerçek NCBI verilerinden
 Python kodları ile üretilmiştir.
+
+## Metadata Veri Kalitesi
+
+Kontrol tarihi: 07.12.2026
+
+Başlangıç ve nihai metadata tabloları
+karşılaştırılmıştır.
+
+| Kontrol | Başlangıç | Nihai |
+|---|---:|---:|
+| İzolat sayısı | 10 | 10 |
+| Sütun sayısı | 10 | 10 |
+| Tekrarlanan izolat | 0 | 0 |
+| Hatalı satır | 0 | 0 |
+| Eksik yıl | 2 | 2 |
+| Eksik meropenem | 0 | 0 |
+| Eksik imipenem | 8 | 0 |
+| Eksik ertapenem | 8 | 0 |
+| Toplam eksik alan | 18 | 2 |
+| Veri doluluk oranı | %82 | %98 |
+
+Veri temizleme ve AST bilgilerinin
+tamamlanması sonucunda 16 eksik alan
+giderilmiştir.
+
+Nihai tabloda eksik AST alanı bulunmamaktadır.
+Eksik iki yıl bilgisi tahmin yoluyla
+doldurulmamış ve boş bırakılmıştır.
+
+Bu kontrol tablo yapısı ve veri doluluğu
+ile sınırlıdır.
