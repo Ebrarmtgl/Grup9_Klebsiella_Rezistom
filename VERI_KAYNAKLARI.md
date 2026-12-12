@@ -76,8 +76,10 @@ Antibiyotikler:
 |---|---|---|
 | Python | 3.14.10 | Veri işleme ve analiz |
 | Matplotlib | 3.11.2 | Grafik oluşturma |
-
 | Visual Studio Code | 1.149.0 | Kod düzenleme |
+| Microsoft Excel LTSC MSO | 2611 (Derleme 16.0.20625.20174, 64 bit) | Üye A’nın fenotip tablosunda yapısal kalite kontrolü |
+
+Üye A, Excel sürümünü 12.12.2026 tarihinde “Excel Hakkında” ekranından doğruladı.
 
 Python standart kütüphaneleri:
 
