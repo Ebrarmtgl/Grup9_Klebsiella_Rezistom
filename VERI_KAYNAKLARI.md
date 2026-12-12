@@ -134,3 +134,14 @@ Proje kapsamında belirlenen 10 klinik
 Klebsiella pneumoniae izolatının seçimi
 ve öğretim elemanı onayı 20.11.2026
 tarihinde tamamlanmıştır.
+
+## Üye A — 12.12.2026 tarihli indirmeler ve yazılım sürümleri
+
+| Kaynak | Kapsam | İndirme tarihi |
+|---|---|---|
+| NCBI Datasets | Üye A’ya ayrılan iki genomun dosyaları | 12.12.2026 |
+| CARD | Sürüm 4.0.2 | 12.12.2026 |
+
+Üye A bu çalışmada BLAST+ 2.17.0+ ve Python 3.14.10 kullandı. Erişim numaraları ve sürüm kayıtları [Üye A yazılım günlüğünde](bireysel_calismalar/rapor/YAZILIM_GUNLUGU.md) yer alıyor.
+
+12 Aralık tarihleri yalnızca bu iki indirme kaydına aittir. Kasım ayındaki dosya değiştirme tarihleri ilk erişim tarihini doğrulamaz. AST verisinin indirme tarihi 06.12.2026’dır.
