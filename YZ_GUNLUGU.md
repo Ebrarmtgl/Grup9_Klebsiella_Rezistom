@@ -273,3 +273,12 @@ Her iki Python kodu başarıyla çalıştı.
 - Amaç ve istem özeti: Diğer üyelerin katkılarını koruyarak README’de bireysel dosyaları tanıtmak, materyal ve yöntem ile bulgular taslaklarını güncellemek.
 - Sonuç: Üye A’nın dosya bağlantıları README’ye eklendi. Örneklem seçimi ve kayıt sayılarının anlamı açıklandı. İki izolatın mevcut AST kayıtları ayrı bir tabloda sunuldu ve depodaki üç grafik bulgulara bağlandı.
 - Doğrulama: ChatGPT, önceki incelemede ham AST verisiyle karşılaştırılan metadata ve fenotip kayıtlarını kullandı. Düzenleyicideki metinler kaydetmeden önce hazırlanan metinlerle karşılaştırıldı. Bu oturumda analiz kodu çalıştırılmadı, yeni deneysel sonuç üretilmedi.
+
+## Oturum 14 — Excel sürümünün belgelenmesi
+
+- Tarih: 12.12.2026
+- Üye: Mübeccel Ebrar Mutioğlu (A)
+- Araç: ChatGPT
+- Amaç ve istem özeti: Fenotip tablosunun kontrolünde kullanılan Excel’in sürüm bilgisini doğrulayıp proje belgelerine eklemek.
+- Sonuç: Microsoft Excel LTSC MSO 2611 (Derleme 16.0.20625.20174, 64 bit) bilgisi yöntem taslağına, veri kaynakları belgesine ve README’deki Üye A yazılım listesine eklendi.
+- Doğrulama: Çalışma kitabındaki uygulama bilgisi incelendi. Tam sürüm, derleme ve mimari bilgileri Üye A’nın paylaştığı “Excel Hakkında” ekranından doğrulandı.
