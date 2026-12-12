@@ -19,7 +19,7 @@ NCBI veri tabanından elde edilen 300 ham AST kaydı değerlendirilmiştir. Çal
 
 ## 2. Antibiyotik Duyarlılık Bulguları
 
-İncelenen örnekleme ait antibiyotik duyarlılık sonuçları aşağıdaki tabloda sunulmuştur.
+On izolatın her biri için üç antibiyotiğe ait sonuç mevcuttu. Meropenem için gözlenen 5/5 dağılımı örneklem seçiminden kaynaklanmaktadır.
 
 | Antibiyotik | Dirençli (R) | Duyarlı (S) | Toplam |
 |---|---:|---:|---:|
@@ -27,7 +27,16 @@ NCBI veri tabanından elde edilen 300 ham AST kaydı değerlendirilmiştir. Çal
 | İmipenem | 3 | 7 | 10 |
 | Ertapenem | 5 | 5 | 10 |
 
-İlgili grafik: ../results/grafikler/01_ast_dagilimi.png
+![Şekil 1. Üç antibiyotiğe göre duyarlı ve dirençli izolat sayıları](../results/grafikler/01_ast_dagilimi.png)
+
+### Üye A’ya ayrılan iki izolat
+
+| İzolat | Ülke ve yıl | Örnek | Meropenem | İmipenem | Ertapenem |
+|---|---|---|:---:|:---:|:---:|
+| MRSN22265 | Peru, 2012 | Solunum yolu | S | S | S |
+| MRSN13748 | Türkiye, 2011 | Kan | R | R | R |
+
+S duyarlı, R dirençli sonucu gösterir. İki izolat yukarıdaki 10 izolatın içindedir. [Nihai metadata](../results/metadata_final.csv) ve [fenotip](../results/fenotip.csv) tablolarındaki altı sonuç, [ham AST kayıtlarındaki](../data/ncbi_ast_raw.tsv) kategorilerle eşleşti.
 
 ## 3. Coğrafi Dağılım
 
@@ -40,7 +49,7 @@ NCBI veri tabanından elde edilen 300 ham AST kaydı değerlendirilmiştir. Çal
 | Tayland | 1 | %10 |
 | Toplam | 10 | %100 |
 
-İlgili grafik: ../results/grafikler/02_ulke_dagilimi.png
+![Şekil 2. İzolatların ülkelere göre dağılımı](../results/grafikler/02_ulke_dagilimi.png)
 
 ## 4. Örnek Kaynaklarının Dağılımı
 
@@ -53,7 +62,7 @@ NCBI veri tabanından elde edilen 300 ham AST kaydı değerlendirilmiştir. Çal
 | Apse | 1 | %10 |
 | Toplam | 10 | %100 |
 
-İlgili grafik: ../results/grafikler/03_ornek_kaynagi.png
+![Şekil 3. İzolatların örnek kaynaklarına göre dağılımı](../results/grafikler/03_ornek_kaynagi.png)
 
 ## 5. Metadata Kalite Kontrolü
 
@@ -66,7 +75,7 @@ NCBI veri tabanından elde edilen 300 ham AST kaydı değerlendirilmiştir. Çal
 | Hatalı satır | 0 | 0 |
 | Veri doluluk oranı | %82 | %98 |
 
-Veri hazırlama işlemleri sonucunda 16 eksik AST alanı tamamlanmıştır. Kaynak veri tabanında bulunmayan iki örnek toplama yılı bilgisi boş bırakılmıştır.
+Veri hazırlama işlemleri sonucunda 16 eksik AST alanı tamamlanmıştır. MRSN5741 ve MRSN5881 için örnek toplama yılı kaynak kayıtlarda bulunmadığından bu iki alan boş bırakıldı.
 
 ## 6. Excel ile Bağımsız Veri Kalite Kontrolü
 
@@ -88,4 +97,4 @@ Bu bölüm Üye A tarafından tamamlanan veri hazırlama, fenotipik veri değerl
 
 Elde edilen bulgular yalnızca incelenen örnekleme aittir. Genel klinik popülasyonun antibiyotik direnç prevalansı olarak yorumlanmamalıdır.
 
-Henüz tamamlanmamış bireysel analizler ve diğer grup üyelerinin sonuçları bu bölüme dahil edilmemiştir.
+Bu bölümdeki R ve S sınıfları laboratuvar kayıtlarından alınmıştır. Bu kayıtların tablolar arasında tutarlı olması, direncin genetik nedenini göstermez.
