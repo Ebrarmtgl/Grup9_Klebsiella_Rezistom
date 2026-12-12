@@ -8,11 +8,13 @@
 
 Araştırmanın materyalini NCBI veri tabanlarında kayıtlı 10 klinik Klebsiella pneumoniae izolatına ait metadata ve antibiyotik duyarlılık verileri oluşturmaktadır. İzolat listesi 20.11.2026 tarihinde öğretim elemanı tarafından onaylanmıştır.
 
+Örnekleme, tam genom derlemesi (Complete Genome) ve antibiyotik duyarlılık testi (AST) kaydı bulunan izolatlar alındı. Meropenem sonucuna göre beş duyarlı ve beş dirençli izolat seçildi. Bu dağılım örneklem tasarımında belirlendi.
+
 ## 2. Veri Kaynakları
 
 Çalışmada NCBI BioSample, NCBI Assembly/Datasets ve NCBI Pathogen Detection veri kaynaklarından yararlanılmıştır.
 
-Antibiyotik duyarlılık verileri 06.12.2026 tarihinde elde edilmiştir. Kullanılan veri kaynakları, erişim bilgileri ve mevcut tarih kayıtları VERI_KAYNAKLARI.md dosyasında belgelenmiştir.
+Antibiyotik duyarlılık verileri 06.12.2026 tarihinde elde edilmiştir. Kullanılan veri kaynakları, erişim bilgileri ve mevcut tarih kayıtları [veri kaynakları belgesinde](../VERI_KAYNAKLARI.md) belgelenmiştir.
 
 ## 3. Metadata ve Fenotip Verileri
 
@@ -20,7 +22,11 @@ Antibiyotik duyarlılık verileri 06.12.2026 tarihinde elde edilmiştir. Kullan�
 
 Başlangıç ve nihai metadata tabloları ayrı dosyalarda saklanarak veri hazırlama sürecinin izlenebilirliği korunmuştur.
 
+Üye A’ya ayrılan MRSN22265 ve MRSN13748 izolatlarının genom dosyaları 12.12.2026 tarihinde NCBI Datasets üzerinden indirildi. Bu tarih ilk metadata erişiminden ayrıdır. Derleme sürümleri ve indirme kayıtları [yazılım günlüğünde](../bireysel_calismalar/rapor/YAZILIM_GUNLUGU.md) yer almaktadır.
+
 ## 4. Veri Temizleme ve Kalite Kontrolü
+
+[Ham AST tablosunda](../data/ncbi_ast_raw.tsv) her satır bir test kaydını temsil etmektedir. Meropenem, imipenem ve ertapenem kayıtları seçildi. Tekrarlar BioSample ve antibiyotik çiftine göre kontrol edildi. Kaynakta duyarlı olarak bildirilen sonuçlar S, dirençli olarak bildirilen sonuçlar R ile gösterildi. [Fenotip tablosunda](../results/fenotip.csv) her satır bir izolata, her antibiyotik sütunu o izolata ait bir test sonucuna karşılık gelmektedir.
 
 Veri işleme ve kalite kontrolü Python kullanılarak gerçekleştirilmiştir. Tekrarlanan kayıtlar, eksik veri alanları ve satır-sütun uyumu değerlendirilmiştir.
 
@@ -53,7 +59,7 @@ Veri işleme kodları, sonuç tabloları, grafikler ve dokümantasyon dosyaları
 
 GitHub deposundan indirilen proje kopyasında metadata kontrolü, AST kontrolü ve grafik oluşturma kodları aynı bilgisayar üzerinde yeniden çalıştırılmıştır.
 
-Yapay zekâ araçlarının kullanım amaçları YZ_GUNLUGU.md dosyasında belgelenmiştir.
+ChatGPT, depo belgelerinin karşılaştırılmasında ve rapor metninin düzenlenmesinde kullanıldı. Kullanım kayıtları [yapay zekâ günlüğünde](../YZ_GUNLUGU.md) yer almaktadır.
 
 ## 9. Yöntemsel Sınırlılıklar
 
