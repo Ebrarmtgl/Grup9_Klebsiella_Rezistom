@@ -253,3 +253,14 @@ Doğrulama:
 Terminal çıktıları önceki analiz sonuçlarıyla
 karşılaştırıldı. Sayısal sonuçlar eşleşti.
 Her iki Python kodu başarıyla çalıştı.
+
+## Oturum 12 — Ödev yönergesi ve GitHub belgelerinin kontrolü
+
+- Tarih: 12.12.2026
+- Üye: Mübeccel Ebrar Mutioğlu (A)
+- Araç: ChatGPT
+- Amaç: Üye A teslimlerini yönergeyle karşılaştırmak ve diğer üyelerin katkılarını koruyarak belge eksiklerini gidermek.
+- İstem özeti: Ödev ekran görüntülerini ve depoyu incele. Eksik veya hatalı kısımları belirle. Diğer üyelerin eklediklerini değiştirmeden belgeleri düzenle.
+- Sonuç: README içindeki sohbet ve arayüz kalıntıları kaldırıldı. Üye A’nın metadata ve AST sözlüğü, ortak sözlüğün sonuna geri eklendi. Katkı ve kaynak kayıtları için güncellemeler hazırlandı.
+- Doğrulama: ChatGPT, seçilen 30 AST kaydını ham kayıtlarla ve 10 fenotip satırını nihai metadata tablosuyla karşılaştırdı. README değişikliğini (eaab8dc) ve sözlük ekini (5f71fd8) GitHub üzerinden yeniden okudu. Ortak sözlüğün mevcut metninin korunduğunu ve geri eklenen dokuz bölümün önceki sürümle (be845d8) içerik bakımından eşleştiğini kontrol etti.
+- Kapsam: Bu oturumda analiz betikleri yeniden çalıştırılmadı. Bu belge kontrolü, öğrencinin başka bir üyenin kodunu inceleme görevinin yerine geçmez.
