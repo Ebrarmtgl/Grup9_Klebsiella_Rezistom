@@ -1,6 +1,6 @@
 # MBG403 Biyoinformatik – Grup 9 Bireysel Katkı Tablosu
 
-Son güncelleme tarihi: 07.12.2026
+Son güncelleme tarihi: 12.12.2026
 
 ## 1. Grup Üyeleri ve Sorumlulukları
 
@@ -39,17 +39,20 @@ Son güncelleme tarihi: 07.12.2026
 | 07.12.2026 | Grup çalışma tutanağının belgelenmesi | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
 | 06–07.12.2026 | Bireysel ara kontrol raporunun hazırlanması ve güncellenmesi | ARA_KONTROL_RAPORU.md | Tamamlandı |
 | 07.12.2026 | Bireysel katkı tablosunun hazırlanması | KATKI_TABLOSU.md | Tamamlandı |
-
 | 07.12.2026 | Excel ile bağımsız fenotip veri kalite kontrolü | results/fenotip_excel_kontrol.xlsx | Tamamlandı |
 | 07.12.2026 | Excel kontrol dosyasının GitHub'a yüklenmesi | Commit: b803b03 | Tamamlandı |
 | 07.12.2026 | Bağımsız veri doğrulama sonuçlarının belgelenmesi | results/README.md | Tamamlandı |
+| 08.12.2026 | Materyal ve yöntem ile bulgular bölümlerinin hazırlanması | 63698c9, 4ca480e | Taslak hazır |
+| 12.12.2026 | İki kişisel izolata ait çalışma dosyalarının ve genotip-fenotip özetinin depoya eklenmesi | 0ad9ded, 3ca817a | Dosyalar yüklendi |
+| 12.12.2026 | Yazılım sürümlerinin ve indirme tarihlerinin belgelenmesi | 17148ed | Tamamlandı |
+| 12.12.2026 | README temizliği ve Üye A veri sözlüğünün geri eklenmesi | eaab8dc, 5f71fd8 | Tamamlandı |
 
 ### Kalan Bireysel Sorumluluklar
 
-- Bireysel analiz görevlerinin tamamlanması.
+- İki izolata ait sonuçların ortak tabloya aktarıldığının doğrulanması.
 - En az bir başka grup üyesinin kodunun incelenmesi.
 - Sonuçların biyolojik yorumuna katkı sağlanması.
-- Taslak ve final raporuna katkı sağlanması.
+- Üye A taslaklarının ortak rapora eklenmesi ve son kontrolü.
 - Grup sunumuna katılım ve soru-cevap hazırlığı.
 - Akran değerlendirmesinin tamamlanması.
 
