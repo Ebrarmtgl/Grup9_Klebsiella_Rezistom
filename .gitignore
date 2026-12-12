@@ -1,0 +1,20 @@
+﻿# Ham genom FASTA'ları (NCBI Datasets'ten indirilebilir)
+data/MRSN22265/
+data/MRSN13748/
+
+# CARD veritabanı (card.mcmaster.ca'dan indirilebilir)
+data/card/
+data/card_data.zip
+
+# makeblastdb ikili veritabanı dosyaları
+data/blast_db/*.ndb
+data/blast_db/*.nhr
+data/blast_db/*.nin
+data/blast_db/*.njs
+data/blast_db/*.not
+data/blast_db/*.nsq
+data/blast_db/*.ntf
+data/blast_db/*.nto
+
+# Ham tblastn çıktıları (çok büyük; filtreli halleri commit ediliyor)
+data/blast_db/*_card_hits.tsv
