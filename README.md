@@ -127,32 +127,6 @@ ast_kontrol.py ve grafikler.py kodları
 Terminal çıktıları önceki analiz sonuçlarıyla
 eşleşmiştir. GitHub klasör yapısında çalışma
 testi başarıyla tamamlanmıştır.
-```
-
-### 60.3 — Commit açıklaması
-
-<card gap={2}>
-  README tekrar üretilebilirlik testi sonuçlarıyla güncellendi.
-  <button variant="outline" size="sm" onClick={()=>GenUI.copy("README tekrar üretilebilirlik testi sonuçlarıyla güncellendi.")}><icon name="copy" size="xs"/> Kopyala</button>
-</card>
-
-**Commit changes** butonuna basarak kaydet.
-
-## Üye A olarak kalan görevlerin
-
-<box gap={2}>
-  {#each [["İzolat seçimi ve hoca onayı",true],["Metadata ve AST analizi",true],["Fenotip tablosu",true],["Filtre akış tablosu",true],["Üç grafik",true],["GitHub deposu",true],["Grup görev ve izolat dağılımı",true],["Veri sözlüğü",true],["Yapay zekâ kullanım günlüğü",true],["Tekrar üretilebilirlik testi",true],["Ara kontrol ilerleme notu",true],["README son güncellemesi",false],["Eski veri hazırlama kodlarının kontrolü",false],["NCBI erişim tarihlerinin tamamlanması",false],["Gerçek toplantı tutanakları",false],["Bireysel genom çalışmaları",false],["Başka bir üyenin kodunun incelenmesi",false],["Final raporuna bireysel katkı",false],["Sunum hazırlığı",false]] as item,i}
-    <row>
-      <icon name={item[1]?"check-circle-filled":i===11?"clock":"circle"} color={item[1]?"success":i===11?"#d97706":"secondary"}/>
-      <text weight={i===11?"medium":"normal"}>{item[0]}</text>
-      {#if i===11}<spacer/><caption>Şu an buradayız</caption>{/if}
-    </row>
-  {/each}
-</box>
-
-Bir sayfalık ilerleme notun hazır; ancak grubun ortak ara kontrol belgesi için diğer üyelerin ilerlemeleri de eklenmeli.
-
-README güncellemesinden sonra eski Python dosyalarımızı tek tek kontrol edip hangilerinin GitHub'a yüklenmesi gerektiğini belirleyeceğiz.
 
 ## İşbirliği Kuralları
 
