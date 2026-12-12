@@ -51,7 +51,7 @@ Bu doğrulama tablonun yapısal özellikleriyle sınırlıdır.
 | Python | 3.14.10 |
 | Matplotlib | 3.11.2 |
 | Visual Studio Code | 1.149.0 |
-| Microsoft Excel | Henüz belgelenmedi |
+| Microsoft Excel LTSC MSO | 2611 (Derleme 16.0.20625.20174, 64 bit) |
 
 ## 8. Tekrar Üretilebilirlik
 
