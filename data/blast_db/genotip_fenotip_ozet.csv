@@ -1,0 +1,3 @@
+﻿izolat	meropenem	imipenem	ertapenem	edinilen_gen_sayisi	baslica_edinilen_genler	karbapenemaz_var_mi	porin	genotip_fenotip_uyum
+MRSN22265	S	S	S	67	QnrB1; QnrB10; QnrB11; QnrB12; QnrB16; QnrB17; QnrB18; QnrB19; QnrB2; QnrB21; QnrB22; QnrB25	HAYIR	tespit edilemedi (CARD PHM kapsami disi)	UYUMLU (karbapenemaz yok + duyarli)
+MRSN13748	R	R	R	18	APH(3'')-Ib; Ecol_catII; QnrS1; QnrS10; QnrS11; QnrS12; QnrS15; QnrS3; QnrS4; QnrS5; QnrS7; QnrS8	HAYIR	tespit edilemedi (CARD PHM kapsami disi)	UYUMSUZ (karbapenemaz yok ama direncli)
