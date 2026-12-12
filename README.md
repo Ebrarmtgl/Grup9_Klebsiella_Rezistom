@@ -90,7 +90,20 @@ aittir ve genel popülasyona genellenemez.
 - NCBI Assembly / Datasets
 - NCBI Pathogen Detection
 - NCBI AST Browser
-- CARD (planlanan analiz)
+- CARD 4.0.2 (Üye A’nın indirme tarihi 12.12.2026)
+
+## Üye A — Bireysel çalışma dosyaları
+
+Mübeccel Ebrar Mutioğlu’nun iki izolatına (MRSN22265 ve MRSN13748) ait bireysel dosyalar 12.12.2026 tarihinde depoya eklendi. Aşağıdaki kayıtlar Üye A’nın çalışmasını belgeler. Ortak sonuç tablosuna aktarım henüz doğrulanmadı.
+
+| Belge | İçerik |
+|---|---|
+| [Metadata](results/metadata_final.csv) ve [fenotip](results/fenotip.csv) | On izolatın kimlik bilgileri ve üç antibiyotiğe ait laboratuvar sonuçları |
+| [Filtre akışı](results/filtre_akis.csv) | 300 ham AST kaydından 30 kayda geçiş |
+| [Yazılım günlüğü](bireysel_calismalar/rapor/YAZILIM_GUNLUGU.md) | İki izolatın derleme sürümleri, indirme tarihleri ve kullanılan yazılımlar |
+| [Bireysel çıktı klasörü](data/blast_db/) | İzolat koduyla adlandırılan dosyalar ve iki izolata ait özet tablo |
+| [Materyal ve yöntem](rapor/MATERYAL_VE_YONTEM_UYE_A.md) | Örneklem seçimi, veri kaynakları ve kalite kontrolleri |
+| [Bulgular](rapor/BULGULAR_UYE_A.md) | Grup dağılımları, iki izolatın AST kayıtları ve üç grafik |
 
 ## Üye A - Kullanılan Yazılımlar
 
