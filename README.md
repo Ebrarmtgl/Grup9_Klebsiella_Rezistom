@@ -109,6 +109,7 @@ Mübeccel Ebrar Mutioğlu’nun iki izolatına (MRSN22265 ve MRSN13748) ait bire
 
 - Python 3.14.10
 - Matplotlib 3.11.2
+- Microsoft Excel LTSC MSO 2611 (Derleme 16.0.20625.20174, 64 bit)
 - Visual Studio Code
 - GitHub
 
