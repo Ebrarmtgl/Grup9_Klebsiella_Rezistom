@@ -19,7 +19,7 @@ Ortak `run_blast_pipeline.sh` + `merge_results.py` kullanıldı (ödev: herkes a
 ### 3.3 Uyarlama ve ek analizler
 `scripts/genotip_fenotip.py` ortak ham tabloyu okuyacak şekilde uyarlandı: sembol ayıklama (`split('|')[-1]`), paralog-güvenli karbapenemaz eşleşmesi (tam ad / `marker-` öneki), lokus tekilleştirme (örtüşen koordinat), eşik grid'i (pident 80/90/95 × kapsam 60/80/90), e-value karşılaştırması (1e-5 vs 1e-10).
 ### 3.4 Yapay Zekâ Kullanımı
-Claude (Anthropic) ile kurulum komutları, Python filtre/uyum betikleri ve ortak-betik uyarlaması geliştirildi; her oturum YZ_GUNLUGU.md'de beyan edildi. Tüm sayılar çalıştırılan koddan üretildi.
+Üye A, 12 ve 13 Aralık 2026 tarihlerinde bireysel proje çalışmalarında Qwen kullandı. Kurulum, Python betikleri ve ortak betiğin uyarlanması sırasında Qwen’den destek aldı. Depo belgelerinin düzenlenmesi ve kayıtların karşılaştırılması için ChatGPT kullandı. Kullanım ayrıntıları [yapay zekâ günlüğünde](../../YZ_GUNLUGU.md) yer almaktadır.
 
 ## 4. Bulgular
 ### 4.1 İzolat Seçimi
