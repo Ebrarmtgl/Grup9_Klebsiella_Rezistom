@@ -6,7 +6,7 @@
 - Ders: MBG403 Biyoinformatik
 - Grup: 9
 - Görev: İzolat seçimi ve AST
-- Kullanılan yapay zekâ: ChatGPT
+- Kullanılan yapay zekâ araçları: ChatGPT ve Qwen
 
 Not: İstemler görüşmelerin özetidir,
 birebir sohbet alıntısı değildir.
