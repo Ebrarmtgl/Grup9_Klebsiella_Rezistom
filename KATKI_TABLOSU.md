@@ -1,6 +1,6 @@
 # MBG403 Biyoinformatik – Grup 9 Bireysel Katkı Tablosu
 
-Son güncelleme tarihi: 12.12.2026
+Son güncelleme tarihi: 13.12.2026
 
 ## 1. Grup Üyeleri ve Sorumlulukları
 
@@ -46,10 +46,13 @@ Son güncelleme tarihi: 12.12.2026
 | 12.12.2026 | İki kişisel izolata ait çalışma dosyalarının ve genotip-fenotip özetinin depoya eklenmesi | 0ad9ded, 3ca817a | Dosyalar yüklendi |
 | 12.12.2026 | Yazılım sürümlerinin ve indirme tarihlerinin belgelenmesi | 17148ed | Tamamlandı |
 | 12.12.2026 | README temizliği ve Üye A veri sözlüğünün geri eklenmesi | eaab8dc, 5f71fd8 | Tamamlandı |
+| 13.12.2026 | Ortak betiğin Üye A çalışmalarına uyarlanması ve iki izolatın ortak biçimli tabloda yer aldığının kontrolü | 78dc7c4, [ortak tablo](results/tum_izolatlar_ham_blast.tsv) | Üye A’nın iki izolatı tabloda mevcut |
+| 13.12.2026 | Karşılaştırma tablolarının ve iki yeni grafiğin depoya eklenmesi | 78dc7c4, [grafikler](results/grafikler/) | Dosyalar yüklendi |
+| 13.12.2026 | Bireysel rapor taslağının hazırlanması ve yazılım günlüğünün güncellenmesi | 78dc7c4, [rapor taslağı](bireysel_calismalar/rapor/RAPOR_TASLAK.md) | Taslak hazır |
+| 13.12.2026 | Qwen kullanımının günlüğe eklenmesi ve rapordaki yapay zekâ beyanının düzeltilmesi | d98f032, 2086faf | Tamamlandı |
 
 ### Kalan Bireysel Sorumluluklar
 
-- İki izolata ait sonuçların ortak tabloya aktarıldığının doğrulanması.
 - En az bir başka grup üyesinin kodunun incelenmesi.
 - Sonuçların biyolojik yorumuna katkı sağlanması.
 - Üye A taslaklarının ortak rapora eklenmesi ve son kontrolü.
@@ -110,4 +113,4 @@ Diğer bireysel katkılar Üye E tarafından eklenecektir.
 - Gerçekleştirilmemiş çalışmalar tamamlanmış olarak gösterilmemelidir.
 - Yapay zekâ kullanımı YZ_GUNLUGU.md dosyasında açıklanmalıdır.
 
-Bu tablo proje süresince güncellenecektir. Üye A'nın katkıları mevcut çalışma kayıtları esas alınarak hazırlanmıştır. Diğer üyelerin toplantı dışındaki bireysel katkıları henüz doğrulanmamıştır.
+Bu tablo proje süresince güncellenecektir. Üye A'nın katkıları mevcut çalışma kayıtları esas alınarak hazırlanmıştır. Üye B ve Üye E’nin depoda görülen katkıları [Üye A raporunun 6.2 bölümünde](bireysel_calismalar/rapor/RAPOR_TASLAK.md) kaynaklarıyla özetlenmiştir.
