@@ -94,7 +94,9 @@ aittir ve genel popülasyona genellenemez.
 
 ## Üye A — Bireysel çalışma dosyaları
 
-Mübeccel Ebrar Mutioğlu’nun iki izolatına (MRSN22265 ve MRSN13748) ait bireysel dosyalar 12.12.2026 tarihinde depoya eklendi. Aşağıdaki kayıtlar Üye A’nın çalışmasını belgeler. Ortak sonuç tablosuna aktarım henüz doğrulanmadı.
+Mübeccel Ebrar Mutioğlu (Üye A), MRSN22265 ve MRSN13748 izolatlarına ait bireysel dosyaları 12 Aralık 2026’da depoya ekledi. 13 Aralık’ta [ortak sonuç tablosunda](results/tum_izolatlar_ham_blast.tsv) her iki izolatın da yer aldığı doğrulandı.
+
+**13 Aralık 2026 itibarıyla** metadata ve fenotip tabloları grubun 10 izolatını kapsıyor. Ortak sonuç tablosu ise bu aşamada yalnızca Üye A’nın iki izolatını içeriyor. Aşağıdaki proje kontrol listesi grubun tamamı için geçerlidir.
 
 | Belge | İçerik |
 |---|---|
@@ -104,6 +106,9 @@ Mübeccel Ebrar Mutioğlu’nun iki izolatına (MRSN22265 ve MRSN13748) ait bire
 | [Bireysel çıktı klasörü](data/blast_db/) | İzolat koduyla adlandırılan dosyalar ve iki izolata ait özet tablo |
 | [Materyal ve yöntem](rapor/MATERYAL_VE_YONTEM_UYE_A.md) | Örneklem seçimi, veri kaynakları ve kalite kontrolleri |
 | [Bulgular](rapor/BULGULAR_UYE_A.md) | Grup dağılımları, iki izolatın AST kayıtları ve üç grafik |
+| [Üye A rapor taslağı](bireysel_calismalar/rapor/RAPOR_TASLAK.md) | 13 Aralık tarihli bireysel çalışma özeti ve belgelenen grup katkıları |
+| [Grafikler](results/grafikler/) | İlk üç grafiğe 13 Aralık’ta iki grafik daha eklendi. |
+| [Katkı tablosu](KATKI_TABLOSU.md) ve [yapay zekâ günlüğü](YZ_GUNLUGU.md) | Tarihli çalışma kayıtları ve kullanılan araçlar |
 
 ## Üye A - Kullanılan Yazılımlar
 
