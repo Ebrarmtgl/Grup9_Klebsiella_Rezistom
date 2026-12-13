@@ -282,3 +282,4 @@ Her iki Python kodu başarıyla çalıştı.
 - Amaç ve istem özeti: Fenotip tablosunun kontrolünde kullanılan Excel’in sürüm bilgisini doğrulayıp proje belgelerine eklemek.
 - Sonuç: Microsoft Excel LTSC MSO 2611 (Derleme 16.0.20625.20174, 64 bit) bilgisi yöntem taslağına, veri kaynakları belgesine ve README’deki Üye A yazılım listesine eklendi.
 - Doğrulama: Çalışma kitabındaki uygulama bilgisi incelendi. Tam sürüm, derleme ve mimari bilgileri Üye A’nın paylaştığı “Excel Hakkında” ekranından doğrulandı.
+- 13.12.2026 (Üye A): Ortak betik entegrasyonu + genotip_fenotip uyarlaması + eşik/e-value analizleri + 2 yeni grafik (ısı haritası, replikon dağılımı). Claude (Anthropic) ile: bash/PowerShell komut kurulumu, CRLF→LF dönüşümü, CARD başlık ayrıştırma, paralog-güvenli eşleşme mantığı, matplotlib ısı haritası ve replikon grafiği kodu. Tüm sayılar çalıştırılan koddan üretildi.

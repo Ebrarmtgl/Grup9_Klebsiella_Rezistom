@@ -32,3 +32,4 @@
 - Matplotlib: 3.11.2
 - İşletim sistemi: Windows
 - Terminal: PowerShell
+- 13.12.2026: Ortak boru hattı entegrasyonu: Sena'nın run_blast_pipeline.sh kopyası bireysel_calismalar/scripts/ altına alındı, CARD yolu data/card/ olarak düzeltildi, CRLF→LF çevrildi; MRSN22265 ve MRSN13748 ortak betikle tarandı (1e-5 ham), merge_results.py ile results/tum_izolatlar_ham_blast.tsv (34025 satır) üretildi. scripts/genotip_fenotip.py ortak ham tabloyu okuyacak şekilde uyarlandı (sembol ayıklama, paralog-güvenli karbapenemaz eşleşmesi, lokus tekilleştirme, eşik grid'i, e-value karşılaştırması); ana bulgu düzeltildi (MRSN13748 = OXA-48 plazmit + UYUMLU). scripts/grafikler.py'ye 04 eşik-ısı haritası ve 05 replikon dağılımı eklendi. Python 3.14.10, BLAST+ 2.17.0+, CARD 4.0.2.

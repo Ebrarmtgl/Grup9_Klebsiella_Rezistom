@@ -18,3 +18,5 @@ data/blast_db/*.nto
 
 # Ham tblastn çıktıları (çok büyük; filtreli halleri commit ediliyor)
 data/blast_db/*_card_hits.tsv
+db/
+results/raw_blast/

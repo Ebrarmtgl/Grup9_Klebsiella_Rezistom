@@ -1,3 +1,3 @@
-﻿izolat	meropenem	imipenem	ertapenem	edinilen_gen_sayisi	baslica_edinilen_genler	karbapenemaz_var_mi	porin	genotip_fenotip_uyum
-MRSN22265	S	S	S	67	QnrB1; QnrB10; QnrB11; QnrB12; QnrB16; QnrB17; QnrB18; QnrB19; QnrB2; QnrB21; QnrB22; QnrB25	HAYIR	tespit edilemedi (CARD PHM kapsami disi)	UYUMLU (karbapenemaz yok + duyarli)
-MRSN13748	R	R	R	18	APH(3'')-Ib; Ecol_catII; QnrS1; QnrS10; QnrS11; QnrS12; QnrS15; QnrS3; QnrS4; QnrS5; QnrS7; QnrS8	HAYIR	tespit edilemedi (CARD PHM kapsami disi)	UYUMSUZ (karbapenemaz yok ama direncli)
+﻿izolat	meropenem	imipenem	ertapenem	edinilen_gen_sayisi	baslica edinilen genler	karbapenemaz_var_mi	porin	genotip_fenotip_uyum
+MRSN22265	S	S	S	236	Mrx; OHIO-1; OKP-C-1; OmpA; QnrB1; QnrB10; QnrB11; QnrB12; QnrB13; QnrB14; QnrB15; QnrB16	HAYIR	tespit edilemedi (CARD PHM kapsami disi)	UYUMLU (karbapenemaz yok + duyarli)
+MRSN13748	R	R	R	528	AAC(3)-IIa; AAC(3)-IIc; AAC(3)-IId; AAC(3)-IIe; APH(3'')-Ib; APH(6)-Id; CTX-M-102; CTX-M-104; CTX-M-105; CTX-M-106; CTX-M-110; CTX-M-111	EVET	tespit edilemedi (CARD PHM kapsami disi)	UYUMLU (karbapenemaz + direnc)
