@@ -69,12 +69,13 @@ MRSN22265 uyumlu (duyarlı, karbapenemaz yok); MRSN13748 uyumlu (dirençli, **OX
 - BLAST+ docs. https://blast.ncbi.nlm.nih.gov/
 - Ortak boru hattı: Sena (Üye B), bu depo `run_blast_pipeline.sh` + `merge_results.py`.
 ### 6.2 Katkı Tablosu
-> **TO-DO:** Bu tablo, diğer üyelerin (B–E) bireysel çalışmaları ve nihai rapor tamamlandığında doldurulacaktır. Şu an yalnızca Üye A'nın bireysel + ortak-betik hattı GitHub'a push edilmiştir.
 
-| Üye | Görev | Durum |
-|-----|-------|-------|
-| Mübeccel Ebrar Mutioğlu (Üye A) | İzolat seçimi, AST, metadata, bireysel genom analizi, genotip–fenotip uyum, ortak-betik uyarlaması | Bireysel + ortak hat tamamlandı, rapor taslak |
-| Sena Karakurt (Üye B) | Tarama boru hattı | Bekleniyor |
-| Gamze Keskinoğlu (Üye C) | Eşik deneyleri | Bekleniyor |
-| Mehtap Gülcan Ay (Üye D) | Rezistom ve uyum | Bekleniyor |
-| İrem Önal (Üye E) | Yöntem karşılaştırması | Bekleniyor |
+Beş üye de [20 Kasım 2026 tarihli grup toplantısına](../../toplantilar/GRUP_CALISMA_TUTANAGI.md) katıldı. Aşağıdaki tablo, 13 Aralık 2026 itibarıyla depoda belgelenen katkıları özetler. Her üye kendi çalışmalarını [ortak katkı tablosuna](../../KATKI_TABLOSU.md) ekleyebilir.
+
+| Üye | Ana sorumluluk | Belgelenen katkı ve kayıt |
+|---|---|---|
+| Mübeccel Ebrar Mutioğlu (A) | İzolat seçimi ve AST | Metadata ve fenotip tablolarını hazırladı. İki izolata ait kayıtları ortak biçimde birleştirdi. İki grafik ve bireysel rapor taslağı ekledi (78dc7c4). |
+| Sena Karakurt (B) | Tarama boru hattı | Ortak betikleri ve veri sözlüğü güncellemesini depoya ekledi (9512172). |
+| Gamze Keskinoğlu (C) | Eşik deneyleri | 20 Kasım toplantısına katıldı. Bireysel çalışma ayrıntıları bu taslakta henüz belgelenmedi. |
+| Mehtap Gülcan Ay (D) | Rezistom ve uyum | 20 Kasım toplantısına katıldı. Bireysel çalışma ayrıntıları bu taslakta henüz belgelenmedi. |
+| İrem Önal (E) | Yöntem karşılaştırması ve konum | Karşılaştırma tablosunu ve iki izolata ait anotasyon dosyalarını depoya ekledi (5fbc612, d4581d8). |
