@@ -51,6 +51,14 @@ Son güncelleme tarihi: 13.12.2026
 | 13.12.2026 | Bireysel rapor taslağının hazırlanması ve yazılım günlüğünün güncellenmesi | 78dc7c4, [rapor taslağı](bireysel_calismalar/rapor/RAPOR_TASLAK.md) | Taslak hazır |
 | 13.12.2026 | Qwen kullanımının günlüğe eklenmesi ve rapordaki yapay zekâ beyanının düzeltilmesi | d98f032, 2086faf | Tamamlandı |
 
+### Ortak betik kullanımı ve entegrasyon — 13.12.2026
+
+Üye B (Sena Karakurt) tarafından hazırlanan `run_blast_pipeline.sh` betiğini depo kökünden kendi çalışma klasörüme kopyaladım. Kopyada yalnızca yerel dosya yolunu ve satır sonlarını uyarladım. Tarama mantığını ve parametrelerini değiştirmedim. Bu kopyayı bana atanan MRSN22265 ve MRSN13748 izolatlarında çalıştırdım.
+
+İki izolatın çıktılarını, Sena’nın `merge_results.py` betiğini değiştirmeden kullanarak [ortak tabloda](results/tum_izolatlar_ham_blast.tsv) birleştirdim. 13 Aralık tarihli tabloda her iki izolatın adı ve başlık satırı dışında toplam 34.025 ham eşleşme kaydı bulunuyor. Bu sayı yalnızca bu iki izolata aittir.
+
+[İlgili GitHub kaydı](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/78dc7c47c9d02cb4cdd7482c80adbd6b2073e869) · [Yazılım günlüğü](bireysel_calismalar/rapor/YAZILIM_GUNLUGU.md)
+
 ### Kalan Bireysel Sorumluluklar
 
 - En az bir başka grup üyesinin kodunun incelenmesi.
