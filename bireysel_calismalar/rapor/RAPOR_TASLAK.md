@@ -46,6 +46,16 @@ Ortak `run_blast_pipeline.sh` + `merge_results.py` kullanıldı (ödev: herkes a
 - Eşik grid'i (lokus tekilleştirmeli): örn. MRSN22265 pident≥90/kapsam≥80 → 656 hit → 40 lokus; pident≥95 → 541 hit → 27 lokus. Gevşek eşikler hit/lokus sayısını şişirir.
 - E-değeri: 1e-5 ham 14175/19850 vs 1e-10 filtreli 656/764 → e-değeri tek başına yeterli değil; pident+kapsam ile birlikte kullanılmalı (Soru 4).
 
+![Eşik karşılaştırmasının ısı haritası](../../results/grafikler/04_esik_grid_heatmap.png)
+
+**Şekil 4.** Üye A’nın iki izolatı için eşik karşılaştırması.
+
+### 4.5 Replikon dağılımı
+
+![İki izolata ait replikon dağılımı](../../results/grafikler/05_replikon_dagilimi.png)
+
+**Şekil 5.** Üye A’nın iki izolatında kromozom ve plazmitlere göre dağılım.
+
 ## 5. Tartışma
 ### 5.1 Yorum
 Karbapenem direnci blaKPC/blaNDM/blaOXA-48 ile ilişkilidir; MRSN13748'de OXA-48 plazmiti bunu doğrular. Porin kaybı + ESBL kombinasyonu da direnç üretebilir ancak bu kohortta OXA-48 baskın açıklama.
