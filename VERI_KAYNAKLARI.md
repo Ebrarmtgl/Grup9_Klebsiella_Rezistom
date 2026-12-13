@@ -20,7 +20,7 @@ Kullanım amacı:
 kaynağı ve BioSample bilgilerinin alınması.
 
 
-İlk erişim tarihi kesin olarak kaydedilmemiştir.
+İndirme tarihi: 17.11.2026 (Üye A’nın beyanı)
 
 BioSample veri hazırlama çalışmalarına ait
 yerel Python dosyalarının son değiştirilme
@@ -40,8 +40,7 @@ Genom erişim numaraları ve sürümleri
 metadata_final.csv dosyasında bulunmaktadır.
 
 
-İlk erişim ve indirme tarihleri kesin olarak
-kaydedilmemiştir.
+İndirme tarihi: 17.11.2026 (Üye A’nın beyanı)
 
 Yerel arşivdeki ilk NCBI ZIP dosyasının
 son değiştirilme tarihi 14.11.2026'dır.
@@ -146,4 +145,4 @@ tarihinde tamamlanmıştır.
 
 Üye A bu çalışmada BLAST+ 2.17.0+ ve Python 3.14.10 kullandı. Erişim numaraları ve sürüm kayıtları [Üye A yazılım günlüğünde](bireysel_calismalar/rapor/YAZILIM_GUNLUGU.md) yer alıyor.
 
-12 Aralık tarihleri yalnızca bu iki indirme kaydına aittir. Kasım ayındaki dosya değiştirme tarihleri ilk erişim tarihini doğrulamaz. AST verisinin indirme tarihi 06.12.2026’dır.
+12 Aralık tarihleri yalnızca bu iki indirme kaydına aittir. Üye A, BioSample ve Assembly/Datasets verilerini 17.11.2026 tarihinde indirdiğini bildirdi. Yerel dosyaların değiştirilme tarihleri ayrı kayıtlardır. İlk erişim tarihleri ayrıca kaydedilmemiştir. AST verisinin indirme tarihi 06.12.2026’dır.
