@@ -282,4 +282,26 @@ Her iki Python kodu başarıyla çalıştı.
 - Amaç ve istem özeti: Fenotip tablosunun kontrolünde kullanılan Excel’in sürüm bilgisini doğrulayıp proje belgelerine eklemek.
 - Sonuç: Microsoft Excel LTSC MSO 2611 (Derleme 16.0.20625.20174, 64 bit) bilgisi yöntem taslağına, veri kaynakları belgesine ve README’deki Üye A yazılım listesine eklendi.
 - Doğrulama: Çalışma kitabındaki uygulama bilgisi incelendi. Tam sürüm, derleme ve mimari bilgileri Üye A’nın paylaştığı “Excel Hakkında” ekranından doğrulandı.
-- 13.12.2026 (Üye A): Ortak betik entegrasyonu + genotip_fenotip uyarlaması + eşik/e-value analizleri + 2 yeni grafik (ısı haritası, replikon dağılımı). Claude (Anthropic) ile: bash/PowerShell komut kurulumu, CRLF→LF dönüşümü, CARD başlık ayrıştırma, paralog-güvenli eşleşme mantığı, matplotlib ısı haritası ve replikon grafiği kodu. Tüm sayılar çalıştırılan koddan üretildi.
+
+## Oturum 15 — Üye A’nın bireysel çalışmaları
+
+- Tarih: 12.12.2026
+- Araç: Qwen
+- Amaç ve istem özeti: Bireysel çalışma ortamının kurulumu ve Python betikleri için destek almak.
+- Sonuç: Üye A, bireysel çalışma dosyalarını, özet tabloyu ve yazılım günlüğünü depoya ekledi.
+- Kontrol: Üye A’nın çalışma notlarında dosya boyutları ve satır sayıları kayıtlıdır. İlgili depo kayıtları 0ad9ded, 3ca817a ve 17148ed’dir.
+
+## Oturum 16 — Üye A’nın ortak betiğe uyarlama çalışması
+
+- Tarih: 13.12.2026
+- Araç: Qwen
+- Amaç ve istem özeti: Ortak betiğin bireysel çalışmaya uyarlanması, karşılaştırma tabloları ve iki grafiğin hazırlanması için kod desteği almak.
+- Sonuç: Üye A, güncellenen betikleri, tabloları, iki grafiği ve rapor taslağını 78dc7c4 numaralı commit ile depoya ekledi.
+- Kontrol: Depo incelemesinde tablonun başlık dışında 34.025 satır içerdiği ve iki izolat adının da bulunduğu görüldü. Bu kontrol dosya kapsamıyla sınırlıdır.
+
+## Oturum 17 — Üye A’nın kullanım beyanının kontrolü
+
+- Tarih: 13.12.2026
+- Araç: ChatGPT
+- Amaç ve istem özeti: Son değişiklikleri incelemek ve rapor ile günlükteki araç adlarını karşılaştırmak.
+- Sonuç ve doğrulama: Üye A, 12 ve 13 Aralık’ta Qwen kullandığını teyit etti. İki günün kayıtları ayrıldı. İstem özetleri mevcut çalışma notlarına dayanır.
