@@ -1,6 +1,6 @@
 # MBG403 Biyoinformatik – Grup 9 Bireysel Katkı Tablosu
 
-Son güncelleme tarihi: 13.12.2026
+Son güncelleme tarihi: 18.12.2026
 
 ## 1. Grup Üyeleri ve Sorumlulukları
 
@@ -50,6 +50,8 @@ Son güncelleme tarihi: 13.12.2026
 | 13.12.2026 | Karşılaştırma tablolarının ve iki yeni grafiğin depoya eklenmesi | 78dc7c4, [grafikler](results/grafikler/) | Dosyalar yüklendi |
 | 13.12.2026 | Bireysel rapor taslağının hazırlanması ve yazılım günlüğünün güncellenmesi | 78dc7c4, [rapor taslağı](bireysel_calismalar/rapor/RAPOR_TASLAK.md) | Taslak hazır |
 | 13.12.2026 | Qwen kullanımının günlüğe eklenmesi ve rapordaki yapay zekâ beyanının düzeltilmesi | d98f032, 2086faf | Tamamlandı |
+| 15.12.2026 | İzolat tablosu, AST sonuçları ve ilk üç grafiği içeren ortak taslağın ChatGPT desteğiyle hazırlanması | [Ortak rapor taslağı](rapor/Grup9_Ortak_Rapor_Taslagi.docx) | İlk taslak hazır |
+| 18.12.2026 | Ortak Word taslağının GitHub’a yüklenmesi | [fd7803c](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/fd7803ccc49c8afe0f42b48907b763b653299017) | Depoya eklendi |
 
 ### Ortak betik kullanımı ve entegrasyon — 13.12.2026
 
@@ -63,7 +65,7 @@ Son güncelleme tarihi: 13.12.2026
 
 - En az bir başka grup üyesinin kodunun incelenmesi.
 - Sonuçların biyolojik yorumuna katkı sağlanması.
-- Üye A taslaklarının ortak rapora eklenmesi ve son kontrolü.
+- Ortak rapor tamamlandığında Üye A bölümünün son kontrolünün yapılması.
 - Grup sunumuna katılım ve soru-cevap hazırlığı.
 - Akran değerlendirmesinin tamamlanması.
 

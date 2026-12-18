@@ -12,6 +12,12 @@
 - Dönem: 2026-2027 Güz
 - Grup: 9
 
+## Ortak rapor taslağı
+
+[Word taslağını aç (18 Aralık 2026)](rapor/Grup9_Ortak_Rapor_Taslagi.docx)
+
+Taslakta 10 izolatın bilgileri, antibiyotik duyarlılık sonuçları ve ilk üç grafik yer alıyor. Henüz tamamlanmamış grup çalışmaları için ilgili başlıklar boş bırakıldı.
+
 ## Projenin Amacı
 
 Klinik Klebsiella pneumoniae izolatlarında
@@ -174,5 +180,6 @@ testi başarıyla tamamlanmıştır.
 - [ ] Genotip-fenotip karşılaştırması
 - [ ] Yöntem karşılaştırması
 - [ ] Plazmit-kromozom dağılımı
+- [x] Ortak rapor taslağının depoya eklenmesi
 - [ ] Final raporu
 - [ ] Sunum

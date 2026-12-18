@@ -305,3 +305,19 @@ Her iki Python kodu başarıyla çalıştı.
 - Araç: ChatGPT
 - Amaç ve istem özeti: Son değişiklikleri incelemek ve rapor ile günlükteki araç adlarını karşılaştırmak.
 - Sonuç ve doğrulama: Üye A, 12 ve 13 Aralık’ta Qwen kullandığını teyit etti. İki günün kayıtları ayrıldı. İstem özetleri mevcut çalışma notlarına dayanır.
+
+## Oturum 18 — Ortak rapor taslağının hazırlanması
+
+- Tarih: 15.12.2026
+- Araç: ChatGPT
+- Amaç ve istem özeti: Ödev yönergesine göre ortak Word taslağı hazırlamak ve tamamlanmamış bölümleri boş bırakmak.
+- Sonuç: ChatGPT, proje tablolarını ve mevcut üç grafiği kullanarak düzenlenebilir bir taslak oluşturdu.
+- Doğrulama: ChatGPT, ham AST dosyasındaki ilgili 30 kaydı fenotip tablosuyla karşılaştırdı. Tüm kayıtlarda duyarlılık kategorileri eşleşti. Bu kontrol yalnızca AST kayıtlarını kapsadı.
+
+## Oturum 19 — Ortak taslağın GitHub’a eklenmesi ve belgelenmesi
+
+- Tarih: 18.12.2026
+- Araç: ChatGPT
+- Amaç ve istem özeti: Taslağı diğer üyelerin dosyalarını değiştirmeden depoya eklemek ve bu katkıyı belgelemek.
+- Sonuç: Üye A, ChatGPT’nin yönlendirmesiyle Git komutlarını kendi bilgisayarında çalıştırdı. ChatGPT, README bağlantısını, günlük kayıtlarını ve Üye A’nın katkı satırlarını hazırladı.
+- Doğrulama: [fd7803c](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/fd7803ccc49c8afe0f42b48907b763b653299017) kaydında yalnızca [ortak Word taslağı](rapor/Grup9_Ortak_Rapor_Taslagi.docx) eklendi. Gönderim sonrası terminalde çalışma dizini temiz göründü.
