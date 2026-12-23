@@ -1,6 +1,6 @@
 # MBG403 Biyoinformatik – Grup 9 Bireysel Katkı Tablosu
 
-Son güncelleme tarihi: 18.12.2026
+Son güncelleme tarihi: 23.12.2026
 
 ## 1. Grup Üyeleri ve Sorumlulukları
 
@@ -37,7 +37,7 @@ Son güncelleme tarihi: 18.12.2026
 | 07.12.2026 | Veri kaynakları ve yazılım sürümlerinin güncellenmesi | VERI_KAYNAKLARI.md | Tamamlandı |
 | 07.12.2026 | Yapay zekâ kullanım günlüğünün güncellenmesi | YZ_GUNLUGU.md | Tamamlandı |
 | 07.12.2026 | Grup çalışma tutanağının belgelenmesi | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
-| 06–07.12.2026 | Bireysel ara kontrol raporunun hazırlanması ve güncellenmesi | ARA_KONTROL_RAPORU.md | Tamamlandı |
+| 06–07.12.2026 | Bireysel ara kontrol raporunun hazırlanması ve güncellenmesi | [Üye A’nın 6–7 Aralık ilerleme notu](ARA_KONTROL_RAPORU.md) | Tamamlandı |
 | 07.12.2026 | Bireysel katkı tablosunun hazırlanması | KATKI_TABLOSU.md | Tamamlandı |
 | 07.12.2026 | Excel ile bağımsız fenotip veri kalite kontrolü | results/fenotip_excel_kontrol.xlsx | Tamamlandı |
 | 07.12.2026 | Excel kontrol dosyasının GitHub'a yüklenmesi | Commit: b803b03 | Tamamlandı |
@@ -52,6 +52,10 @@ Son güncelleme tarihi: 18.12.2026
 | 13.12.2026 | Qwen kullanımının günlüğe eklenmesi ve rapordaki yapay zekâ beyanının düzeltilmesi | d98f032, 2086faf | Tamamlandı |
 | 15.12.2026 | İzolat tablosu, AST sonuçları ve ilk üç grafiği içeren ortak taslağın ChatGPT desteğiyle hazırlanması | [Ortak rapor taslağı](rapor/Grup9_Ortak_Rapor_Taslagi.docx) | İlk taslak hazır |
 | 18.12.2026 | Ortak Word taslağının GitHub’a yüklenmesi | [fd7803c](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/fd7803ccc49c8afe0f42b48907b763b653299017) | Depoya eklendi |
+| 18.12.2026 | Ortak taslağın bağlantısının, Üye A katkılarının ve yapay zekâ kullanımının belgelenmesi | [fe528e3](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/fe528e31fd3bb54e9fd7584dd9855de1a72a6eb4) | Tamamlandı |
+| 23.12.2026 | 22–23 Aralık yüklemelerinin ve teslim durumunun ChatGPT desteğiyle ortak README’ye işlenmesi | [e048dae](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/e048dae3a0bcc093288d8a7395b529887b559c9a) | Tamamlandı |
+| 23.12.2026 | Üye A’nın metadata ve AST tablolarının ChatGPT ile yeniden kontrolü, beş grafiğin kapsamının belgelenmesi | [Betikler](scripts/README.md) · [Grafikler](results/grafikler/README.md) | Kontrol sonuçları kaydedildi |
+| 23.12.2026 | Örneklem seçimi, test sayısı ve veri doluluğunun yorumuna ilişkin taslağın ChatGPT desteğiyle güncellenmesi | [Yöntem](rapor/MATERYAL_VE_YONTEM_UYE_A.md) · [Bulgular](rapor/BULGULAR_UYE_A.md) · [YZ günlüğü](YZ_GUNLUGU.md) | Taslak güncellendi |
 
 ### Ortak betik kullanımı ve entegrasyon — 13.12.2026
 

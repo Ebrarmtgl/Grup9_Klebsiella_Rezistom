@@ -6,7 +6,7 @@
 
 ## 1. Veri Toplama ve Filtreleme Bulguları
 
-NCBI veri tabanından elde edilen 300 ham AST kaydı değerlendirilmiştir. Çalışmanın kapsamına uygun 30 kayıt seçilmiş, 270 kayıt kapsam dışında bırakılmıştır.
+[Ham AST tablosundaki](../data/ncbi_ast_raw.tsv) 300 test kaydının 30’u incelenen üç antibiyotiğe aitti. [Filtre akışında](../results/filtre_akis.csv) kapsam dışında kalan 270 kayıt diğer antibiyotiklere aittir. Seçilen 30 kayıtta her BioSample ve antibiyotik çifti bir kez yer aldı.
 
 | Kontrol | Kayıt sayısı |
 |---|---:|
@@ -19,7 +19,7 @@ NCBI veri tabanından elde edilen 300 ham AST kaydı değerlendirilmiştir. Çal
 
 ## 2. Antibiyotik Duyarlılık Bulguları
 
-On izolatın her biri için üç antibiyotiğe ait sonuç mevcuttu. Meropenem için gözlenen 5/5 dağılımı örneklem seçiminden kaynaklanmaktadır.
+On izolatın her biri için üç test sonucu bulundu. Böylece **10 izolat için 30 test kaydı** elde edildi. Her antibiyotik satırında aynı 10 izolat değerlendirilir.
 
 | Antibiyotik | Dirençli (R) | Duyarlı (S) | Toplam |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ S duyarlı, R dirençli sonucu gösterir. İki izolat yukarıdaki 10 izolatın i
 | Hatalı satır | 0 | 0 |
 | Veri doluluk oranı | %82 | %98 |
 
-Veri hazırlama işlemleri sonucunda 16 eksik AST alanı tamamlanmıştır. MRSN5741 ve MRSN5881 için örnek toplama yılı kaynak kayıtlarda bulunmadığından bu iki alan boş bırakıldı.
+Başlangıç tablosunda eksik olan sekiz imipenem ve sekiz ertapenem sonucu ham AST kayıtlarından tamamlandı. MRSN5741 ve MRSN5881 için örnek toplama yılı kaynak kayıtlarda bulunmadığından bu iki alan boş bırakıldı.
 
 ## 6. Excel ile Bağımsız Veri Kalite Kontrolü
 
@@ -89,12 +89,18 @@ Veri hazırlama işlemleri sonucunda 16 eksik AST alanı tamamlanmıştır. MRSN
 | Tekrarlanan izolat | 0 |
 | Veri doluluk oranı | %100 |
 
-Excel ile gerçekleştirilen yapısal veri kontrolleri önceki sonuçlarla uyumludur.
+[Excel kontrolündeki](../results/fenotip_excel_kontrol.xlsx) %100 doluluk, 10 satır ve 5 sütundan oluşan fenotip tablosuna aittir (50/50 hücre). Nihai metadata tablosunda ise 10 satır ve 10 sütun vardır. Bu tablodaki %98 doluluk (98/100 hücre) iki eksik yıl bilgisinden kaynaklanır. Fenotip tablosunda yıl sütunu bulunmaz.
 
-## 7. Bulguların Kapsamı
+Ayrı bir karşılaştırmada [seçilen kayıtların](../results/ast_kontrol.csv) 30’unda da R/S kategorileri nihai metadata ve fenotip tablolarıyla eşleşti. Geçici kopyada yeniden üretilen dört CSV dosyasının satırları da depodaki karşılıklarıyla eşleşti. [Yöntem bölümünde](MATERYAL_VE_YONTEM_UYE_A.md) bu karşılaştırmanın kapsamı açıklanmıştır.
 
-Bu bölüm Üye A tarafından tamamlanan veri hazırlama, fenotipik veri değerlendirme ve kalite kontrol çalışmalarını kapsamaktadır.
+## 7. Bulguların yorumu ve sınırlılıklar
 
-Elde edilen bulgular yalnızca incelenen örnekleme aittir. Genel klinik popülasyonun antibiyotik direnç prevalansı olarak yorumlanmamalıdır.
+Rempel ve arkadaşları (2011), antibiyotik direnci verilerini değerlendirirken örneklem seçiminin ve aynı gözlemin birden fazla kez sayılmasının sonuçları etkileyebileceğini bildirir. Bu çalışmada meropeneme dirençli beş ve duyarlı beş izolat özellikle seçildi. Bu nedenle gözlenen %50 direnç oranı seçim ölçütünü yansıtır. Genel klinik popülasyondaki direnç sıklığını bu örneklemden tahmin edemeyiz.
 
-Bu bölümdeki R ve S sınıfları laboratuvar kayıtlarından alınmıştır. Bu kayıtların tablolar arasında tutarlı olması, direncin genetik nedenini göstermez.
+Her izolatta üç farklı antibiyotik test edildi. Bu 30 test sonucunu 30 bağımsız izolat gibi değerlendirmek örneklem büyüklüğünü olduğundan büyük gösterir. Ülke başına düşen izolat sayıları da farklıdır. Ülke grafiği örneklemin coğrafi dağılımını gösterir. Bu veriler ülkeler arasında direnç sıklığını karşılaştırmak için yetersizdir. İki izolatın örnek toplama yılı bilinmediği için zaman içindeki değişim hakkında çıkarım yapılmadı.
+
+R ve S sınıfları laboratuvar kayıtlarından alındı. Tablolar arasındaki uyum, sonuçların tutarlı aktarıldığını gösterir. Bu kontrol tek başına direncin genetik nedenini belirleyemez.
+
+### Kaynak
+
+Rempel O, Pitout JDD, Laupland KB (2011). [Antimicrobial resistance surveillance systems: Are potential biases taken into account?](https://doi.org/10.1155/2011/276017) *Canadian Journal of Infectious Diseases and Medical Microbiology*, 22(4), e24–e28.

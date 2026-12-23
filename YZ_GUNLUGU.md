@@ -321,3 +321,36 @@ Her iki Python kodu başarıyla çalıştı.
 - Amaç ve istem özeti: Taslağı diğer üyelerin dosyalarını değiştirmeden depoya eklemek ve bu katkıyı belgelemek.
 - Sonuç: Üye A, ChatGPT’nin yönlendirmesiyle Git komutlarını kendi bilgisayarında çalıştırdı. ChatGPT, README bağlantısını, günlük kayıtlarını ve Üye A’nın katkı satırlarını hazırladı.
 - Doğrulama: [fd7803c](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/fd7803ccc49c8afe0f42b48907b763b653299017) kaydında yalnızca [ortak Word taslağı](rapor/Grup9_Ortak_Rapor_Taslagi.docx) eklendi. Gönderim sonrası terminalde çalışma dizini temiz göründü.
+
+## Oturum 20 — Grup teslimlerinin kontrolü
+
+- Tarih: 20.12.2026
+- Araç: ChatGPT
+- Amaç ve istem özeti: Grup deposundaki çalışmaları ödev yönergesiyle karşılaştırmak ve Üye A’nın sorumluluklarını ayırmak.
+- Sonuç: Üye A’nın kendi kayıtları ile grubun birlikte tamamlayacağı rapor ve sunum işleri ayrı değerlendirildi.
+- Doğrulama: Katkı tablosu, mevcut rapor taslakları ve depodaki dosya kayıtları karşılaştırıldı. Depo dışında yapılmış olabilecek çalışmalar hakkında sonuç çıkarılmadı.
+
+## Oturum 21 — Üye A’nın veri tablolarının kontrolü
+
+- Tarih: 21.12.2026
+- Araç: ChatGPT
+- Amaç ve istem özeti: Üye A’nın metadata ve fenotip tablolarındaki eksik alanları ve sonuçların yeniden üretilebilirliğini kontrol etmek.
+- Sonuç: Başlangıç tablosunun eksik alanları ile nihai tablodaki iki eksik yıl bilgisi ayrı değerlendirildi.
+- Doğrulama: ChatGPT geçici bir kopyada metadata ve AST kontrollerini çalıştırdı. Dört CSV çıktısının satırlarını depodaki dosyalarla karşılaştırdı. Ham veriler değiştirilmedi.
+
+## Oturum 22 — Grup README dosyasının güncellenmesi
+
+- Tarih: 23.12.2026
+- Araç: ChatGPT
+- Amaç ve istem özeti: Son yüklemeleri incelemek ve ortak README’de teslim durumunu güncellemek.
+- Sonuç: ChatGPT, 22–23 Aralık tarihli dört yüklemede yer alan 23 dosyayı ve ortak teslim durumunu README’de belgeledi.
+- Doğrulama: GitHub’daki [e048dae](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/e048dae3a0bcc093288d8a7395b529887b559c9a) kaydında yalnızca ortak README değişti. Dosya varlığı ile içeriğin bilimsel doğruluğu ayrı değerlendirildi.
+
+## Oturum 23 — Üye A’nın belgelerinin ve rapor taslaklarının gözden geçirilmesi
+
+- Tarih: 23.12.2026
+- Araç: ChatGPT
+- Amaç ve istem özeti: Yönergeye göre kalan işleri belirlemek ve diğer üyelerin çalışmalarını değiştirmeden Üye A’nın belgelerindeki eksikleri gidermek.
+- Sonuç: ChatGPT, [katkı tablosundaki](KATKI_TABLOSU.md) Üye A kayıtlarını, [betik](scripts/README.md) ve [grafik](results/grafikler/README.md) açıklamalarını, [yöntem](rapor/MATERYAL_VE_YONTEM_UYE_A.md) ve [bulgular](rapor/BULGULAR_UYE_A.md) taslaklarını düzenledi. Örneklem seçiminin yoruma etkisi için bir kaynak ekledi.
+- Doğrulama: ChatGPT, 30 test kaydının kategorilerini nihai metadata ve fenotip tablolarıyla karşılaştırdı. Dört CSV’nin yeniden üretim kontrolünü tekrarladı. Beş grafik dosyasının adlarını ve kapsamını kontrol etti. Kaynağın künyesini ve örnekleme ilişkin değerlendirmeyi [makalenin tam metninden](https://pmc.ncbi.nlm.nih.gov/articles/PMC3222764/) kontrol etti.
+- Kapsam: Yapay zekâ ile yapılan kontroller kişisel kod incelemesi olarak kaydedilmedi.
