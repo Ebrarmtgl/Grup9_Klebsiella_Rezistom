@@ -12,9 +12,25 @@
 - Dönem: 2026-2027 Güz
 - Grup: 9
 
+## Grup çalışmasının durumu · 23 Aralık 2026
+
+[Ortak rapor taslağı](#ortak-rapor-taslağı) · [Görev dağılımı](#grup-üyeleri-ve-görev-dağılımı) · [Teslim kontrol listesi](#teslim-kontrol-listesi) · [Katkı ve kod inceleme kayıtları](KATKI_TABLOSU.md)
+
+[Metadata](results/metadata_final.csv) ve [fenotip](results/fenotip.csv) tabloları 10 izolatı kapsıyor. 22–23 Aralık’ta üç üye [sonuçlar klasörüne](results/) 23 dosya ekledi. Bu yüklemeler [ortak sonuç tablosunu](results/tum_izolatlar_ham_blast.tsv) değiştirmedi. Tablonun son belgelenen kapsamı Üye A’nın iki izolatıdır.
+
+### 22–23 Aralık’ta ana dala eklenen dosyalar
+
+| Tarih | Üye | Dosya sayısı | İçerik | GitHub kaydı |
+|---|---|---:|---|---|
+| 22 Aralık | İrem Önal | 4 | İki izolatın tekilleştirilmiş tabloları, CARD karşılaştırması ve eşik tablosu | [ebf972e](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/ebf972eb0af918fcacc38900341d8c9698233001) · [612cd80](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/612cd80d935325ab23502daf1e912abb94d1be0a) |
+| 22 Aralık | Sena Karakurt | 10 | İki izolatın sonuç dosyaları, karşılaştırma ve eşik tabloları, iki matris dosyası | [6508aba](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/6508abaa38ddc1f96192166e9a87956aa4351ca8) |
+| 23 Aralık | Mehtap Gülcan Ay | 9 | İki izolatın sonuç dosyaları, karşılaştırma ve eşik tabloları, bir matris dosyası | [86d06b4](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/86d06b458f5f340f5d536f29bbc46cbe025a9743) |
+
+Bu tablo yalnızca belirtilen tarihlerdeki yüklemeleri gösterir. Her üyenin dönem boyunca yaptığı çalışmalar [katkı tablosunda](KATKI_TABLOSU.md) belgelenir.
+
 ## Ortak rapor taslağı
 
-[Word taslağını aç (18 Aralık 2026)](rapor/Grup9_Ortak_Rapor_Taslagi.docx)
+[Word taslağını aç (depoya eklenme tarihi 18 Aralık 2026)](rapor/Grup9_Ortak_Rapor_Taslagi.docx)
 
 Taslakta 10 izolatın bilgileri, antibiyotik duyarlılık sonuçları ve ilk üç grafik yer alıyor. Henüz tamamlanmamış grup çalışmaları için ilgili başlıklar boş bırakıldı.
 
@@ -102,8 +118,6 @@ aittir ve genel popülasyona genellenemez.
 
 Mübeccel Ebrar Mutioğlu (Üye A), MRSN22265 ve MRSN13748 izolatlarına ait bireysel dosyaları 12 Aralık 2026’da depoya ekledi. 13 Aralık’ta [ortak sonuç tablosunda](results/tum_izolatlar_ham_blast.tsv) her iki izolatın da yer aldığı doğrulandı.
 
-**13 Aralık 2026 itibarıyla** metadata ve fenotip tabloları grubun 10 izolatını kapsıyor. Ortak sonuç tablosu ise bu aşamada yalnızca Üye A’nın iki izolatını içeriyor. Aşağıdaki proje kontrol listesi grubun tamamı için geçerlidir.
-
 | Belge | İçerik |
 |---|---|
 | [Metadata](results/metadata_final.csv) ve [fenotip](results/fenotip.csv) | On izolatın kimlik bilgileri ve üç antibiyotiğe ait laboratuvar sonuçları |
@@ -133,7 +147,7 @@ Proje ana klasöründen:
     python scripts/grafikler.py
 
 
-## Tekrar Üretilebilirlik Kontrolü
+## Üye A — 6 Aralık 2026 tarihli tekrar üretilebilirlik kontrolü
 
 GitHub deposu ZIP formatında indirilmiş
 ve ayrı bir proje klasörüne çıkarılmıştır.
@@ -163,7 +177,13 @@ testi başarıyla tamamlanmıştır.
 - Her üye başka bir üyenin kodunu inceler.
 - Her üye biyolojik yoruma katkı sağlar.
 
-## Projenin Durumu
+## Teslim kontrol listesi
+
+**Son teslim 24 Aralık 2026 saat 23.59.** Sunum 25 Aralık’ta yapılacak. Grup için 10 dakika sunum ve 5 dakika soru-cevap süresi ayrıldı.
+
+İşaretli maddeler depoda belgelenen aşamaları gösterir. Bireysel çıktısı bulunan ancak grup kapsamı henüz doğrulanmamış maddeler açık bırakıldı.
+
+### Veri ve hazırlık
 
 - [x] İzolat seçimi
 - [x] Ders sorumlusu onayı
@@ -174,12 +194,21 @@ testi başarıyla tamamlanmıştır.
 - [x] Fenotip tablosu
 - [x] AST filtre akış tablosu
 - [x] İlk grafiklerin oluşturulması
-- [ ] Ortak tarama analizi
-- [ ] Eşik deneyleri
-- [ ] Rezistom matrisi
-- [ ] Genotip-fenotip karşılaştırması
-- [ ] Yöntem karşılaştırması
-- [ ] Plazmit-kromozom dağılımı
-- [x] Ortak rapor taslağının depoya eklenmesi
-- [ ] Final raporu
-- [ ] Sunum
+- [x] [Ortak Word taslağının](rapor/Grup9_Ortak_Rapor_Taslagi.docx) depoya eklenmesi
+
+### Grup çıktıları
+
+- [ ] 10 izolatı kapsayan ortak sonuç tablosu
+- [ ] Grup için eşik ve gen sayısı tablosu
+- [ ] Ortak rezistom matrisi ve ısı haritası
+- [ ] Genotip–fenotip uyum tablosu ve uyumsuzlukların tartışılması
+- [ ] Yöntem karşılaştırmasının grup özeti
+- [ ] Plazmit ve kromozom dağılım grafiği
+
+### Belgeler ve teslim
+
+- [ ] Her üyenin kendi katkılarını ve yaptığı kod incelemesini [katkı tablosuna](KATKI_TABLOSU.md) kaydetmesi
+- [ ] Yapay zekâ kullanan üyelerin kendi [günlük kayıtlarını](YZ_GUNLUGU.md) tamamlaması
+- [ ] Kaynakça ve katkı tablosu dâhil final raporu (PDF, şekillerle birlikte 8–12 sayfa)
+- [ ] Sunum dosyası (PDF veya PPTX) ve tüm üyelerin konuşma bölümleri
+- [ ] Her üyenin gizli akran değerlendirme formunu ayrı olarak göndermesi
