@@ -354,3 +354,29 @@ Her iki Python kodu başarıyla çalıştı.
 - Sonuç: ChatGPT, [katkı tablosundaki](KATKI_TABLOSU.md) Üye A kayıtlarını, [betik](scripts/README.md) ve [grafik](results/grafikler/README.md) açıklamalarını, [yöntem](rapor/MATERYAL_VE_YONTEM_UYE_A.md) ve [bulgular](rapor/BULGULAR_UYE_A.md) taslaklarını düzenledi. Örneklem seçiminin yoruma etkisi için bir kaynak ekledi.
 - Doğrulama: ChatGPT, 30 test kaydının kategorilerini nihai metadata ve fenotip tablolarıyla karşılaştırdı. Dört CSV’nin yeniden üretim kontrolünü tekrarladı. Beş grafik dosyasının adlarını ve kapsamını kontrol etti. Kaynağın künyesini ve örnekleme ilişkin değerlendirmeyi [makalenin tam metninden](https://pmc.ncbi.nlm.nih.gov/articles/PMC3222764/) kontrol etti.
 - Kapsam: Yapay zekâ ile yapılan kontroller kişisel kod incelemesi olarak kaydedilmedi.
+
+## Oturum 24 — Üye A’nın teslimlerinin ve depodaki son değişikliklerin kontrolü
+
+- **Tarih** 24.12.2026
+- **Araç** ChatGPT
+- **Amaç ve istem özeti** Ödev yönergesiyle depodaki dosyaları karşılaştırmak, son yüklemeleri incelemek ve Üye A’nın kalan işlerini belirlemek.
+- **Sonuç** ChatGPT, Üye A’nın kişisel sorumluluklarını ortak rapor ve sunum işlerinden ayırdı. Ana daldaki dosyalarla ayrı dalda bulunan belgeleri ayrı ayrı listeledi.
+- **Doğrulama** ChatGPT, [incelenen depo sürümündeki](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/tree/5c0e019d9d986b913f23d3d6728ff41d1770a77f) dosya listesini, değişiklik geçmişini, katkı tablosunu ve Word taslağını kontrol etti. Depo dışındaki teslimler hakkında değerlendirme yapmadı.
+
+## Oturum 25 — Grafiklerin kontrolü ve rapor taslağının düzenlenmesi
+
+- **Tarih** 24.12.2026
+- **Araç** ChatGPT
+- **Amaç ve istem özeti** Beş grafiği gözden geçirmek, okunabilirlik sorunlarını giderip güncel görselleri ve Word taslağının bir kopyasını GitHub’a yüklemeden hazırlamak.
+- **Sonuç** ChatGPT ilk üç grafiği 10 izolatın verilerinden yeniden çizip taslağın kopyasına yerleştirdi. Üye A’nın iki izolatıyla sınırlı dördüncü grafikte renk ölçeğini ortaklaştırdı. Beşinci grafikte sütun yüksekliklerini özgün görselden aktardı ve açıklama kutusunu sütunların üzerinden kaldırdı.
+- **Doğrulama** ChatGPT, [nihai metadata](results/metadata_final.csv) ve [fenotip](results/fenotip.csv) tablolarındaki 30 test kaydını karşılaştırdı. Ülke ve örnek kaynağı sayılarını [bulgular tablosuyla](rapor/BULGULAR_UYE_A.md) kontrol etti. Word kopyasındaki beş tablonun içeriğinin değişmediğini doğruladı.
+- **Kapsam** Dördüncü ve beşinci grafiğin dayandığı biyolojik analizler yeniden çalıştırılmadı. Bu iki grafikte yalnızca görsel düzenleme yapıldı.
+
+## Oturum 26 — Üye A’nın kod incelemesi ve katkı kaydı
+
+- **Tarih** 24.12.2026
+- **Araç** ChatGPT
+- **Amaç ve istem özeti** Sena Karakurt’un [merge_results.py](merge_results.py) dosyasını okunabilirlik açısından adım adım incelemek ve Üye A’nın gözlemlerini kaydetmek.
+- **İnceleme** ChatGPT önce bir ön inceleme notu hazırladı, ardından sorularla Üye A’ya rehberlik etti. Üye A, girintileri düzenli buldu ve 19. ile 28. satırları uzun olmalarına rağmen rahat okuduğunu belirtti. Dosyanın amacını açıklayan bir not eklenmesini ve `df` için daha açıklayıcı bir ad kullanılmasını önerdi.
+- **Sonuç** ChatGPT, Üye A’nın yanıtlarını özetleyerek isteği üzerine [katkı tablosunun](KATKI_TABLOSU.md) 7. bölümünde yalnızca A satırını güncelledi ve bu oturumları Üye A’nın günlüğüne ekledi.
+- **Doğrulama** [c4ef3d3 numaralı değişiklikte](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/c4ef3d3d7a978a400753a1334b6ccd605efa0112) yalnızca Üye A’nın inceleme satırının değiştiği kontrol edildi. Kod çalıştırılmadı ve sonuçların doğruluğu test edilmedi.
