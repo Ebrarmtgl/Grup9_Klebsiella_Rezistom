@@ -117,7 +117,21 @@ Diğer bireysel katkılar Üye E tarafından eklenecektir.
 | İnceleyen üye | Kodu hazırlayan üye | İncelenen dosya | Tarih | Bulgular ve öneriler |
 |---|---|---|---|---|
 | A | Sena Karakurt | merge_results.py | 24.12.2026 | Kod okunabilirlik açısından incelendi. Girintiler düzenli, satır uzunlukları okunabilir bulundu. Kodun amacını açıklayan yorum satırlarının eklenmesi ve df değişkeninin daha açıklayıcı isimlendirilmesi önerildi. |
-| B | Belirlenecek | - | - | - |
+| B | AST kontrol betiği incelenmiştir. Ham AST verilerinin
+okunması, meropenem, imipenem ve ertapenem sonuçlarının
+filtrelenmesi ve BioSample bilgileri üzerinden metadata
+ile eşleştirilmesi işlemleri değerlendirilmiştir.
+
+Antibiyotik duyarlılık sonuçlarının R, S ve I olarak
+kodlanması ve sonuçların CSV dosyalarına aktarılması
+uygun bulunmuştur.
+
+Kodda dosya ve sütun kontrollerinin geliştirilmesi,
+eksik metadata dosyaları için hata yönetimi eklenmesi
+ve mevcut verilerin NA değerleriyle yanlışlıkla
+üzerine yazılmasının önlenmesi önerilmiştir.
+| - | - | - |
+
 | C | Belirlenecek | - | - | - |
 | D | Belirlenecek | - | - | - |
 | E | Belirlenecek | - | - | - |
