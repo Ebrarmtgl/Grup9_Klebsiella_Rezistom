@@ -80,13 +80,13 @@ Son güncelleme tarihi: 24.12.2026
 | 3. Üye B – Sena Karakurt
 
 Tarih| Gerçekleştirilen çalışma| İlgili dosya veya commit| Durum
-|   13.12.2026 |  MRSN366562 ve MRSN5881 numaralı Klebsiella pneumoniae izolatlarının BLAST analizlerinin gerçekleştirilmesi.| BLAST çıktı dosyaları| Tamamlandı
-| 13.12.2026 | Her iki izolata ait genetik dizilerin antibiyotik direnç genleriyle karşılaştırılması ve BLAST eşleşmelerinin değerlendirilmesi.| BLAST analiz sonuçları| Tamamlandı
-| 13.12.2026 |  BLAST analiz sonuçlarının CARD veri tabanındaki antibiyotik direnç genleriyle karşılaştırılması.| CARD ve BLAST sonuçları| Tamamlandı
-| 13.12.2026 | BLAST ve CARD sonuçları arasındaki benzerlik ve farklılıkların değerlendirilmesi.| CARD ve BLAST karşılaştırma sonuçları| Tamamlandı
-| 13.12.2026 |  İki izolata ait analiz sonuçlarının ortak sonuç tablolarına aktarılması ve proje raporunun hazırlanmasına katkı sağlanması.| Ortak sonuç tabloları ve proje raporu| Tamamlandı
-| 20.11.2026| Grup toplantısına katılım.| toplantilar/GRUP_CALISMA_TUTANAGI.md| Tamamlandı
-| 24.12.2026 | MRSN366562 ve MRSN5881 izolatlarına ait BLAST sonuçlarının CARD veri tabanı verileriyle karşılaştırılması ve analiz sonuçlarının değerlendirilmesi. | CARD ve BLAST karşılaştırma sonuçları  | Tamamlandı
+|13.12.2026|  MRSN366562 ve MRSN5881 numaralı Klebsiella pneumoniae izolatlarının BLAST analizlerinin gerçekleştirilmesi.| BLAST çıktı dosyaları| Tamamlandı
+|13.12.2026| Her iki izolata ait genetik dizilerin antibiyotik direnç genleriyle karşılaştırılması ve BLAST eşleşmelerinin değerlendirilmesi.| BLAST analiz sonuçları| Tamamlandı
+|13.12.2026|  BLAST analiz sonuçlarının CARD veri tabanındaki antibiyotik direnç genleriyle karşılaştırılması.| CARD ve BLAST sonuçları| Tamamlandı
+|13.12.2026| BLAST ve CARD sonuçları arasındaki benzerlik ve farklılıkların değerlendirilmesi.| CARD ve BLAST karşılaştırma sonuçları| Tamamlandı
+|13.12.2026|  İki izolata ait analiz sonuçlarının ortak sonuç tablolarına aktarılması ve proje raporunun hazırlanmasına katkı sağlanması.| Ortak sonuç tabloları ve proje raporu| Tamamlandı
+|20.11.2026| Grup toplantısına katılım.| toplantilar/GRUP_CALISMA_TUTANAGI.md| Tamamlandı
+|24.12.2026| MRSN366562 ve MRSN5881 izolatlarına ait BLAST sonuçlarının CARD veri tabanı verileriyle karşılaştırılması ve analiz sonuçlarının değerlendirilmesi. | CARD ve BLAST karşılaştırma sonuçları  | Tamamlandı
 
 Diğer bireysel katkılar Üye B tarafından eklenecektir.
 
