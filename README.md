@@ -167,6 +167,35 @@ Terminal çıktıları önceki analiz sonuçlarıyla
 eşleşmiştir. GitHub klasör yapısında çalışma
 testi başarıyla tamamlanmıştır.
 
+ 
+
+ ## Üye B — Bireysel çalışma dosyaları
+
+Sena Karakurt (Üye B), kendisine atanan MRSN5881 (meropenem duyarlı) ve MRSN366562 (meropenem dirençli) izolatları üzerinde BLAST analizlerini gerçekleştirmiştir. Elde edilen sonuçlar CARD verileriyle karşılaştırılmış, iki izolata ait analiz çıktıları değerlendirilmiştir.
+
+22 Aralık 2026 tarihinde iki izolata ait bireysel analiz dosyaları, karşılaştırma ve eşik analizi tabloları ile rezistom matrisi dosyaları GitHub deposuna eklenmiştir.
+
+Belge| İçerik
+"MRSN5881 BLAST sonuçları" (results/MRSN5881_BLAST.tsv)| Meropenem duyarlı izolata ait ham BLAST sonuçları
+"MRSN366562 BLAST sonuçları" (results/MRSN366562_BLAST.tsv)| Meropenem dirençli izolata ait ham BLAST sonuçları
+"MRSN5881 filtrelenmiş sonuçları" (results/MRSN5881_filtrelenmis.csv)| MRSN5881 izolatına ait filtrelenmiş sonuçlar
+"MRSN366562 filtrelenmiş sonuçları" (results/MRSN366562_filtrelenmis.csv)| MRSN366562 izolatına ait filtrelenmiş sonuçlar
+"MRSN5881 tekilleştirilmiş sonuçları" (results/MRSN5881_tekillestirilmis.csv)| MRSN5881 izolatına ait tekilleştirilmiş sonuçlar
+"MRSN366562 tekilleştirilmiş sonuçları" (results/MRSN366562_tekillestirilmis.csv)| MRSN366562 izolatına ait tekilleştirilmiş sonuçlar
+"CARD karşılaştırması" (results/Sena_CARD_karsilastirma.csv)| BLAST sonuçlarının CARD verileriyle karşılaştırılması
+"Eşik analizi" (results/Sena_esik_analizi.csv)| Farklı eşik değerlerinin sonuçlara etkisinin değerlendirilmesi
+"Rezistom matrisi" (results/Sena_rezistom_matrisi.csv)| İzolatlara ait direnç genlerinin matris biçiminde gösterilmesi
+"Düzenlenmiş rezistom matrisi" (results/Sena_rezistom_matrisi_duzenli.csv)| Rezistom matrisinin düzenlenmiş sürümü
+"Katkı tablosu" (KATKI_TABLOSU.md)| Bireysel çalışmaların ve kod incelemelerinin kayıtları
+
+  ## Üye B — Çalışma kapsamı
+
+- MRSN5881 ve MRSN366562 izolatlarının BLAST analizlerinin gerçekleştirilmesi.
+- BLAST sonuçlarının CARD verileriyle karşılaştırılması.
+- İki izolata ait analiz sonuçlarının değerlendirilmesi.
+- Bireysel analiz çıktılarının GitHub deposuna eklenmesi.
+- Eşik analizi ve rezistom matrisi dosyalarının hazırlanması.
+
 ## İşbirliği Kuralları
 
 - Her üye kendi GitHub hesabından katkı yapar.
