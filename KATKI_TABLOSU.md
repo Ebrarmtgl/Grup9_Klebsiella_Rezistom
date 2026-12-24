@@ -110,7 +110,7 @@ Diğer bireysel katkılar Üye E tarafından eklenecektir.
 
 | İnceleyen üye | Kodu hazırlayan üye | İncelenen dosya | Tarih | Bulgular ve öneriler |
 |---|---|---|---|---|
-| A | Belirlenecek | - | - | - |
+| A | Sena Karakurt | merge_results.py | 24.12.2026 | Kod okunabilirlik açısından incelendi. Girintiler düzenli, satır uzunlukları okunabilir bulundu. Kodun amacını açıklayan yorum satırlarının eklenmesi ve df değişkeninin daha açıklayıcı isimlendirilmesi önerildi. |
 | B | Belirlenecek | - | - | - |
 | C | Belirlenecek | - | - | - |
 | D | Belirlenecek | - | - | - |
