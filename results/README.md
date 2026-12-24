@@ -105,4 +105,27 @@ Bu doğrulama tablo yapısı, kayıt sayısı,
 tekrar ve veri doluluğu ile sınırlıdır.
 Kaynak verilerin biyolojik doğruluğunu
 bağımsız olarak doğrulamamaktadır.
+Üye E - Yöntem Karşılaştırması ve Plazmit/Kromozom Dağılımı
+
+Sorumlu: İrem
+
+Bu bölümde CARD-BLAST ve AMRFinderPlus analiz sonuçları karşılaştırılmış, iki yöntemin ortak ve farklı olarak belirlediği antibiyotik direnç genleri incelenmiştir.
+
+Kullanılan dosyalar
+
+* CARD_AMRFinder_karsilastirma (1).csv: CARD ve AMRFinderPlus sonuçlarının karşılaştırılması.
+* MRSN4815_CARD_annotasyon.csv: MRSN4815 izolatına ait CARD anotasyonları.
+* MRSN13761_CARD_annotasyon.csv: MRSN13761 izolatına ait CARD anotasyonları.
+* CARD_karsilastirma.csv: CARD sonuçlarının karşılaştırılması.
+
+Yapılan analizler
+
+* CARD-BLAST ve AMRFinderPlus sonuçları karşılaştırılmıştır.
+* Ortak ve yönteme özgü direnç genleri belirlenmiştir.
+* Gen isimlendirmesi ve veri tabanı kapsamı farklılıklarının sonuçlara etkisi değerlendirilmiştir.
+* NCBI GenBank kayıtları üzerinden plazmit ve kromozom kayıtları incelenmiştir.
+
+Analiz sınırlılığı
+
+Plazmit ve kromozom kayıtlarının sayısı belirlenmiştir. Ancak direnç genlerinin doğrudan hangi plazmit veya kromozom üzerinde bulunduğu kesin olarak gösterilmemiştir.
 
