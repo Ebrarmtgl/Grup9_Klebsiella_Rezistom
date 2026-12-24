@@ -122,7 +122,7 @@ Diğer bireysel katkılar Üye D tarafından eklenecektir.
 | İnceleyen üye | Kodu hazırlayan üye | İncelenen dosya | Tarih | Bulgular ve öneriler |
 |---|---|---|---|---|
 | A | Belirlenecek | - | - | - |
-| B | Belirlenecek | - | - | - |
+| B (Sena Karakurt) | A (Mübeccel Ebrar Mutioğlu) | scripts/ast_kontrol.py | 24.12.2026 | AST verilerinin okunması, meropenem, imipenem ve ertapenem sonuçlarının filtrelenmesi, BioSample bilgilerinin kontrol edilmesi ve AST sonuçlarının metadata tablosuyla eşleştirilmesi incelenmiştir. Direnç fenotiplerinin R, S ve I olarak kodlanması ve sonuçların CSV dosyalarına aktarılması değerlendirilmiştir. Eksik veya uyumsuz verilerin kontrol edilmesi olumlu bulunmuştur. Dosya ve sütunların varlığına ilişkin kontrollerin artırılması, eksik metadata dosyaları için hata yönetiminin geliştirilmesi önerilmiştir.
 | C | Belirlenecek | - | - | - |
 | D | Belirlenecek | - | - | - |
 | E | Belirlenecek | - | - | - |
