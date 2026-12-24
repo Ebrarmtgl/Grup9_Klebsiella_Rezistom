@@ -77,16 +77,19 @@ Son güncelleme tarihi: 24.12.2026
 
 | Tarih | Gerçekleştirilen çalışma | İlgili dosya veya commit | Durum |
 |---|---|---|---|
-| 13.12.2026 | BLAST tabanlı antibiyotik direnç geni tarama hattının yürütülmesi için run_blast_pipeline.sh betiğinin depo kök dizininden kişisel çalışma klasörüne aktarılması. Çalışma ortamına uygun olması amacıyla yerel dosya yollarının ve satır sonlarının düzenlenmesi. | run_blast_pipeline.sh | Tamamlandı |
-| 13.12.2026 | Uyarlanan BLAST tarama betiğinin MRSN22265 ve MRSN13748 izolatlarında çalıştırılması. Tarama mantığı ve parametreleri korunarak her iki izolata ait antibiyotik direnç geni eşleşmelerinin elde edilmesi. | run_blast_pipeline.sh | Tamamlandı |
-| 13.12.2026 | İki izolata ait BLAST tarama çıktılarının kontrol edilmesi ve sonuç dosyalarının analiz için uygunluğunun değerlendirilmesi. İzolatlara ait ham eşleşme kayıtlarının ayrı ayrı incelenmesi. | BLAST çıktı dosyaları | Tamamlandı |
-| 13.12.2026 | İki izolata ait BLAST sonuçlarının merge_results.py betiği kullanılarak birleştirilmesi. Betik değiştirilmeden kullanılarak sonuçların ortak bir tabloda toplanması ve veri bütünlüğünün korunması. | merge_results.py | Tamamlandı |
-| 13.12.2026 | Birleştirilen ham BLAST sonuçlarının kontrol edilmesi. 13 Aralık tarihli ortak tabloda iki izolata ait toplam 34.025 ham eşleşme kaydının bulunduğunun belirlenmesi ve sonuçların raporlama sürecine aktarılması. | results/tum_izolatlar_ham_blast.tsv | Tamamlandı |
-| 13.12.2026 | Gerçekleştirilen tarama, dosya düzenleme ve sonuç birleştirme aşamalarının GitHub kayıtları ve yazılım günlüğü üzerinden belgelenmesi. Çalışma sürecinin tekrarlanabilirliğine katkı sağlanması. | bireysel_calismalar/rapor/YAZILIM_GUNLUGU.md | Tamamlandı |
-| 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
-| 24.12.2026 | run_blast_pipeline.sh betiğinin çalışma ortamına uyarlanması, yerel dosya yollarının düzenlenmesi ve BLAST tabanlı antibiyotik direnç geni taramasının MRSN22265 ve MRSN13748 izolatlarında gerçekleştirilmesi. Elde edilen sonuçların değerlendirilmesi ve birleştirilmesi çalışmalarına katkı sağlanması. | run_blast_pipeline.sh, merge_results.py, results/tum_izolatlar_ham_blast.tsv | Tamamlandı |
+| 3. Üye B – Sena Karakurt
+
+Tarih| Gerçekleştirilen çalışma| İlgili dosya veya commit| Durum
+|   13.12.2026 |  MRSN366562 ve MRSN5881 numaralı Klebsiella pneumoniae izolatlarının BLAST analizlerinin gerçekleştirilmesi.| BLAST çıktı dosyaları| Tamamlandı
+| 13.12.2026 | Her iki izolata ait genetik dizilerin antibiyotik direnç genleriyle karşılaştırılması ve BLAST eşleşmelerinin değerlendirilmesi.| BLAST analiz sonuçları| Tamamlandı
+| 13.12.2026 |  BLAST analiz sonuçlarının CARD veri tabanındaki antibiyotik direnç genleriyle karşılaştırılması.| CARD ve BLAST sonuçları| Tamamlandı
+| 13.12.2026 | BLAST ve CARD sonuçları arasındaki benzerlik ve farklılıkların değerlendirilmesi.| CARD ve BLAST karşılaştırma sonuçları| Tamamlandı
+| 13.12.2026 |  İki izolata ait analiz sonuçlarının ortak sonuç tablolarına aktarılması ve proje raporunun hazırlanmasına katkı sağlanması.| Ortak sonuç tabloları ve proje raporu| Tamamlandı
+| 20.11.2026| Grup toplantısına katılım.| toplantilar/GRUP_CALISMA_TUTANAGI.md| Tamamlandı
+| 24.12.2026 | MRSN366562 ve MRSN5881 izolatlarına ait BLAST sonuçlarının CARD veri tabanı verileriyle karşılaştırılması ve analiz sonuçlarının değerlendirilmesi. | CARD ve BLAST karşılaştırma sonuçları  | Tamamlandı
 
 Diğer bireysel katkılar Üye B tarafından eklenecektir.
+
 
 ## 4. Üye C – Gamze Keskinoğlu
 
