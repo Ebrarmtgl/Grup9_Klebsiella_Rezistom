@@ -105,7 +105,8 @@ Diğer bireysel katkılar Üye D tarafından eklenecektir.
 | 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
 | 18.12.2026 | MRSN4815 izolatına ait CARD anotasyon dosyasının depoya eklenmesi | [MRSN4815_CARD_annotasyon.csv](results/MRSN4815_CARD_annotasyon.csv) · [d4581d8](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/d4581d8b5e6a804a1dfd8cb877b24397c4ec7acb) | Dosya yüklendi |
 | 18.12.2026 | MRSN13761 izolatına ait CARD anotasyon dosyasının depoya eklenmesi | [MRSN13761_CARD_annotasyon.csv](results/MRSN13761_CARD_annotasyon.csv) · [5fbc612](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/5fbc612da70168f88564f1cc367d8df1fd43c0ee) | Dosya yüklendi |
-| 18.12.2026 | İki izolata ait CARD gen modellerinin ortak ve izolatlara özgü olarak karşılaştırılması | [CARD_karsilastirma.csv](results/CARD_karsilastirma.csv) · [5fbc612](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/5fbc612da70168f88564f1cc367d8df1fd43c0ee) | Dosya depoda mevcut |
+| 18.12.2026 | İki izolata ait CARD gen modellerinin ortak ve izolatlara özgü olarak karşılaştırılması
+| 18.12.2026 | Sekiz *Klebsiella pneumoniae* izolatında direnç genlerinin plazmit ve kromozom konumlarına göre dağılımının analiz edilmesi ve karşılaştırılması | `GRUP9_TUM_TABLOLAR_SON.xlsx` – `Plazmid_Kromozom` sayfası | Analiz tamamlandı | | [CARD_karsilastirma.csv](results/CARD_karsilastirma.csv) · [5fbc612](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/5fbc612da70168f88564f1cc367d8df1fd43c0ee) | Dosya depoda mevcut |
 
 
 
