@@ -175,7 +175,8 @@ Sena Karakurt (Üye B), kendisine atanan MRSN5881 (meropenem duyarlı) ve MRSN36
 
 22 Aralık 2026 tarihinde iki izolata ait bireysel analiz dosyaları, karşılaştırma ve eşik analizi tabloları ile rezistom matrisi dosyaları GitHub deposuna eklenmiştir.
 
-Belge| İçerik
+| Belge | İçerik |
+|---|---|
 "MRSN5881 BLAST sonuçları" (results/MRSN5881_BLAST.tsv)| Meropenem duyarlı izolata ait ham BLAST sonuçları
 "MRSN366562 BLAST sonuçları" (results/MRSN366562_BLAST.tsv)| Meropenem dirençli izolata ait ham BLAST sonuçları
 "MRSN5881 filtrelenmiş sonuçları" (results/MRSN5881_filtrelenmis.csv)| MRSN5881 izolatına ait filtrelenmiş sonuçlar
