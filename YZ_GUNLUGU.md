@@ -380,3 +380,18 @@ Her iki Python kodu başarıyla çalıştı.
 - **İnceleme** ChatGPT önce bir ön inceleme notu hazırladı, ardından sorularla Üye A’ya rehberlik etti. Üye A, girintileri düzenli buldu ve 19. ile 28. satırları uzun olmalarına rağmen rahat okuduğunu belirtti. Dosyanın amacını açıklayan bir not eklenmesini ve `df` için daha açıklayıcı bir ad kullanılmasını önerdi.
 - **Sonuç** ChatGPT, Üye A’nın yanıtlarını özetleyerek isteği üzerine [katkı tablosunun](KATKI_TABLOSU.md) 7. bölümünde yalnızca A satırını güncelledi ve bu oturumları Üye A’nın günlüğüne ekledi.
 - **Doğrulama** [c4ef3d3 numaralı değişiklikte](https://github.com/Ebrarmtgl/Grup9_Klebsiella_Rezistom/commit/c4ef3d3d7a978a400753a1334b6ccd605efa0112) yalnızca Üye A’nın inceleme satırının değiştiği kontrol edildi. Kod çalıştırılmadı ve sonuçların doğruluğu test edilmedi.
+
+ ## Oturum 27 — Üye B'nin BLAST Analizleri ve Proje Belgelerinin Düzenlenmesi
+
+- Tarih: 24.12.2026
+- Üye: Sena Karakurt (B)
+- Araç: ChatGPT
+- Amaç: BLAST analizlerinin ve CARD karşılaştırmalarının değerlendirilmesi, bireysel katkıların belgelenmesi ve GitHub README dosyasının düzenlenmesi.
+- Yapay zekâdan yararlanılan alanlar:
+   - BLAST ve CARD sonuçlarının değerlendirilmesine yönelik açıklama desteği.
+   - Analiz sonuçlarının rapor dilinde ifade edilmesi.
+   - README ve katkı tablosunun düzenlenmesi.
+   - Proje teslim gerekliliklerinin kontrol edilmesi.
+- Öğrenci tarafından gerçekleştirilen işlemler: MRSN366562 ve MRSN5881 izolatlarına ait BLAST analizleri Google Colab ortamında gerçekleştirildi. Sonuçlar CARD verileriyle karşılaştırıldı ve bireysel analiz dosyaları GitHub deposuna yüklendi.
+- Doğrulama: Analizlerin çalıştırılması ve dosyaların oluşturulması öğrenci tarafından gerçekleştirildi. Yapay zekâ, açıklama ve dokümantasyon desteği amacıyla kullanıldı.
+- Kapsam: Yapay zekâ tarafından yeni deneysel veri üretilmedi.
