@@ -123,6 +123,7 @@ Diğer bireysel katkılar Üye D tarafından eklenecektir.
 |---|---|---|---|---|
 | A | Belirlenecek | - | - | - |
 | B (Sena Karakurt) | A (Mübeccel Ebrar Mutioğlu) | scripts/ast_kontrol.py | 24.12.2026 | AST verilerinin okunması, meropenem, imipenem ve ertapenem sonuçlarının filtrelenmesi, BioSample bilgilerinin kontrol edilmesi ve AST sonuçlarının metadata tablosuyla eşleştirilmesi incelenmiştir. Direnç fenotiplerinin R, S ve I olarak kodlanması ve sonuçların CSV dosyalarına aktarılması değerlendirilmiştir. Eksik veya uyumsuz verilerin kontrol edilmesi olumlu bulunmuştur. Dosya ve sütunların varlığına ilişkin kontrollerin artırılması, eksik metadata dosyaları için hata yönetiminin geliştirilmesi önerilmiştir.
+| B (Sena Karakurt) | A (Mübeccel Ebrar Mutioğlu) | scripts/grafikler.py | 24.12.2026 | Kodda antibiyotik duyarlılık dağılımı, ülkelerin dağılımı, izolasyon kaynakları, BLAST eşiklerine göre benzersiz gen sayıları ve plazmit/kromozom dağılımı için beş farklı grafik oluşturulması incelenmiştir. Grafiklerin PNG formatında kaydedilmesi ve sonuçların görselleştirilmesi olumlu bulunmuştur. Özellikle eksik veya boş veri bulunması durumunda hata kontrollerinin artırılması ve plazmit-kromozom ayrımında kullanılan en uzun contig yaklaşımının doğrulanması önerilmiştir. |
 | C | Belirlenecek | - | - | - |
 | D | Belirlenecek | - | - | - |
 | E | Belirlenecek | - | - | - |
