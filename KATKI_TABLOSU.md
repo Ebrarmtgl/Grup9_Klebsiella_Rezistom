@@ -75,11 +75,11 @@ Son güncelleme tarihi: 24.12.2026
 
 ## 3. Üye B – Sena Karakurt
 
+### Gerçekleştirilen Bireysel Katkılar
+
 | Tarih | Gerçekleştirilen çalışma | İlgili dosya veya commit | Durum |
 |---|---|---|---|
-| 3. Üye B – Sena Karakurt
-
-Tarih| Gerçekleştirilen çalışma| İlgili dosya veya commit| Durum
+|Tarih| Gerçekleştirilen çalışma| İlgili dosya veya commit| Durum
 |13.12.2026|  MRSN366562 ve MRSN5881 numaralı Klebsiella pneumoniae izolatlarının BLAST analizlerinin gerçekleştirilmesi.| BLAST çıktı dosyaları| Tamamlandı
 |13.12.2026| Her iki izolata ait genetik dizilerin antibiyotik direnç genleriyle karşılaştırılması ve BLAST eşleşmelerinin değerlendirilmesi.| BLAST analiz sonuçları| Tamamlandı
 |13.12.2026|  BLAST analiz sonuçlarının CARD veri tabanındaki antibiyotik direnç genleriyle karşılaştırılması.| CARD ve BLAST sonuçları| Tamamlandı
