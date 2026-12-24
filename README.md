@@ -197,6 +197,18 @@ Sena Karakurt (Üye B), kendisine atanan MRSN5881 (meropenem duyarlı) ve MRSN36
 - Bireysel analiz çıktılarının GitHub deposuna eklenmesi.
 - Eşik analizi ve rezistom matrisi dosyalarının hazırlanması.
 
+ ## Üye B – Kullanılan Yazılımlar
+
+- Google Colab: Analizlerin yürütüldüğü çevrim içi çalışma ortamı.
+- BLAST: Antibiyotik direnç genlerinin dizi benzerliği üzerinden taranması.
+- Python: Analiz sonuçlarının işlenmesi ve değerlendirilmesi.
+- GitHub: Analiz dosyalarının ve sonuçların depolanması.
+
+## Üye B – Kodların Çalıştırılması
+
+BLAST analizleri Google Colab ortamında yürütülmüştür. BLAST komutları Colab hücreleri üzerinden çalıştırılarak MRSN5881 ve MRSN366562 izolatlarına ait dizi benzerliği sonuçları elde edilmiştir. Elde edilen analiz çıktıları CSV ve TSV formatlarında kaydedilerek değerlendirilmiştir.
+
+
 ## İşbirliği Kuralları
 
 - Her üye kendi GitHub hesabından katkı yapar.
