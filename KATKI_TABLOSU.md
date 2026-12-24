@@ -77,7 +77,14 @@ Son güncelleme tarihi: 24.12.2026
 
 | Tarih | Gerçekleştirilen çalışma | İlgili dosya veya commit | Durum |
 |---|---|---|---|
+| 13.12.2026 | BLAST tabanlı antibiyotik direnç geni tarama hattının yürütülmesi için run_blast_pipeline.sh betiğinin depo kök dizininden kişisel çalışma klasörüne aktarılması. Çalışma ortamına uygun olması amacıyla yerel dosya yollarının ve satır sonlarının düzenlenmesi. | run_blast_pipeline.sh | Tamamlandı |
+| 13.12.2026 | Uyarlanan BLAST tarama betiğinin MRSN22265 ve MRSN13748 izolatlarında çalıştırılması. Tarama mantığı ve parametreleri korunarak her iki izolata ait antibiyotik direnç geni eşleşmelerinin elde edilmesi. | run_blast_pipeline.sh | Tamamlandı |
+| 13.12.2026 | İki izolata ait BLAST tarama çıktılarının kontrol edilmesi ve sonuç dosyalarının analiz için uygunluğunun değerlendirilmesi. İzolatlara ait ham eşleşme kayıtlarının ayrı ayrı incelenmesi. | BLAST çıktı dosyaları | Tamamlandı |
+| 13.12.2026 | İki izolata ait BLAST sonuçlarının merge_results.py betiği kullanılarak birleştirilmesi. Betik değiştirilmeden kullanılarak sonuçların ortak bir tabloda toplanması ve veri bütünlüğünün korunması. | merge_results.py | Tamamlandı |
+| 13.12.2026 | Birleştirilen ham BLAST sonuçlarının kontrol edilmesi. 13 Aralık tarihli ortak tabloda iki izolata ait toplam 34.025 ham eşleşme kaydının bulunduğunun belirlenmesi ve sonuçların raporlama sürecine aktarılması. | results/tum_izolatlar_ham_blast.tsv | Tamamlandı |
+| 13.12.2026 | Gerçekleştirilen tarama, dosya düzenleme ve sonuç birleştirme aşamalarının GitHub kayıtları ve yazılım günlüğü üzerinden belgelenmesi. Çalışma sürecinin tekrarlanabilirliğine katkı sağlanması. | bireysel_calismalar/rapor/YAZILIM_GUNLUGU.md | Tamamlandı |
 | 20.11.2026 | Grup toplantısına katılım | toplantilar/GRUP_CALISMA_TUTANAGI.md | Tamamlandı |
+| 24.12.2026 | run_blast_pipeline.sh betiğinin çalışma ortamına uyarlanması, yerel dosya yollarının düzenlenmesi ve BLAST tabanlı antibiyotik direnç geni taramasının MRSN22265 ve MRSN13748 izolatlarında gerçekleştirilmesi. Elde edilen sonuçların değerlendirilmesi ve birleştirilmesi çalışmalarına katkı sağlanması. | run_blast_pipeline.sh, merge_results.py, results/tum_izolatlar_ham_blast.tsv | Tamamlandı |
 
 Diğer bireysel katkılar Üye B tarafından eklenecektir.
 
